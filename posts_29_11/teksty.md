@@ -8,10 +8,12 @@ Weekend: stories **9:30 · 13:00 · 18:00**. Słowa-klucze: **BF**, **VOUCHER**.
 - Podgląd: `podglad_story1_quiz.png`.
 - Odpowiedź dla osób, które zagłosują: „Hydrogen Pure Glow gives an instant glow with no redness, perfect before a party! It’s £55 (was £75) until tomorrow 🤍”
 
-## STORY 2 (13:00): `story2_1300_efekty_elastistrom.png`
-- „ElastiStrom & RF Contour · Real results, no needles”: dwie pary przed i po z wczorajszej karuzeli (kadry bez oczu).
-- „£130 (was £210) · book by tomorrow, 30.11 · come in December or January ✨”.
-- **Naklejka Link** (Fresha) w miejscu „LINK ↓”, lub „Send LIFT”.
+## STORY 2 (13:00): `story2_1300_efekty_elastistrom_1.png`
+- „ElastiStrom & RF Contour · Softer lines, lifted contour”: przed / po (kadr bez oczu), „Needle-free RF + microcurrent gloves”.
+- „£130 (was £210) · book by tomorrow, 30.11 · come in December or January ✨”. **Naklejka Link** w miejscu „LINK ↓”.
+
+## STORY 2b (zaraz po, ok. 13:00–13:30): `story2b_1330_efekty_elastistrom_2.png`
+- „ElastiStrom & RF Contour · Fresher, firmer skin”: przed / po (kadr bez oczu), „More defined contour · no needles”. Ta sama cena i CTA.
 
 ## STORY 3 (18:00): `story3_1800_ends_tomorrow.png`
 - „Black Friday · final hours · Ends tomorrow · Monday 30.11 · midnight” i wszystkie ceny. „Use any time until 31.01 · vouchers valid 6 months”.

@@ -436,8 +436,5 @@ def door_story(n):
     page(f'door_{n:02d}', W, H, body)
 
 if __name__ == '__main__':
-    announcement('zapowiedz_post', 1080, 1350)
     announcement('zapowiedz_story', 1080, 1920, story=True)
-    for n in range(1, 25):
-        door_story(n)
     print('ok')

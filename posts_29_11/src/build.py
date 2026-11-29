@@ -4,12 +4,13 @@ S={}
 S['s1']=story('''<div style="position:absolute;top:150px;left:0;right:0;text-align:center"><div class="pill">GOOD MORNING FROM ELYSIUM ☕</div>
 <div class="H goldtext ds" style="font-size:96px;margin-top:34px">Glow by<br><em>tomorrow?</em></div>
 <div class="txt" style="margin:30px 110px 0">Quick quiz: which treatment gives you an <b>instant glow</b> for the party?</div></div>''', blurbg('party_woman.jpg','center 20%',.36))
-S['s2']=story('''<div style="position:absolute;top:150px;left:0;right:0;text-align:center"><div class="pill">PLAN YOUR GLOW-UP ✨</div>
-<div class="H goldtext ds" style="font-size:92px;margin-top:30px">Fully booked?<br><em>No problem</em></div></div>
-<div class="glass" style="position:absolute;left:100px;right:100px;top:640px;padding:44px 50px;text-align:center">
-<div class="txt" style="font-size:32px">Book by <b>tomorrow, 30.11</b><br>lock in <b>Black Friday prices</b><br>and come in <b>December or January</b></div>
-<div style="height:1px;background:linear-gradient(90deg,transparent,#d8ad74,transparent);margin:30px 0"></div>
-<div class="txt" style="font-size:28px">January slots are opening now 🗓️<br>🎁 Gift vouchers valid for <b>6 months</b></div></div>''', blurbg('gabinet.jpg','center',.32))
+S['s2']=story('''<div style="position:absolute;top:130px;left:0;right:0;text-align:center"><div class="k">ELASTISTROM &amp; RF CONTOUR</div>
+<div class="H goldtext ds" style="font-size:84px;margin-top:16px">Real results,<br><em>no needles</em></div></div>
+<div style="position:absolute;left:70px;right:70px;top:440px">
+<div class="pairs" style="height:400px"><div class="ph2"><img src="d_b.jpg"><div class="tag pill tg">BEFORE</div></div><div class="ph2"><img src="d_a.jpg"><div class="tag pill tg">AFTER</div></div></div>
+<div class="pairs" style="height:400px;margin-top:18px"><div class="ph2"><img src="e_b.jpg"><div class="tag pill tg">BEFORE</div></div><div class="ph2"><img src="e_a.jpg"><div class="tag pill tg">AFTER</div></div></div>
+<div class="fine2" style="text-align:center;margin-top:12px">Real clients · shared with permission · results vary</div></div>
+<div style="position:absolute;left:0;right:0;top:1350px;text-align:center"><div class="txt"><b>£130</b> <s style="opacity:.6">£210</s> · book by <b>tomorrow, 30.11</b><br>come in December or January ✨</div></div>''', blurbg('gabinet.jpg','center',.25))
 S['s3']=story('''<div style="position:absolute;top:150px;left:0;right:0;text-align:center"><div class="pill">BLACK FRIDAY · FINAL HOURS</div>
 <div class="H goldtext ds" style="font-size:118px;margin-top:30px">Ends<br><em>tomorrow</em></div>
 <div style="font-size:30px;letter-spacing:.3em;color:#fbf3e6;font-weight:700;margin-top:18px">MONDAY 30.11 · MIDNIGHT</div></div>

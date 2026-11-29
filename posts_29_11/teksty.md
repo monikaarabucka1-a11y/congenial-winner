@@ -19,3 +19,35 @@ Weekend: stories **9:30 · 13:00 · 18:00**. Słowa-klucze: **BF**, **VOUCHER**.
 - „Black Friday · final hours · Ends tomorrow · Monday 30.11 · midnight” i wszystkie ceny. „Use any time until 31.01 · vouchers valid 6 months”.
 - **Naklejka Link** pod „BOOK NOW ↓” i **odliczanie** do 30.11, 23:59.
 - Jeśli publikujesz dziś rolkę lub post, udostępnij je najpierw z naklejką „New post”.
+
+---
+
+## ROLKA (10:00–11:00): `rolka_real_results_ends_tomorrow_1080x1920.mp4` (26 s)
+„BLACK FRIDAY · ENDS TOMORROW · see what one treatment can do” → 8 efektów przed/po (przejście z „przed” na „po”): 4 nowe zdjęcia („Real results”), RF Microneedling £110, Hydrogen Pure Glow £55, 2× ElastiStrom & RF Contour £130 (kadry bez oczu) → „Book by Monday 30.11 · use until 31 January · gift vouchers valid 6 months” → „SEND ME ‘BF’ · I reply within 1 hour · Ends Monday at midnight”. Dźwięk: tykanie zegara i efekty, bez muzyki.
+
+### Opis (EN)
+Real clients. Real results. No filters ✨ Watch till the end 👀
+
+This is what one treatment at Elysium can do: smoother, brighter skin, softer lines, a lifted contour and that real, healthy glow 🤍
+
+🖤 Black Friday ends TOMORROW at midnight:
+✨ RF Microneedling: £110 (was £180)
+✨ ElastiStrom & RF Contour: £130 (was £210)
+✨ PorCerAmid: £55 (was £85)
+✨ Hydrogen Pure Glow: £55 (was £75)
+🎁 Glow before Christmas package: £75
+
+Book by Monday 30.11 and enjoy your treatment any time until 31 January.
+🎁 Gift vouchers at Black Friday prices, valid for 6 months.
+
+💬 Send “BF” and I’ll reply within 1 hour
+
+📍 Elysium Clinic, Bradford, West Yorkshire
+Shared with our clients’ permission. Results vary from person to person.
+
+#BeforeAndAfter #RealResults #RFMicroneedling #ElastiStrom #HydrogenPureGlow #BradfordSkinClinic #BlackFridayUK #LastChance
+
+### Opis (PL, krótko)
+Prawdziwe klientki, prawdziwe efekty, bez filtrów ✨ Black Friday kończy się JUTRO o północy: RF mikroigłowy £110 · ElastiStrom & RF £130 · PorCerAmid £55 · Hydrogen Pure Glow £55 · pakiet £75. Zarezerwuj do 30.11, a z zabiegu skorzystasz do końca stycznia. Bony ważne 6 miesięcy. Napisz BF 🤍
+Publikujemy za zgodą klientek. Efekty są indywidualne.
+#PolkiWUK #KosmetologBradford #BradfordSkinClinic

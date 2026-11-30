@@ -221,7 +221,7 @@ def announcement(name, W, H, story=False):
     if story:
         dw, dh, gx, gy, gy0 = 128, 160, 24, 24, 860
     else:
-        dw, dh, gx, gy, gy0 = 118, 140, 22, 20, 560
+        dw, dh, gx, gy, gy0 = 100, 118, 20, 16, 528
     gw = cols * dw + (cols - 1) * gx
     gx0 = (W - gw) / 2
     order = [13, 7, 21, 2, 18, 10, 4, 24, 11, 16, 1, 22, 19, 6, 14, 9, 23, 3, 8, 20, 5, 15, 12, 17]
@@ -232,12 +232,12 @@ def announcement(name, W, H, story=False):
         sv.append(door_tile(x, y, dw, dh, n, glow=(n == 1)))
         nums.append((x + dw / 2, y + dh * .63, n))
     # corner sparkles
-    for cx, cy, s in [(120, H - 140, 14), (W - 130, H - 170, 18), (W / 2 + 330, gy0 - 40, 10), (W / 2 - 340, gy0 - 30, 12)]:
+    for cx, cy, s in [(110, H - 120, 12), (W - 115, H - 135, 15), (W / 2 + 330, gy0 - 40, 10), (W / 2 - 340, gy0 - 30, 12)]:
         sv.append(sparkle(cx, cy, s))
     sv.append('</svg>')
     body = ''.join(sv) + '<div class="frame"></div>'
     # numerals as HTML (better font rendering)
-    fs = 66 if story else 58
+    fs = 66 if story else 50
     for x, y, n in nums:
         extra = ';text-shadow:0 0 18px rgba(255,214,150,.65)' if n == 1 else ''
         body += (f'<div class="z serif foil" style="left:{x-60}px;width:120px;top:{y - fs*.62}px;text-align:center;'
@@ -254,15 +254,24 @@ def announcement(name, W, H, story=False):
                  '<div class="corm" style="font-size:44px;font-style:italic;color:#f3e3c6">Each door opens for 24 hours only</div>'
                  '<div style="margin-top:30px"><span class="pill">OPENS 1 DECEMBER</span></div></div>')
     else:
-        body += f'<div class="logo" style="top:150px;width:300px"><img src="../logo.png"></div>'
-        body += ('<div class="z serif foil" style="left:0;right:0;top:268px;text-align:center;font-size:112px;font-style:italic;'
+        body += f'<div class="logo" style="top:146px;width:290px"><img src="../logo.png"></div>'
+        body += '<div class="kick" style="top:252px;font-size:22px;color:#f1d49e">STARTS TOMORROW</div>'
+        body += ('<div class="z serif foil" style="left:0;right:0;top:282px;text-align:center;font-size:112px;font-style:italic;'
                  'line-height:1;font-weight:400">Advent Calendar</div>')
-        body += ('<div class="z" style="left:0;right:0;top:405px;text-align:center"><div class="orn"><span></span>✦<span></span></div></div>')
-        body += ('<div class="z" style="left:0;right:0;top:450px;text-align:center;font-size:24px;letter-spacing:.3em;color:#efe2cc;padding-left:.3em">'
-                 '24 DAYS · 24 OFFERS · 24 HOURS EACH</div>')
-        yb = gy0 + rows * dh + (rows - 1) * gy + 48
-        body += (f'<div class="z" style="left:0;right:0;top:{yb}px;text-align:center">'
-                 '<span class="pill" style="font-size:23px;padding:18px 46px">OPENS 1 DECEMBER</span></div>')
+        body += ('<div class="z" style="left:0;right:0;top:418px;text-align:center"><div class="orn"><span></span>✦<span></span></div></div>')
+        body += ('<div class="z" style="left:0;right:0;top:455px;text-align:center;font-size:23px;letter-spacing:.3em;color:#efe2cc;padding-left:.3em">'
+                 '24 DAYS · 24 EXCLUSIVE OFFERS</div>')
+        yb = gy0 + rows * dh + (rows - 1) * gy + 30
+        body += (f'<div class="z" style="left:90px;right:90px;top:{yb}px;display:flex;justify-content:center;gap:0;'
+                 'border-top:1px solid rgba(216,173,116,.45);border-bottom:1px solid rgba(216,173,116,.45);padding:18px 0">'
+                 '<div style="flex:1;text-align:center;border-right:1px solid rgba(216,173,116,.35)">'
+                 '<div style="font-size:16px;letter-spacing:.3em;color:#d8ad74;font-weight:600">BOOK</div>'
+                 '<div class="corm" style="font-size:31px;font-style:italic;color:#f3e3c6;margin-top:4px">on the day the door opens</div></div>'
+                 '<div style="flex:1;text-align:center">'
+                 '<div style="font-size:16px;letter-spacing:.3em;color:#d8ad74;font-weight:600">ENJOY</div>'
+                 '<div class="corm" style="font-size:31px;font-style:italic;color:#f3e3c6;margin-top:4px">any time until 31 January</div></div></div>')
+        body += (f'<div class="z" style="left:0;right:0;top:{yb+138}px;text-align:center">'
+                 '<span class="pill" style="font-size:22px;padding:17px 44px">FIRST DOOR OPENS 1 DECEMBER</span></div>')
     page(name, W, H, body)
 
 # ---------------------------------------------------------------- DAILY DOOR STORY
@@ -437,4 +446,5 @@ def door_story(n):
 
 if __name__ == '__main__':
     announcement('zapowiedz_story', 1080, 1920, story=True)
+    announcement('post_start_jutro', 1080, 1350)
     print('ok')

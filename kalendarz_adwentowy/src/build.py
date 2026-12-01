@@ -454,9 +454,55 @@ def door_story(n, post=False):
              f'<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">{FINE.get(n, 'TODAY ONLY · TREATMENT BY 31 JAN 2027')}</div></div>')
     page(f'door_{n:02d}' + ('_post' if post else ''), W, H, body)
 
+FACIALS = [('Acne Logique', 85), ('AdaptoZen', 90), ('Apitox', 95), ('Caviariste', 90), ('Champanique', 110),
+           ('Glass Skin', 90), ('LargoBTX', 95), ('Lactobionique', 80), ('Orientique', 90), ('PorCerAmid', 85),
+           ('Progelift', 100), ('Reactiv', 85), ('Retivage', 95), ('RevitaAll', 90), ('Seduction', 95),
+           ('Temptation', 100), ('VitaForce', 90)]
+
+def reminder_story():
+    W, H = 1080, 1920
+    rng = random.Random(501)
+    sv = [f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{DEFS}', dust(rng, W, H, 170)]
+    for x, L, rr, k in [(90, 190, 30, 'gold'), (170, 300, 22, 'em'), (245, 130, 17, 'pearl'), (110, 420, 14, 'star'),
+                        (990, 210, 30, 'gold'), (910, 300, 22, 'wine'), (835, 130, 17, 'pearl'), (970, 420, 14, 'star')]:
+        sv.append(bauble(x, 0, L, rr, k))
+    sv.append(f'<ellipse cx="540" cy="1050" rx="520" ry="560" fill="#d9a35a" opacity=".16" filter="url(#big)"/>')
+    # garland across top of panel
+    py0, py1 = 590, 1510
+    sv.append(garland_along(rng, swag_points(120, 960, py0 - 8, 0, step=30), density=1.0, scale=.8, spread=.7))
+    for x, L, rr, k in [(150, 30, 20, 'gold'), (930, 30, 20, 'gold'), (215, 12, 13, 'em'), (865, 12, 13, 'em')]:
+        sv.append(bauble(x, py0 + 8, L, rr, k))
+    for x, y, s in [(85, 1530, 14), (995, 1560, 12), (80, 900, 10), (1000, 1000, 12)]:
+        sv.append(sparkle(x, y, s))
+    sv.append('</svg>')
+    body = ''.join(sv) + '<div class="frame"></div>'
+    body += '<div class="logo" style="top:178px;width:300px"><img src="../logo.png"></div>'
+    body += '<div class="kick" style="top:288px;font-size:20px">THE ADVENT CALENDAR · DOOR 1</div>'
+    body += ('<div class="z serif foil" style="left:0;right:0;top:335px;text-align:center;font-size:118px;font-style:italic;'
+             'line-height:1.05;font-weight:400">Last chance</div>')
+    body += ('<div class="z corm" style="left:0;right:0;top:478px;text-align:center;font-size:44px;font-style:italic;color:#f3e3c6">'
+             'Door 1 closes at midnight</div>')
+    rows = ''.join(
+        f'<div style="display:flex;align-items:baseline;gap:14px;height:41px">'
+        f'<span class="serif" style="font-size:28px;color:#f6eee2;white-space:nowrap">{n}</span>'
+        f'<span style="flex:1;border-bottom:1.5px dotted rgba(216,173,116,.5);transform:translateY(-7px)"></span>'
+        f'<span style="font-size:22px;color:#8f8070;text-decoration:line-through;width:56px;text-align:right">£{p}</span>'
+        f'<span class="serif foil" style="font-size:32px;font-weight:600;width:72px;text-align:right">£{round(p*.8)}</span></div>'
+        for n, p in FACIALS)
+    body += (f'<div class="z" style="left:150px;right:150px;top:{py0+40}px;height:{py1-py0-40}px;padding:28px 46px 0;'
+             'background:rgba(8,16,12,.62);border:1.5px solid rgba(216,173,116,.6);border-radius:22px;'
+             'box-shadow:0 20px 50px rgba(0,0,0,.5), inset 0 0 0 7px rgba(8,16,12,.62), inset 0 0 0 8px rgba(216,173,116,.25)">'
+             '<div style="text-align:center;font-size:20px;letter-spacing:.34em;color:#d8ad74;font-weight:600;padding-left:.34em">CLASSIC FACIALS</div>'
+             '<div class="serif foil" style="text-align:center;font-size:56px;font-weight:600;line-height:1.15;margin:0 0 10px">20% off all 17</div>'
+             f'{rows}</div>')
+    body += ('<div class="z" style="left:0;right:0;top:1565px;text-align:center"><span class="pill">SEND “ADVENT 1”</span>'
+             '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">BOOK TODAY · TREATMENT BY 31 JAN 2027</div></div>')
+    page('door_01_przypomnienie', W, H, body)
+
 if __name__ == '__main__':
     announcement('zapowiedz_story', 1080, 1920, story=True)
     announcement('post_start_jutro', 1080, 1350)
     door_story(1)
     door_story(1, post=True)
+    reminder_story()
     print('ok')

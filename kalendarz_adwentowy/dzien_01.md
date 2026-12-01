@@ -36,3 +36,19 @@ Drzwi nr 1 otwarte! 🎄✨
 💬 Napisz „ADVENT 1”
 
 #PolkiWUK #KosmetologBradford #PolskaKosmetologia #KalendarzAdwentowy #BradfordSkinClinic
+
+---
+
+## Story wieczorne (ok. 18:00): `grafiki/door_01_przypomnienie.png`
+Lista wszystkich 17 Classic Facials z cenami przed i po rabacie.
+
+Naklejki na Instagramie:
+- **Odliczanie** („Door 1 closes”, koniec 1.12 o 23:59) w wolnym miejscu pod przyciskiem
+- **Link** do Fresha albo naklejka „Wyślij wiadomość”
+
+Tekst na story (EN): Only a few hours left ⏳ 20% off every classic facial ends at midnight. Book today, enjoy any time until 31 January. Send “ADVENT 1” 🤍
+Tekst na story (PL): Zostało kilka godzin ⏳ −20% na wszystkie klasyczne zabiegi na twarz tylko do północy. Napisz „ADVENT 1” 🤍
+
+## Gotowa odpowiedź na DM „ADVENT 1”
+EN: Hi lovely! 🎄 Thank you for opening Door 1 with us ✨ Today you get 20% off any classic facial (from £64). Which facial would you like, and which day suits you best? I'll send you the available times. Your booking must be made today, and you can come in any time until 31 January 🤍
+PL: Hej! 🎄 Dziękuję, że otwierasz z nami drzwi nr 1 ✨ Dziś masz −20% na dowolny klasyczny zabieg na twarz (od £64). Napisz, który zabieg Cię interesuje i jaki dzień Ci pasuje, a podeślę wolne terminy. Rezerwacja musi być dziś, a na zabieg możesz przyjść do 31 stycznia 🤍

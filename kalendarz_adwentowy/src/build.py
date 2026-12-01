@@ -277,8 +277,8 @@ def announcement(name, W, H, story=False):
 # ---------------------------------------------------------------- DAILY DOOR STORY
 DAYS = ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday']  # 1 Dec 2026 = Tuesday
 OFFERS = {
- 1: ('Hydrogen Pure Glow<br>+ Eye Radiance', 'Deep cleanse, hydration &amp; brighter eyes in one visit', '£99', '£150', 'worth', None),
- 2: ('Every Classic Facial', '17 facials, from Champanique to Glass Skin', '−20%', None, None, 'from £64'),
+ 1: ('Every Classic Facial', '17 facials, from Champanique to Glass Skin', '−20%', None, None, 'from £64'),
+ 2: ('Hydrogen Pure Glow<br>+ Eye Radiance', 'Deep cleanse, hydration &amp; brighter eyes in one visit', '£99', '£150', 'worth', None),
  3: ('Microneedling', 'Smoother texture &amp; refined pores, glowing well before Christmas', '£75', '£95', 'strike', None),
  4: ('Gift Voucher Bonus', 'Buy a £100 gift voucher, get £120 to spend', '£120', '£100', 'pay', 'Valid for 6 months'),
  5: ('Diamond Radiance Peel<br>for Two', 'Bring your bestie, treat together or separately', '£100', '£140', 'strike', '£50 per person'),
@@ -448,7 +448,7 @@ def door_story(n, post=False):
     if note:
         body += f'<div style="font-size:24px;letter-spacing:.26em;color:#f1d49e;margin-top:2px;text-transform:uppercase">✦ {note} ✦</div>'
     body += '</div>'
-    cy = (1595 if not note else 1625) if not post else (1182 if not note else 1200)
+    cy = (1595 if not note else 1625) if not post else (1182 if not note else 1165)
     body += (f'<div class="z" style="left:0;right:0;top:{cy}px;text-align:center">'
              f'<span class="pill">SEND “ADVENT {n}”</span>'
              f'<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">{FINE.get(n, 'TODAY ONLY · TREATMENT BY 31 JAN 2027')}</div></div>')

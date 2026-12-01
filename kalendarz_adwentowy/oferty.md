@@ -17,8 +17,8 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 
 | Dzień | | Oferta | Normalnie | Adwent | Zysk klientki |
 |---|---|---|---|---|---|
-| 1 | wt | Hydrogen Pure Glow + Eye Radiance | £150 | **£99** | £51 |
-| 2 | śr | Wszystkie Classic Facials −20% | £80–110 | **£64–88** | do £22 |
+| 1 | wt | Wszystkie Classic Facials −20% | £80–110 | **£64–88** | do £22 |
+| 2 | śr | Hydrogen Pure Glow + Eye Radiance | £150 | **£99** | £51 |
 | 3 | czw | Microneedling | £95 | **£75** | £20 |
 | 4 | pt | Bon £100 = wartość £120 | £100 | **+£20 gratis** | £20 |
 | 5 | sob | Diamond Radiance Peel dla 2 osób | £140 | **£100** | £40 |
@@ -46,13 +46,13 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 
 ## Szczegóły dnia po dniu
 
-**1.12 (wt) · Glow Start**
-Hydrogen Pure Glow (£75) + Eye Radiance (£75): **£99 zamiast £150**. Mocne otwarcie: zestaw, którego nie było w BF.
-EN: *Door 1: Hydrogen Pure Glow + Eye Radiance. £99 (worth £150)*
+**1.12 (wt) · Facial Day**
+Wszystkie 17 Classic Facials −20%, np. Champanique £110 → £88, PorCerAmid £85 → £68, Glass Skin £90 → £72. Na otwarcie oferta dla najszerszej grupy klientek.
+EN: *Door 1: 20% off every classic facial*
 
-**2.12 (śr) · Facial Day**
-Wszystkie 17 Classic Facials −20%, np. Champanique £110 → £88, PorCerAmid £85 → £68, Glass Skin £90 → £72.
-EN: *Door 2: 20% off every classic facial*
+**2.12 (śr) · Glow Start**
+Hydrogen Pure Glow (£75) + Eye Radiance (£75): **£99 zamiast £150**. Zestaw, którego nie było w BF.
+EN: *Door 2: Hydrogen Pure Glow + Eye Radiance. £99 (worth £150)*
 
 **3.12 (czw) · Microneedling**
 **£75 zamiast £95.** Dobry moment: zaczerwienienie zejdzie na długo przed świętami.

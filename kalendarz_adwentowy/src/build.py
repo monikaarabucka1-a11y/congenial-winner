@@ -346,17 +346,22 @@ FINE = {4: 'TODAY ONLY · VOUCHER VALID 6 MONTHS', 20: 'TODAY ONLY · VOUCHER VA
         10: 'TODAY ONLY · TREATMENT BY 19 DECEMBER', 13: 'TODAY ONLY · COURSE COMPLETED BY 30 APR 2027',
         23: 'TODAY ONLY · FOR JANUARY 2027 APPOINTMENTS', 24: 'TODAY ONLY · TREATMENT IN JANUARY 2027'}
 
-def door_story(n):
-    W, H = 1080, 1920
+def door_story(n, post=False):
+    W, H = 1080, (1350 if post else 1920)
     rng = random.Random(100 + n)
     title, desc, now, was, mode, note = OFFERS[n]
     day = DAYS[(n - 1) % 7]
-    cx, aw, atop, ah = 540, 540, 475, 640
+    cx, aw, atop, ah = (540, 420, 300, 470) if post else (540, 540, 475, 640)
+    k_ = aw / 540
     r = aw / 2
     sv = [f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{DEFS}', dust(rng, W, H, 190)]
     # hanging baubles from top edge (sides only)
-    for x, L, rr, k in [(90, 190, 30, 'gold'), (170, 300, 22, 'em'), (245, 130, 17, 'pearl'), (130, 420, 14, 'star'),
-                        (990, 210, 30, 'gold'), (910, 330, 22, 'wine' if n % 2 else 'em'), (835, 120, 17, 'pearl'), (955, 440, 14, 'star')]:
+    hangs = [(90, 190, 30, 'gold'), (170, 300, 22, 'em'), (245, 130, 17, 'pearl'), (130, 420, 14, 'star'),
+             (990, 210, 30, 'gold'), (910, 330, 22, 'wine' if n % 2 else 'em'), (835, 120, 17, 'pearl'), (955, 440, 14, 'star')]
+    if post:
+        hangs = [(95, 120, 28, 'gold'), (175, 230, 21, 'em'), (250, 70, 16, 'pearl'), (120, 330, 13, 'star'),
+                 (985, 130, 28, 'gold'), (905, 240, 21, 'wine'), (830, 70, 16, 'pearl'), (960, 340, 13, 'star')]
+    for x, L, rr, k in hangs:
         sv.append(bauble(x, 0, L, rr, k))
     # glow behind arch
     sv.append(f'<ellipse cx="{cx}" cy="{atop+ah*.5}" rx="{aw*.75}" ry="{ah*.55}" fill="#d9a35a" opacity=".28" filter="url(#big)"/>')
@@ -373,7 +378,7 @@ def door_story(n):
     # floor reflection inside
     sv.append(f'<g clip-path="url(#ac)"><ellipse cx="{cx}" cy="{atop+ah}" rx="{r}" ry="60" fill="#fff0cc" opacity=".35" filter="url(#soft)"/></g>')
     # arch frame (double gold)
-    fr = 26
+    fr = 26 if not post else 22
     of = f'M{cx-r-fr},{atop+ah+8} L{cx-r-fr},{atop+r} A{r+fr},{r+fr} 0 0 1 {cx+r+fr},{atop+r} L{cx+r+fr},{atop+ah+8}'
     sv.append(f'<path d="{of}" fill="none" stroke="#0a120e" stroke-width="{fr*2-4}" />')
     sv.append(f'<path d="{op}" fill="none" stroke="url(#gFoil)" stroke-width="4"/>')
@@ -385,7 +390,7 @@ def door_story(n):
     sv.append(f'<rect x="{cx-r-fr-30}" y="{atop+ah+8}" width="{aw+2*fr+60}" height="14" rx="3" fill="url(#gFoilH)"/>')
     sv.append(f'<rect x="{cx-r-fr-14}" y="{atop+ah+22}" width="{aw+2*fr+28}" height="5" rx="2" fill="#8a5a2e" opacity=".8"/>')
     # garland around arch
-    sv.append(garland_along(rng, arch_points(cx, atop - fr, aw + 2 * fr, 150), density=1.15, scale=1.0, spread=.9))
+    sv.append(garland_along(rng, arch_points(cx, atop - fr, aw + 2 * fr, 150 * k_), density=1.15, scale=(1.0 if not post else .85), spread=.9))
     # baubles hanging from arch garland
     for ang, L, rr, k in [(200, 40, 20, 'gold'), (235, 20, 15, 'em'), (305, 20, 15, 'em'), (340, 40, 20, 'gold')]:
         a = math.radians(ang)
@@ -397,19 +402,20 @@ def door_story(n):
     sv.append(f'<circle cx="{sx}" cy="{sy}" r="70" fill="#ffd08a" opacity=".45" filter="url(#soft)"/>')
     sv.append(f'<g filter="url(#shadow)"><path d="{star_path(sx, sy, 46, 19)}" fill="url(#bGold)" stroke="#fff1d0" stroke-width="1.5"/></g>')
     sv.append(f'<path d="{star_path(sx, sy, 22, 9)}" fill="#fff8e6" opacity=".6"/>')
-    for x, y, s in [(cx - r + 70, atop + 210, 13), (cx + r - 60, atop + 330, 10), (cx + 30, atop + ah - 80, 9),
-                    (150, 1320, 16), (930, 1240, 12), (110, 960, 10), (975, 860, 14)]:
+    sp = [(cx - r + 70, atop + 210, 13), (cx + r - 60, atop + 330, 10), (cx + r - 50, atop + ah - 60, 9)]
+    sp += [(110, 860, 14), (970, 820, 11), (120, 1180, 10), (965, 1150, 13)] if post else [(150, 1320, 16), (930, 1240, 12), (110, 960, 10), (975, 860, 14)]
+    for x, y, s in sp:
         sv.append(sparkle(x, y, s))
     sv.append('</svg>')
 
     body = ''.join(sv)
     # numeral inside opening
-    body += (f'<div class="z" style="left:{cx-r}px;width:{aw}px;top:{atop+150}px;text-align:center">'
-             f'<div style="font-size:24px;letter-spacing:.5em;color:#4a2c10;font-weight:600;padding-left:.5em">DOOR</div>'
-             f'<div class="serif" style="font-size:{300 if n < 10 else 270}px;line-height:1;font-style:italic;font-weight:500;'
+    body += (f'<div class="z" style="left:{cx-r}px;width:{aw}px;top:{atop+150*k_}px;text-align:center">'
+             f'<div style="font-size:{24*k_:.0f}px;letter-spacing:.5em;color:#4a2c10;font-weight:600;padding-left:.5em">DOOR</div>'
+             f'<div class="serif" style="font-size:{(300 if n < 10 else 270)*k_:.0f}px;line-height:1;font-style:italic;font-weight:500;'
              f'background:linear-gradient(180deg,#6b3f14 0%,#3a210a 60%,#7a4b1e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;'
              f'filter:drop-shadow(0 2px 0 rgba(255,240,210,.6)) drop-shadow(0 8px 18px rgba(120,70,20,.45));margin-top:4px">{n}</div>'
-             f'<div class="corm" style="font-size:38px;font-style:italic;color:#4a2c10;margin-top:26px;font-weight:600">{day}, {n} December</div></div>')
+             f'<div class="corm" style="font-size:{38*k_:.0f}px;font-style:italic;color:#4a2c10;margin-top:{26*k_:.0f}px;font-weight:600">{day}, {n} December</div></div>')
     # open door leaves (3D)
     lw = r
     body += (f'<div class="z" style="left:{cx-r}px;top:{atop}px;width:{aw}px;height:{ah}px;perspective:1500px">'
@@ -417,15 +423,19 @@ def door_story(n):
              f'<div style="position:absolute;right:0;top:0;transform-origin:100% 50%;transform:rotateY(68deg);filter:drop-shadow(10px 10px 16px rgba(0,0,0,.6))">{leaf_svg(lw, ah, False)}</div>'
              f'</div>')
     body += '<div class="frame"></div>'
-    body += '<div class="logo" style="top:178px;width:300px"><img src="../logo.png"></div>'
-    body += '<div class="kick" style="top:288px;font-size:20px">THE ADVENT CALENDAR</div>'
+    if post:
+        body += '<div class="logo" style="top:62px;width:250px"><img src="../logo.png"></div>'
+        body += '<div class="kick" style="top:150px;font-size:18px">THE ADVENT CALENDAR</div>'
+    else:
+        body += '<div class="logo" style="top:178px;width:300px"><img src="../logo.png"></div>'
+        body += '<div class="kick" style="top:288px;font-size:20px">THE ADVENT CALENDAR</div>'
     # offer text block
-    ty = atop + ah + 70
+    ty = atop + ah + (48 if post else 70)
     tl = title.count('<br>') + 1
-    tfs = 70 if tl == 1 else 60
+    tfs = (70 if tl == 1 else 60) if not post else (60 if tl == 1 else 52)
     body += (f'<div class="z" style="left:70px;right:70px;top:{ty}px;text-align:center">'
              f'<div class="serif" style="font-size:{tfs}px;line-height:1.08;color:#fbf2e2;font-weight:400">{title}</div>'
-             f'<div class="corm" style="font-size:36px;font-style:italic;color:#d9c7aa;margin-top:16px;line-height:1.25">{desc}</div>')
+             f'<div class="corm" style="font-size:{32 if post else 36}px;font-style:italic;color:#d9c7aa;margin-top:{10 if post else 16}px;line-height:1.25">{desc}</div>')
     pr = ''
     if was and mode == 'strike':
         pr = (f'<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:28px">{was}</span>')
@@ -433,18 +443,20 @@ def door_story(n):
         pr = f'<span style="font-size:30px;letter-spacing:.2em;color:#bfae98;margin-right:24px;vertical-align:40px">WORTH {was}</span>'
     elif was and mode == 'pay':
         pr = f'<span style="font-size:30px;letter-spacing:.2em;color:#bfae98;margin-right:24px;vertical-align:40px">PAY {was} · GET</span>'
-    body += (f'<div style="margin-top:14px;white-space:nowrap">{pr}<span class="serif foil" style="font-size:132px;font-weight:600;line-height:1.1;'
+    body += (f'<div style="margin-top:{4 if post else 14}px;white-space:nowrap">{pr}<span class="serif foil" style="font-size:{112 if post else 132}px;font-weight:600;line-height:1.1;'
              f'filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))">{now}</span></div>')
     if note:
         body += f'<div style="font-size:24px;letter-spacing:.26em;color:#f1d49e;margin-top:2px;text-transform:uppercase">✦ {note} ✦</div>'
     body += '</div>'
-    cy = 1595 if not note else 1625
+    cy = (1595 if not note else 1625) if not post else (1182 if not note else 1200)
     body += (f'<div class="z" style="left:0;right:0;top:{cy}px;text-align:center">'
              f'<span class="pill">SEND “ADVENT {n}”</span>'
              f'<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">{FINE.get(n, 'TODAY ONLY · TREATMENT BY 31 JAN 2027')}</div></div>')
-    page(f'door_{n:02d}', W, H, body)
+    page(f'door_{n:02d}' + ('_post' if post else ''), W, H, body)
 
 if __name__ == '__main__':
     announcement('zapowiedz_story', 1080, 1920, story=True)
     announcement('post_start_jutro', 1080, 1350)
+    door_story(1)
+    door_story(1, post=True)
     print('ok')

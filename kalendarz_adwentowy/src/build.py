@@ -278,14 +278,14 @@ def announcement(name, W, H, story=False):
 DAYS = ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'Monday']  # 1 Dec 2026 = Tuesday
 OFFERS = {
  1: ('Every Classic Facial', '17 facials, from Champanique to Glass Skin', '−20%', None, None, 'from £64'),
- 2: ('Hydrogen Pure Glow<br>+ Eye Radiance', 'Deep cleanse, hydration &amp; brighter eyes in one visit', '£99', '£150', 'worth', None),
+ 2: ('Exosensial', 'Exosome facial for renewed, radiant skin', '£110', '£140', 'strike', None),
  3: ('Microneedling', 'Smoother texture &amp; refined pores, glowing well before Christmas', '£75', '£95', 'strike', None),
  4: ('Gift Voucher Bonus', 'Buy a £100 gift voucher, get £120 to spend', '£120', '£100', 'pay', 'Valid for 6 months'),
  5: ('Diamond Radiance Peel<br>for Two', 'Bring your bestie, treat together or separately', '£100', '£140', 'strike', '£50 per person'),
  6: ('St Nicholas Surprise', 'Free Eye Radiance with any treatment from £80', 'FREE', '£75', 'worth', 'First 6 bookings only'),
  7: ('Party Hands', 'Hand Anti-Ageing Therapy', '£49', '£70', 'strike', 'With mesotherapy £75'),
  8: ('RF Firming Lift', 'Needle-free lifting with zero downtime', '£69', '£90', 'strike', None),
- 9: ('Exosensial', 'Exosome facial for renewed, radiant skin', '£110', '£140', 'strike', None),
+ 9: ('Hydrogen Pure Glow<br>+ Eye Radiance', 'Deep cleanse, hydration &amp; brighter eyes in one visit', '£99', '£150', 'worth', None),
  10: ('Russian Lips', 'Party-ready lips, treatment by 19 December', '£125', '£150', 'strike', 'Only 4 spots'),
  11: ('Eternal Radiance<br>Ritual', 'Face &amp; neck for the price of face', '£160', '£200', 'strike', None),
  12: ('Scalp Treatments', 'Folli-Force · PureKio Scalp', '£75', '£95', 'strike', 'PRP Scalp from £160'),
@@ -415,7 +415,7 @@ def door_story(n, post=False):
              f'<div class="serif" style="font-size:{(300 if n < 10 else 270)*k_:.0f}px;line-height:1;font-style:italic;font-weight:500;'
              f'background:linear-gradient(180deg,#6b3f14 0%,#3a210a 60%,#7a4b1e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;'
              f'filter:drop-shadow(0 2px 0 rgba(255,240,210,.6)) drop-shadow(0 8px 18px rgba(120,70,20,.45));margin-top:4px">{n}</div>'
-             f'<div class="corm" style="font-size:{38*k_:.0f}px;font-style:italic;color:#4a2c10;margin-top:{26*k_:.0f}px;font-weight:600">{day}, {n} December</div></div>')
+             f'<div class="corm" style="font-size:{38*k_*(0.86 if post and len(day) > 7 else 1):.0f}px;font-style:italic;color:#4a2c10;margin-top:{26*k_:.0f}px;font-weight:600">{day}, {n} December</div></div>')
     # open door leaves (3D)
     lw = r
     body += (f'<div class="z" style="left:{cx-r}px;top:{atop}px;width:{aw}px;height:{ah}px;perspective:1500px">'
@@ -505,4 +505,6 @@ if __name__ == '__main__':
     door_story(1)
     door_story(1, post=True)
     reminder_story()
+    door_story(2)
+    door_story(2, post=True)
     print('ok')

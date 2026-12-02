@@ -18,14 +18,14 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | Dzień | | Oferta | Normalnie | Adwent | Zysk klientki |
 |---|---|---|---|---|---|
 | 1 | wt | Wszystkie Classic Facials −20% | £80–110 | **£64–88** | do £22 |
-| 2 | śr | Hydrogen Pure Glow + Eye Radiance | £150 | **£99** | £51 |
+| 2 | śr | Exosensial (egzosomy) | £140 | **£110** | £30 |
 | 3 | czw | Microneedling | £95 | **£75** | £20 |
 | 4 | pt | Bon £100 = wartość £120 | £100 | **+£20 gratis** | £20 |
 | 5 | sob | Diamond Radiance Peel dla 2 osób | £140 | **£100** | £40 |
 | 6 | nd | Mikołajki: Eye Radiance gratis do zabiegu (6 osób) | £75 | **£0** | £75 |
 | 7 | pon | Hand Anti-Ageing Therapy | £70 / £95 | **£49 / £75** | £21 / £20 |
 | 8 | wt | RF Firming Lift | £90 | **£69** | £21 |
-| 9 | śr | Exosensial (egzosomy) | £140 | **£110** | £30 |
+| 9 | śr | Hydrogen Pure Glow + Eye Radiance | £150 | **£99** | £51 |
 | 10 | czw | Russian Lips | £150 | **£125** | £25 |
 | 11 | pt | Eternal Radiance Ritual: twarz + szyja w cenie twarzy | £200 | **£160** | £40 |
 | 12 | sob | Zabiegi na skórę głowy | £95 / od £190 | **£75 / od £160** | £20–30 |
@@ -50,9 +50,9 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 Wszystkie 17 Classic Facials −20%, np. Champanique £110 → £88, PorCerAmid £85 → £68, Glass Skin £90 → £72. Na otwarcie oferta dla najszerszej grupy klientek.
 EN: *Door 1: 20% off every classic facial*
 
-**2.12 (śr) · Glow Start**
-Hydrogen Pure Glow (£75) + Eye Radiance (£75): **£99 zamiast £150**. Zestaw, którego nie było w BF.
-EN: *Door 2: Hydrogen Pure Glow + Eye Radiance. £99 (worth £150)*
+**2.12 (śr) · Exosomes**
+Exosensial **£110 zamiast £140**. Hit wśród Advanced Facials.
+EN: *Door 2: Exosensial exosome facial £110*
 
 **3.12 (czw) · Microneedling**
 **£75 zamiast £95.** Dobry moment: zaczerwienienie zejdzie na długo przed świętami.
@@ -78,9 +78,9 @@ EN: *Door 7: Hand Anti-Ageing Therapy from £49*
 **£69 zamiast £90.** Lifting bez igieł, bez dni przerwy.
 EN: *Door 8: RF Firming Lift £69 (was £90)*
 
-**9.12 (śr) · Exosomes**
-Exosensial **£110 zamiast £140**. Hit wśród Advanced Facials.
-EN: *Door 9: Exosensial exosome facial £110*
+**9.12 (śr) · Glow Start**
+Hydrogen Pure Glow (£75) + Eye Radiance (£75): **£99 zamiast £150**. Zestaw, którego nie było w BF.
+EN: *Door 9: Hydrogen Pure Glow + Eye Radiance. £99 (worth £150)*
 
 **10.12 (czw) · Party Lips**
 Russian Lips **£125 zamiast £150**. Limit 4 miejsca, zabieg najpóźniej do 19.12, żeby obrzęk zszedł przed świętami.

@@ -279,7 +279,7 @@ DAYS = ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'Mon
 OFFERS = {
  1: ('Every Classic Facial', '17 facials, from Champanique to Glass Skin', '−20%', None, None, 'from £64'),
  2: ('Exosensial', 'Exosome facial for renewed, radiant skin', '£110', '£140', 'strike', None),
- 3: ('Microneedling', 'Smoother texture &amp; refined pores, glowing well before Christmas', '£75', '£95', 'strike', None),
+ 3: ('Microneedling', 'Smoother texture &amp; refined pores before Christmas', '£75', '£95', 'strike', None),
  4: ('Gift Voucher Bonus', 'Buy a £100 gift voucher, get £120 to spend', '£120', '£100', 'pay', 'Valid for 6 months'),
  5: ('Diamond Radiance Peel<br>for Two', 'Bring your bestie, treat together or separately', '£100', '£140', 'strike', '£50 per person'),
  6: ('St Nicholas Surprise', 'Free Eye Radiance with any treatment from £80', 'FREE', '£75', 'worth', 'First 6 bookings only'),
@@ -507,4 +507,6 @@ if __name__ == '__main__':
     reminder_story()
     door_story(2)
     door_story(2, post=True)
+    door_story(3)
+    door_story(3, post=True)
     print('ok')

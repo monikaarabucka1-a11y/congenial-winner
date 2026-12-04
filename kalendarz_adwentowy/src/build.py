@@ -499,6 +499,46 @@ def reminder_story():
              '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">BOOK TODAY · TREATMENT BY 31 JAN 2027</div></div>')
     page('door_01_przypomnienie', W, H, body)
 
+def reminder_04():
+    W, H = 1080, 1920
+    rng = random.Random(504)
+    sv = [f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{DEFS}', dust(rng, W, H, 170)]
+    for x, L, rr, k in [(90, 190, 30, 'gold'), (170, 300, 22, 'em'), (245, 130, 17, 'pearl'), (110, 420, 14, 'star'),
+                        (990, 210, 30, 'gold'), (910, 300, 22, 'wine'), (835, 130, 17, 'pearl'), (970, 420, 14, 'star')]:
+        sv.append(bauble(x, 0, L, rr, k))
+    sv.append(f'<ellipse cx="540" cy="1050" rx="520" ry="560" fill="#d9a35a" opacity=".16" filter="url(#big)"/>')
+    py0, py1 = 640, 1330
+    sv.append(garland_along(rng, swag_points(120, 960, py0 - 8, 0, step=30), density=1.0, scale=.8, spread=.7))
+    for x, L, rr, k in [(150, 30, 20, 'gold'), (930, 30, 20, 'gold'), (215, 12, 13, 'em'), (865, 12, 13, 'em')]:
+        sv.append(bauble(x, py0 + 8, L, rr, k))
+    for x, y, sz in [(85, 1530, 14), (995, 1560, 12), (80, 900, 10), (1000, 1000, 12)]:
+        sv.append(sparkle(x, y, sz))
+    sv.append('</svg>')
+    body = ''.join(sv) + '<div class="frame"></div>'
+    body += '<div class="logo" style="top:178px;width:300px"><img src="../logo.png"></div>'
+    body += '<div class="kick" style="top:288px;font-size:20px">THE ADVENT CALENDAR · DOOR 4</div>'
+    body += ('<div class="z serif foil" style="left:0;right:0;top:335px;text-align:center;font-size:118px;font-style:italic;'
+             'line-height:1.05;font-weight:400">Last chance</div>')
+    body += ('<div class="z corm" style="left:0;right:0;top:478px;text-align:center;font-size:44px;font-style:italic;color:#f3e3c6">'
+             'Door 4 closes at midnight</div>')
+    steps = ''.join(
+        f'<div style="display:flex;align-items:center;gap:26px;margin-top:22px">'
+        f'<div class="serif foil" style="width:64px;height:64px;border-radius:50%;border:1.5px solid rgba(216,173,116,.7);display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:600">{i}</div>'
+        f'<div class="corm" style="font-size:38px;color:#f6eee2">{t}</div></div>'
+        for i, t in [(1, 'Send me “ADVENT 4”'), (2, 'Pay £100 by card'), (3, 'Your e-voucher arrives instantly')])
+    body += (f'<div class="z" style="left:150px;right:150px;top:{py0+40}px;height:{py1-py0-40}px;padding:40px 56px 0;'
+             'background:rgba(8,16,12,.62);border:1.5px solid rgba(216,173,116,.6);border-radius:22px;text-align:center;'
+             'box-shadow:0 20px 50px rgba(0,0,0,.5), inset 0 0 0 7px rgba(8,16,12,.62), inset 0 0 0 8px rgba(216,173,116,.25)">'
+             '<div style="font-size:20px;letter-spacing:.34em;color:#d8ad74;font-weight:600;padding-left:.34em">GIFT VOUCHER BONUS</div>'
+             '<div style="margin-top:10px;white-space:nowrap"><span style="font-size:30px;letter-spacing:.2em;color:#bfae98;margin-right:22px;vertical-align:40px">PAY £100 · GET</span>'
+             '<span class="serif foil" style="font-size:150px;font-weight:600;line-height:1.05">£120</span></div>'
+             '<div style="font-size:20px;letter-spacing:.2em;color:#f1d49e;text-transform:uppercase;white-space:nowrap">✦ Valid 6 months · any treatment ✦</div>'
+             '<div style="height:1px;background:rgba(216,173,116,.4);margin:34px 0 10px"></div>'
+             f'<div style="text-align:left;display:inline-block">{steps}</div></div>')
+    body += ('<div class="z" style="left:0;right:0;top:1420px;text-align:center"><span class="pill">SEND “ADVENT 4”</span>'
+             '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">TODAY ONLY · PERFECT LAST-MINUTE GIFT</div></div>')
+    page('door_04_przypomnienie', W, H, body)
+
 if __name__ == '__main__':
     announcement('zapowiedz_story', 1080, 1920, story=True)
     announcement('post_start_jutro', 1080, 1350)
@@ -514,4 +554,5 @@ if __name__ == '__main__':
     for n in range(5, 14):  # 5–13 grudnia
         door_story(n)
         door_story(n, post=True)
+    reminder_04()
     print('ok')

@@ -321,7 +321,8 @@ S.push(`${fade('inset:0;background:radial-gradient(ellipse at 50% 35%,#fffaf0 0%
   ${bottomBand(`<div style="display:flex;align-items:center;gap:14px">${ic('chat', 40, '#e2c48f')}<span class="cz gl" style="font-size:30px">Send “ADVENT 9”</span></div>`)}
   ${counter('08 / 08')}${frame()}`);
 
-(async () => {
+module.exports = {CSS, HEAD, I, ic, pearl, ring, arrow, bokeh, glitter, spark, frame, LOGO, ph, fade, brush, seal, gsph, bub, glowBg, artH, bottomBand, sprig, bauble, garland, giftBox};
+if (require.main === module) (async () => {
   const b = await chromium.launch();
   const only = process.argv[2];
   fs.mkdirSync(OUTDIR, {recursive: true});

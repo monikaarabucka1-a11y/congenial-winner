@@ -67,26 +67,39 @@ Individual results vary.
 
 ---
 
-## E3 · śr 9.12 · Karuzela „Not every cleanse is the same”
+## E3 · Karuzela „Not every cleanse is the same” (8 slajdów)
+
+**Hook (pierwsza linijka opisu, do wyboru):**
+1. Your cleanser isn't cleaning your skin. Not properly, anyway. 🫧 (polecany)
+2. Unpopular opinion: that face scrub is doing more damage than good.
+3. If your "deep cleansing facial" was just steam and a scrub, it wasn't deep.
 
 **Opis (EN):**
-Not all cleansing facials are the same 🫧
+Your cleanser isn't cleaning your skin. Not properly, anyway. 🫧
 
-Hydrogen, ultrasound or diamond: which one does YOUR skin need? Swipe for my quick guide 👉
+I know, you double cleanse, you've got the £30 oil cleanser and the 10-step routine. But a cleanser sits on the surface for 60 seconds. Sebum, SPF, make-up and dead cells build up deep inside the pore, and no bottle on your bathroom shelf can lift them out.
 
-✦ Oily, congested or tired → Hydrogen Pure Glow
-✦ Sensitive or reactive → SonoSilk Crystal Cleanse
-✦ Rough or dull → Diamond Radiance Peel
+And please, put the grainy scrub down. Scrubbing winter skin doesn't clean it deeper. It just damages your barrier. 🙅‍♀️
 
-Not sure? Send me "CLEAN" and I'll tell you which one suits you 🤍
+That's what a professional cleanse is for. But not every cleanse is the same:
 
-🔖 Save this for your next booking
+🫧 Oily, congested or grey skin → Hydrogen Pure Glow £75
+〰️ Sensitive or reactive skin → SonoSilk Crystal Cleanse £65
+💎 Rough, uneven or dull skin → Diamond Radiance Peel £70
 
-🎄 Door 9 today only: Hydrogen Pure Glow + Eye Radiance £99 (worth £150). Send "ADVENT 9".
+Once every 4 weeks, in rhythm with your skin's 28-day cycle, is all it takes.
+
+👉 Not sure which one is yours? Comment "CLEAN" or send it to me in a DM and I'll tell you which one suits your skin. Free, honest advice, no hard sell.
+
+🔖 Save this before your next booking, and send it to the friend who still uses an apricot scrub 😅
+
+🎄 Door 9 (9.12 only): Hydrogen Pure Glow + Eye Radiance £99 (worth £150). Send "ADVENT 9".
 
 📍 Elysium Clinic, 5 Peckover St, Bradford
 
-#DeepCleansingFacial #HydrogenFacial #ClearSkin #FacialBradford #BradfordSkinClinic #BradfordAesthetics #WestYorkshireSkin #SkincareTips
+#DeepCleansingFacial #HydrogenFacial #ClearSkin #FacialBradford #BradfordSkinClinic #BradfordAesthetics #WestYorkshireSkin #SkincareTips #WinterSkincare
+
+**Pierwszy komentarz (przypnij):** Which one sounds like your skin: hydrogen, ultrasound or diamond? 👇
 
 ---
 

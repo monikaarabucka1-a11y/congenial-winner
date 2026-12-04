@@ -415,7 +415,7 @@ const STORIES = [
 (async () => {
   const b = await chromium.launch();
   const jobs = [];
-  E3.forEach((h, i) => jobs.push([h, `karuzela_E3_09-12/slajd_${i + 1}.png`, W, H]));
+  // E3 (karuzela 9.12) jest teraz w build_e3.js
   E4.forEach((h, i) => jobs.push([h, `karuzela_E4_12-12/slajd_${i + 1}.png`, W, H]));
   for (const [dir, set] of [['rolka_E1_07-12', E1], ['rolka_E2_08-12', E2]]) for (const bd of set) {
     jobs.push([boardFull(bd), `${dir}/pelne/${bd[0]}.png`, RW, RH]);

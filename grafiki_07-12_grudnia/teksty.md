@@ -9,7 +9,7 @@ Styl v3: krem + espresso + szampańskie złoto, zdjęcia wtopione w tło (bez ra
 |---|---|---|
 | `rolka_E1_07-12/` | pon 7.12, 19:30 | Plansze do rolki o dłoniach (5 sztuk) |
 | `rolka_E2_08-12/` | wt 8.12, 19:30 | Plansze do rolki o RF (4 sztuki + przed/po) |
-| `karuzela_E3_09-12/` | śr 9.12, 19:30 | Karuzela o oczyszczaniu, 9 slajdów (z OxiVelour Pro i Twoim zdjęciem) |
+| `karuzela_E3_09-12/` | śr 9.12, 19:30 | Karuzela o oczyszczaniu, 8 slajdów (styl v4 wg wzorów, skrypt `src/build_e3.js`) |
 | `karuzela_E4_12-12/` | sob 12.12, 19:30 | Karuzela o zimowych nawykach, 7 slajdów |
 | `stories/` | 7, 8, 9, 12.12 | Mini lekcje o 12:00 i odpowiedzi o 13:00 |
 
@@ -67,17 +67,16 @@ Individual results vary.
 
 ---
 
-## E3 · śr 9.12 · Karuzela „Hydrogen, ultrasound, diamond or oxygen?”
+## E3 · śr 9.12 · Karuzela „Not every cleanse is the same”
 
 **Opis (EN):**
 Not all cleansing facials are the same 🫧
 
-Hydrogen, ultrasound, diamond or oxygen: which one does YOUR skin need? Swipe for my quick guide 👉
+Hydrogen, ultrasound or diamond: which one does YOUR skin need? Swipe for my quick guide 👉
 
 ✦ Oily, congested or tired → Hydrogen Pure Glow
 ✦ Sensitive or reactive → SonoSilk Crystal Cleanse
 ✦ Rough or dull → Diamond Radiance Peel
-✦ Dehydrated or tired → OxiVelour Pro Oxygen Ritual
 
 Not sure? Send me "CLEAN" and I'll tell you which one suits you 🤍
 

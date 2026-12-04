@@ -1,7 +1,7 @@
 # Grafiki i opisy na 7–12 grudnia 2026
 
 Plan: dokument „Elysium Clinic: plan treści na grudzień 2026”, kody E1–E4.
-Styl jasny, szampańsko-złoty (kremowe tło, złote czcionki, ikony, perły i molekuły), wzorowany na postach Exosensial i Champanique. Źródła i skrypt: `src/build.js` (uruchom `node build.js`, żeby wyrenderować ponownie).
+Styl v3: krem + espresso + szampańskie złoto, zdjęcia wtopione w tło (bez ramek), ilustracje edukacyjne i złote ikony-medaliony. Źródła i skrypt: `src/build.js` (uruchom `node build.js`, żeby wyrenderować ponownie).
 
 ## Co jest w folderze
 
@@ -9,13 +9,13 @@ Styl jasny, szampańsko-złoty (kremowe tło, złote czcionki, ikony, perły i m
 |---|---|---|
 | `rolka_E1_07-12/` | pon 7.12, 19:30 | Plansze do rolki o dłoniach (5 sztuk) |
 | `rolka_E2_08-12/` | wt 8.12, 19:30 | Plansze do rolki o RF (4 sztuki + przed/po) |
-| `karuzela_E3_09-12/` | śr 9.12, 19:30 | Karuzela o oczyszczaniu, 8 slajdów |
+| `karuzela_E3_09-12/` | śr 9.12, 19:30 | Karuzela o oczyszczaniu, 9 slajdów (z OxiVelour Pro i Twoim zdjęciem) |
 | `karuzela_E4_12-12/` | sob 12.12, 19:30 | Karuzela o zimowych nawykach, 7 slajdów |
 | `stories/` | 7, 8, 9, 12.12 | Mini lekcje o 12:00 i odpowiedzi o 13:00 |
 
 Plansze do rolek są w dwóch wersjach:
 - `nakladki_na_wideo/`: przezroczyste PNG. Nakładasz je w CapCut lub Edits na swoje nagranie (górna część kadru, twarz i przyciski Instagrama zostają widoczne).
-- `pelne/`: pełne plansze na czarnym tle. Wstawiasz je między ujęciami albo robisz z nich całą rolkę (po 2–3 s na planszę + modny dźwięk).
+- `pelne/`: pełne plansze na jasnym tle z ciemnym pasem. Wstawiasz je między ujęciami albo robisz z nich całą rolkę (po 2–3 s na planszę + modny dźwięk).
 
 ---
 
@@ -67,16 +67,17 @@ Individual results vary.
 
 ---
 
-## E3 · śr 9.12 · Karuzela „Hydrogen, ultrasound or diamond?”
+## E3 · śr 9.12 · Karuzela „Hydrogen, ultrasound, diamond or oxygen?”
 
 **Opis (EN):**
 Not all cleansing facials are the same 🫧
 
-Hydrogen, ultrasound or diamond: which one does YOUR skin need? Swipe for my quick guide 👉
+Hydrogen, ultrasound, diamond or oxygen: which one does YOUR skin need? Swipe for my quick guide 👉
 
 ✦ Oily, congested or tired → Hydrogen Pure Glow
 ✦ Sensitive or reactive → SonoSilk Crystal Cleanse
 ✦ Rough or dull → Diamond Radiance Peel
+✦ Dehydrated or tired → OxiVelour Pro Oxygen Ritual
 
 Not sure? Send me "CLEAN" and I'll tell you which one suits you 🤍
 

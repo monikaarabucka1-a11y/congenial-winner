@@ -16,7 +16,8 @@ body{font-family:Montserrat,sans-serif;color:#2a1f17;overflow:hidden}
 .sc{font-family:'Great Vibes',cursive;line-height:1}
 .lb{font-size:22px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:#5e4b3b}
 .bd{font-family:'Cormorant Garamond',serif;font-weight:600;color:#3a2b20;line-height:1.2}
-.pearl{border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;
+.pearl::before{content:'';position:absolute;left:18%;top:10%;width:38%;height:24%;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.95),rgba(255,255,255,0) 70%);transform:rotate(-25deg)}
+.pearl{position:relative;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;
  background:radial-gradient(circle at 34% 28%,#ffffff 0%,#fdf7ee 35%,#efdfc6 75%,#dcc197 100%);
  box-shadow:inset 0 0 0 3px rgba(255,255,255,.85),0 0 0 1.5px rgba(176,138,82,.6),0 16px 28px -12px rgba(110,75,30,.45)}
 .ring{border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;border:2px solid #b8904f;background:rgba(255,251,244,.75);box-shadow:0 0 0 7px rgba(255,251,244,.45),0 0 0 8px rgba(184,144,79,.35)}
@@ -95,9 +96,14 @@ const I = {
   gift: '<rect x="10" y="26" width="44" height="28" rx="3"/><rect x="7" y="18" width="50" height="9" rx="2"/><path d="M32 18v36M32 18c-4-10-16-12-16-4 0 4 8 4 16 4ZM32 18c4-10 16-12 16-4 0 4-8 4-16 4Z"/>',
   eye: '<path d="M6 32s10-16 26-16 26 16 26 16-10 16-26 16S6 32 6 32Z"/><circle cx="32" cy="32" r="8"/>',
 };
-const ic = (k, sz, c = '#a67b3f', sw = 2) => `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
-const pearl = (k, sz) => `<div class="pearl" style="width:${sz}px;height:${sz}px">${ic(k, sz * .5, '#a67b3f', 2.2)}</div>`;
-const ring = (k, sz) => `<div class="ring" style="width:${sz}px;height:${sz}px">${ic(k, sz * .5, '#a67b3f', 1.9)}</div>`;
+let icn = 0;
+const ic = (k, sz, c = '#a67b3f', sw = 2) => {
+  if (c !== '#a67b3f') return `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+  const id = 'ig' + (icn++);
+  return `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64" fill="none" stroke="url(#${id})" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d9b56f"/><stop offset=".5" stop-color="#9a6f34"/><stop offset="1" stop-color="#c79c58"/></linearGradient></defs>${I[k]}</svg>`;
+};
+const pearl = (k, sz) => `<div class="pearl" style="width:${sz}px;height:${sz}px">${ic(k, sz * .56, '#a67b3f', 2.4)}</div>`;
+const ring = (k, sz) => `<div class="ring" style="width:${sz}px;height:${sz}px">${ic(k, sz * .56, '#a67b3f', 2.2)}</div>`;
 const arrow = (x, y) => `<svg class="a" style="left:${x}px;top:${y}px" width="44" height="20" viewBox="0 0 44 20"><path d="M2 10h34M28 3l9 7-9 7" fill="none" stroke="#b8904f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const bottomBand = (right = '<span class="sc" style="font-size:44px;color:#e9cd96">Clean skin, real glow</span>') => `<div class="a dark" style="left:0;right:0;bottom:0;height:118px;display:flex;align-items:center;justify-content:space-between;padding:0 70px">
   <div style="display:flex;align-items:center;gap:16px">${ic('pin', 40, '#e2c48f')}<div style="font-size:18px;letter-spacing:.24em;line-height:1.5;color:#f3e3c4">ELYSIUM CLINIC<br><span style="color:#cdb48a">5 PECKOVER ST · BRADFORD</span></div></div>
@@ -199,11 +205,11 @@ function treatment({no, opt, name, name2, tagline, price, bestIcon, best, art, s
      <div style="font-size:19px;letter-spacing:.12em;font-weight:600;color:#2a1f17;margin-top:18px;line-height:1.45">${t}</div></div>`).join('')}
   ${arrow(340, 960)}${arrow(650, 960)}
   <div class="a" style="left:40px;right:40px;top:1128px;height:100px;display:flex;align-items:center;justify-content:space-around">
-   ${benefits.map(([k, t], i) => `${i ? '<div style="width:1.5px;height:80px;background:linear-gradient(180deg,rgba(184,144,79,0),#b8904f,rgba(184,144,79,0))"></div>' : ''}<div style="display:flex;align-items:center;gap:16px">${ic(k, 50, '#a67b3f', 2)}<span class="bd" style="font-size:29px;line-height:1.05">${t}</span></div>`).join('')}</div>
+   ${benefits.map(([k, t], i) => `${i ? '<div style="width:1.5px;height:80px;background:linear-gradient(180deg,rgba(184,144,79,0),#b8904f,rgba(184,144,79,0))"></div>' : ''}<div style="display:flex;align-items:center;gap:16px">${ic(k, 58, '#a67b3f', 2.2)}<span class="bd" style="font-size:32px;line-height:1.02">${t}</span></div>`).join('')}</div>
   ${bottomBand()}
   ${counter(no)}${frame()}`;
 }
-S.push(treatment({no: '03 / 08', opt: 'Option 1', name: 'Hydrogen', name2: 'Pure Glow', tagline: 'FOR CLEAR, FRESH<br>AND GLOWING SKIN', price: '£75', bestIcon: 'pores', best: 'Oily, congested, grey &amp; tired skin', art: artH(810, 400),
+S.push(treatment({no: '03 / 08', opt: 'Option 1', name: 'Hydrogen', name2: 'Pure Glow', tagline: 'FOR CLEAR, FRESH<br>AND GLOWING SKIN', price: '£75', bestIcon: 'pores', best: 'Oily, congested, grey &amp; tired skin', art: artH(850, 410),
   seal: seal(940, 700, 108, 'Zero<br>downtime'),
   steps: [['bubbles', 'HYDROGEN WATER<br>LOOSENS OIL'], ['vacuum', 'GENTLE SUCTION<br>LIFTS IMPURITIES'], ['serum', 'SERUM INFUSION<br>FOR GLOW']],
   benefits: [['pores', 'Clear<br>pores'], ['drop', 'Deep<br>hydration'], ['glow', 'Instant<br>glow']]}));
@@ -217,8 +223,8 @@ S.push(treatment({no: '05 / 08', opt: 'Option 3', name: 'Diamond', name2: 'Radia
   benefits: [['layers', 'Even<br>texture'], ['glow', 'Brighter<br>tone'], ['sparkle', 'Make-up<br>sits better']]}));
 
 // 6 · GUIDE (as „5 things” layout)
-S.push(`${ph('z_model.jpg', 0, 560, 620, 790, 'auto 860px', '-150px 0')}
-  ${fade('left:0;top:560px;width:620px;height:790px;background:linear-gradient(180deg,#f3e6d2 0%,rgba(243,230,210,0) 28%),linear-gradient(270deg,rgba(243,230,210,1) 0%,rgba(243,230,210,0) 45%)')}
+S.push(`${ph('z_model.jpg', 0, 560, 620, 790, 'auto 860px', '-150px 0', 'filter:sepia(.28) saturate(.95) brightness(1.06)')}
+  ${fade('left:0;top:560px;width:620px;height:790px;background:linear-gradient(180deg,#f3e6d2 0%,rgba(243,230,210,.85) 12%,rgba(243,230,210,0) 40%),linear-gradient(90deg,rgba(243,230,210,.9) 0%,rgba(243,230,210,0) 10%),linear-gradient(270deg,rgba(243,230,210,1) 0%,rgba(243,230,210,0) 45%)')}
   ${bokeh(12, [0, 0, 1080, 600])}
   ${LOGO(415, 58, 250)}
   <div class="a" style="left:300px;top:225px;width:480px;height:2px;background:linear-gradient(90deg,rgba(184,144,79,0),#b8904f,rgba(184,144,79,0))"></div>
@@ -255,6 +261,27 @@ S.push(`${ph('gabinet.jpg', 0, 0, W, 600, '1300px auto', '-120px -200px')}
   ${counter('07 / 08')}${frame()}`);
 
 // 8 · ADVENT CTA
+function sprig(x, y, s, rot) {
+  let g = '';
+  for (let i = 0; i < 26; i++) {
+    const t = i / 26, bx = t * 360, by = t * 120;
+    for (const side of [-1, 1]) {
+      const len = 70 - t * 40;
+      g += `<path d="M${bx} ${by} q${10 * side} ${-len * .5 * side} ${len * .35} ${-len * side}" stroke="${i % 3 ? '#5f6e4c' : '#7d8b66'}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+      if (i % 2) g += `<circle cx="${bx + len * .35}" cy="${by - len * side}" r="3" fill="#ffffff" opacity=".85"/>`;
+    }
+  }
+  return `<svg class="a" style="left:${x}px;top:${y}px;overflow:visible;filter:drop-shadow(0 10px 12px rgba(60,50,30,.3))" width="1" height="1"><g transform="rotate(${rot}) scale(${s})"><path d="M0 0 Q180 50 360 120" stroke="#6b5a3e" stroke-width="7" fill="none"/>${g}</g></svg>`;
+}
+function bauble(x, y, len, r) {
+  return `<div class="a" style="left:${x - 1}px;top:${y}px;width:2px;height:${len}px;background:linear-gradient(180deg,rgba(184,144,79,.3),#b8904f)"></div>
+   <div class="a" style="left:${x - r * .28}px;top:${y + len - 4}px;width:${r * .56}px;height:${r * .36}px;border-radius:4px;background:linear-gradient(90deg,#8a6534,#f1d7a2,#9c7542)"></div>` + gsph(x, y + len + r * .3 + r - 4, r);
+}
+function garland() {
+  let s = '';
+  for (let i = 0; i <= 22; i++) { const x = 40 + i * 46, y = 30 + Math.sin(i / 22 * Math.PI) * 90; s += `<div class="a" style="left:${x - 14}px;top:${y - 14}px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,#fff6dc 0%,rgba(255,214,140,.9) 25%,rgba(255,214,140,0) 70%)"></div>`; }
+  return `<svg class="a" style="left:0;top:0" width="1080" height="160"><path d="M40 30 Q540 210 1052 30" stroke="#8a7a5a" stroke-width="2" fill="none" opacity=".6"/></svg>` + s;
+}
 function giftBox(x, y, s = 1) {
   return `<svg class="a" style="left:${x}px;top:${y}px;overflow:visible;filter:drop-shadow(0 26px 30px rgba(100,65,25,.35))" width="${300 * s}" height="${300 * s}" viewBox="0 0 300 300"><defs>
    <linearGradient id="gbx" x1="0" x2="1"><stop offset="0" stop-color="#efe3d0"/><stop offset=".45" stop-color="#fffdf8"/><stop offset="1" stop-color="#e2d2b8"/></linearGradient>
@@ -274,12 +301,11 @@ function dayTag(x, y) {
    <svg class="a" style="left:40px;top:-60px;overflow:visible" width="150" height="90" viewBox="0 0 150 90"><defs><linearGradient id="bw" x1="0" x2="1"><stop offset="0" stop-color="#a8793a"/><stop offset=".45" stop-color="#f3d9a3"/><stop offset="1" stop-color="#b8873f"/></linearGradient></defs>
     <path d="M75 50C55 10 5 5 10 35c4 22 40 18 65 15Z" fill="url(#bw)"/><path d="M75 50c20-40 70-45 65-15-4 22-40 18-65 15Z" fill="url(#bw)"/><path d="M75 50 50 90M75 50l25 40" stroke="url(#bw)" stroke-width="10" stroke-linecap="round"/><circle cx="75" cy="50" r="10" fill="#c99a55"/></svg></div>`;
 }
-S.push(`${ph('gabinet.jpg', 0, 0, W, H, 'auto 1350px', '-700px 0', 'filter:blur(7px) saturate(.8);transform:scale(1.06)')}
-  ${fade('inset:0;background:linear-gradient(180deg,rgba(248,239,226,.86) 0%,rgba(248,239,226,.93) 45%,rgba(244,232,214,.9) 100%)')}
+S.push(`${fade('inset:0;background:radial-gradient(ellipse at 50% 35%,#fffaf0 0%,#f7ead6 45%,#ead2ae 100%)')}${garland()}${sprig(-50, 250, .6, -40)}${sprig(-40, 300, .5, -18)}${bauble(80, 60, 120, 34)}${bauble(150, 60, 50, 22)}
   ${bokeh(26)}${glitter(0, 0, W, 500, 90)}
   ${LOGO(415, 58, 250)}
-  <div class="a sc g" style="left:0;right:200px;top:215px;text-align:center;font-size:118px;line-height:1.1;padding-bottom:10px">Advent Calendar</div>
-  <div class="a" style="left:170px;right:370px;top:375px"><div class="dv"><i></i><span style="font-size:22px;letter-spacing:.42em;font-weight:500;color:#5e4b3b">BEAUTY SURPRISES</span><i></i></div></div>
+  <div class="a sc g" style="left:150px;right:230px;top:225px;text-align:center;font-size:108px;line-height:1.1;padding-bottom:10px">Advent Calendar</div>
+  <div class="a" style="left:250px;right:330px;top:375px"><div class="dv"><i></i><span style="font-size:22px;letter-spacing:.42em;font-weight:500;color:#5e4b3b">BEAUTY SURPRISES</span><i></i></div></div>
   ${dayTag(820, 190)}
   ${brush(240, 450, 600, 104, '<span class="cz" style="font-size:44px;color:#3a2810;letter-spacing:.08em">Today’s surprise</span>')}
   <div class="a" style="left:0;right:0;top:580px;text-align:center">

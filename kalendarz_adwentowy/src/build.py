@@ -342,7 +342,7 @@ def leaf_svg(w, h, left=True):
             f'<circle cx="{kx}" cy="{h*.5}" r="7" fill="url(#bGold)"/>'
             f'</svg>')
 
-FINE = {4: 'TODAY ONLY · VOUCHER VALID 6 MONTHS', 20: 'TODAY ONLY · VOUCHER VALID 6 MONTHS',
+FINE = {4: 'TODAY ONLY · E-VOUCHER SENT INSTANTLY', 20: 'TODAY ONLY · VOUCHER VALID 6 MONTHS',
         10: 'TODAY ONLY · TREATMENT BY 19 DECEMBER', 13: 'TODAY ONLY · COURSE COMPLETED BY 30 APR 2027',
         23: 'TODAY ONLY · FOR JANUARY 2027 APPOINTMENTS', 24: 'TODAY ONLY · TREATMENT IN JANUARY 2027'}
 
@@ -509,4 +509,6 @@ if __name__ == '__main__':
     door_story(2, post=True)
     door_story(3)
     door_story(3, post=True)
+    door_story(4)
+    door_story(4, post=True)
     print('ok')

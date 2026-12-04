@@ -1,7 +1,7 @@
 # Grafiki i opisy na 7–12 grudnia 2026
 
 Plan: dokument „Elysium Clinic: plan treści na grudzień 2026”, kody E1–E4.
-Styl czarno-złoty, jak w listopadzie. Źródła i skrypt: `src/build.js` (uruchom `node build.js`, żeby wyrenderować ponownie).
+Styl jasny, szampańsko-złoty (kremowe tło, złote czcionki, ikony, perły i molekuły), wzorowany na postach Exosensial i Champanique. Źródła i skrypt: `src/build.js` (uruchom `node build.js`, żeby wyrenderować ponownie).
 
 ## Co jest w folderze
 

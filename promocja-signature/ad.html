@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0b0907;font-family:Montserrat,sans-serif;color:#f4ece0}
+.c{position:relative;width:1080px;height:1350px;
+ background:radial-gradient(ellipse 70% 45% at 50% 40%,#3a2a18 0%,#1a130c 45%,#0b0907 80%)}
+.gold{background:linear-gradient(180deg,#f7e3b5 0%,#d9ac67 45%,#a8763a 75%,#e8c48a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.frame{position:absolute;inset:34px;border:1.5px solid rgba(217,172,103,.55);border-radius:6px}
+.frame:after{content:"";position:absolute;inset:10px;border:1px solid rgba(217,172,103,.18);border-radius:3px}
+.bub{position:absolute;border-radius:50%;
+ background:radial-gradient(circle at 32% 30%,rgba(255,244,220,.55),rgba(217,172,103,.12) 45%,rgba(217,172,103,0) 70%);
+ border:1px solid rgba(232,196,138,.35)}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#f7e3b5;box-shadow:0 0 12px 3px rgba(247,227,181,.6)}
+.logo{position:absolute;top:84px;left:50%;transform:translateX(-50%);width:330px;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse 60% 62% at 50% 50%,#000 60%,transparent 100%)}
+.tag{position:absolute;top:238px;width:100%;text-align:center;font-size:21px;letter-spacing:9px;font-weight:600;color:#d9ac67}
+h1{position:absolute;top:286px;width:100%;text-align:center;font-family:'Playfair Display',serif;font-weight:700;font-size:112px;line-height:1.0}
+h1 i{display:block;font-weight:500;font-size:68px;margin-top:10px}
+.steps{position:absolute;top:560px;left:110px;right:110px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px 18px}
+.steps div{display:flex;align-items:center;justify-content:center;height:74px}
+.steps div{border:1px solid rgba(217,172,103,.4);border-radius:40px;padding:0 8px;text-align:center;font-size:19px;font-weight:500;background:rgba(20,14,9,.55)}
+.res{position:absolute;top:740px;width:100%;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:31px;color:#ecdcc0;line-height:1.5}
+.res b{color:#d9ac67;font-style:normal;margin:0 12px}
+.price{position:absolute;top:880px;left:50%;transform:translateX(-50%);width:640px;height:230px;border-radius:14px;
+ background:linear-gradient(135deg,#f3dba6 0%,#d4a35c 40%,#a8763a 70%,#e6c286 100%);
+ box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 80px rgba(217,172,103,.25);display:flex;align-items:center;justify-content:center;gap:42px;padding-right:20px;color:#1b130b}
+.old{text-align:center}
+.old small{display:block;font-size:19px;letter-spacing:4px;font-weight:600}
+.old s{font-size:58px;font-weight:600;text-decoration-thickness:4px;opacity:.6}
+.sep{width:2px;height:140px;background:rgba(27,19,11,.35)}
+.new{text-align:center}
+.new small{display:block;font-size:19px;letter-spacing:4px;font-weight:700}
+.new span{font-family:'Playfair Display',serif;font-size:136px;font-weight:700;line-height:1}
+.badge{position:absolute;top:840px;right:140px;width:128px;height:128px;border-radius:50%;background:#0b0907;border:2px solid #d9ac67;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(12deg);box-shadow:0 8px 30px rgba(0,0,0,.6)}
+.badge b{font-size:38px;font-weight:700}
+.badge em{font-style:normal;font-size:15px;letter-spacing:2px;color:#d9ac67;font-weight:600}
+.cta{position:absolute;top:1160px;width:100%;text-align:center}
+.cta div{display:inline-block;padding:22px 64px;border:2px solid #d9ac67;border-radius:50px;font-size:25px;letter-spacing:5px;font-weight:700;color:#f4ece0}
+.foot{position:absolute;bottom:62px;width:100%;text-align:center;font-size:17px;letter-spacing:4px;color:rgba(236,220,192,.6)}
+</style></head><body><div class="c">
+<div class="frame"></div>
+<div class="bub" style="width:150px;height:150px;left:58px;top:400px"></div>
+<div class="bub" style="width:70px;height:70px;left:200px;top:340px"></div>
+<div class="bub" style="width:36px;height:36px;left:80px;top:760px"></div>
+<div class="bub" style="width:120px;height:120px;right:70px;top:330px"></div>
+<div class="bub" style="width:50px;height:50px;right:150px;top:480px"></div>
+<div class="bub" style="width:28px;height:28px;right:84px;top:540px"></div>
+<div class="spark" style="left:260px;top:250px"></div>
+<div class="spark" style="right:250px;top:200px"></div>
+<div class="spark" style="left:90px;top:840px"></div>
+<div class="spark" style="right:100px;top:1180px"></div>
+<div class="spark" style="left:160px;top:1230px"></div>
+<img class="logo" src="logo.png">
+<div class="tag">ZABIEG 6 W 1</div>
+<h1><span class="gold">Elysium</span><i class="gold">Signature Treatment</i></h1>
+<div class="steps">
+ <div>Oczyszczanie wodorowe</div><div>Infuzja tlenowa</div><div>Mezoterapia nanoigłowa</div>
+ <div>Masaż dermotlenowy</div><div>Terapia światłem LED</div><div>Maska algowa</div>
+</div>
+<div class="res">mniej zmarszczek<b>✦</b>wyrównany koloryt<br>skóra bez zaskórników<b>✦</b>zwężone pory</div>
+<div class="price">
+ <div class="old"><small>CENA REGULARNA</small><s>£140</s></div>
+ <div class="sep"></div>
+ <div class="new"><small>TYLKO TERAZ</small><span>£80</span></div>
+</div>
+<div class="badge"><b class="gold">-43%</b><em>PROMO</em></div>
+<div class="cta"><div>ZAREZERWUJ WIZYTĘ</div></div>
+<div class="foot">ELYSIUM CLINIC · LICZBA MIEJSC OGRANICZONA</div>
+</div></body></html>

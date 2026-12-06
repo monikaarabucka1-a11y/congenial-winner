@@ -103,6 +103,6 @@ ELYSIUM Clinic
 
 ### Alternatywne hooki do wersji D (pierwsze zdanie)
 
-- Twoja skóra po zimie potrzebuje czegoś więcej niż kremu? Ten zabieg robi 6 rzeczy naraz ✨
+- 6 zabiegów. 1 wizyta. £79 zamiast £140 – i skóra, która znów ma blask ✨
 - Jedna wizyta, 6 zabiegów i skóra, która w końcu odzyskuje blask 🤍
 - Święta tuż-tuż. Twoja skóra może na nie wyglądać świeżo i promiennie – po jednej wizycie ✨

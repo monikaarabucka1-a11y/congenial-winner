@@ -2,7 +2,7 @@
 
 ## Tekst główny – wersja A (krótka, na sprzedaż)
 
-6 zabiegów w jednej wizycie – teraz £80 zamiast £140 ✨
+6 zabiegów w jednej wizycie – teraz £79 zamiast £140 ✨
 
 Elysium Signature Treatment to nasz najbardziej kompleksowy zabieg na twarz:
 💧 oczyszczanie wodorowe
@@ -33,7 +33,7 @@ Skóra po zabiegu jest czysta, świeża i promienna ✨
 ✔️ skóra bez zaskórników
 ✔️ zwężone pory
 
-Teraz tylko £80 zamiast £140. Liczba miejsc ograniczona – zarezerwuj swój termin już dziś 💛
+Teraz tylko £79 zamiast £140 – taniej o £61. Liczba miejsc ograniczona – zarezerwuj swój termin już dziś 💛
 
 📍 Elysium Clinic
 5 Peckover St., BD1 5BE Bradford
@@ -41,18 +41,20 @@ Teraz tylko £80 zamiast £140. Liczba miejsc ograniczona – zarezerwuj swój t
 
 ## Tekst główny – wersja C (bardzo krótka, do Stories / Reels)
 
-Twoja skóra zasługuje na reset ✨ 6 zabiegów w 1 wizycie – teraz £80 zamiast £140. Liczba miejsc ograniczona! 📞 07505 779013, Bradford
+Twoja skóra zasługuje na reset ✨ 6 zabiegów w 1 wizycie – teraz £79 zamiast £140. Liczba miejsc ograniczona! 📞 07505 779013, Bradford
 
 ## Nagłówek (do 40 znaków)
 
-- 6 zabiegów w 1 – teraz tylko £80
-- Promienna skóra za £80 zamiast £140
-- Elysium Signature Treatment -43%
+- 6 zabiegów w 1 – teraz £79
+- Promienna skóra za £79 zamiast £140
+- Taniej o £61 – zabieg 6 w 1
+- Zabieg na twarz taniej o £61
+- Signature Treatment – tylko £79
 
 ## Opis (pod nagłówkiem, do 30 znaków)
 
 - Liczba miejsc ograniczona
-- Oszczędzasz £60
+- Taniej o £61
 - Bradford · 07505 779013
 
 ## Przycisk (CTA)

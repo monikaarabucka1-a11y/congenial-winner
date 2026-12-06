@@ -17,7 +17,7 @@ Results you'll love:
 ✔️ visibly minimised pores
 
 💰 Usually: £140
-🔥 NOW ONLY: £80!
+🔥 NOW ONLY: £79 – save £61!
 
 Spaces at this price are limited, so don't wait!
 📩 Send us a message or give us a call to book your appointment.

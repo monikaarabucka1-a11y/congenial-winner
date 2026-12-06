@@ -17,7 +17,7 @@ Efekty, które pokochasz:
 ✔️ zwężone pory
 
 💰 Cena regularna: £140
-🔥 W PROMOCJI: tylko £80!
+🔥 W PROMOCJI: tylko £79 – taniej o £61!
 
 Liczba miejsc w promocyjnej cenie jest ograniczona – nie czekaj!
 📩 Napisz do nas wiadomość lub zadzwoń, żeby zarezerwować wizytę.

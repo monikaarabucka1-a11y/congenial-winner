@@ -4,7 +4,7 @@
 
 Do świąt zostały niecałe 3 tygodnie. Twoja skóra może być na nie gotowa po jednej wizycie ✨
 
-Elysium Signature Treatment to 6 zabiegów w jednej, 100% relaksującej godzinie:
+Elysium Signature Treatment to 6 zabiegów w jednej, w pełni relaksującej wizycie:
 💧 oczyszczanie wodorowe – pory czyste jak nigdy
 🫧 infuzja tlenowa – natychmiastowy blask
 ✨ mezoterapia nanoigłowa – składniki aktywne głęboko w skórze
@@ -33,11 +33,11 @@ Wychodzisz z gabinetu ze skórą, która jest:
 ✔️ gładsza
 ✔️ promienna i wyrównana w kolorycie
 ✔️ czysta, bez zaskórników
-✔️ z wyraźnie mniejszymi porami
+✔️ z mniej widocznymi porami
 
-Ta cena nie będzie dostępna długo, a miejsc jest ograniczona liczba.
+Ta cena nie będzie dostępna długo, a liczba miejsc jest ograniczona.
 
-👉 Kliknij „Wyślij wiadomość” i napisz „GLOW”. Zarezerwujemy Ci termin w 2 minuty.
+👉 Kliknij „Wyślij wiadomość” i napisz „GLOW”. Resztą zajmiemy się my.
 📞 Albo zadzwoń: 07505 779013
 
 📍 Elysium Clinic, 5 Peckover St., Bradford BD1 5BE

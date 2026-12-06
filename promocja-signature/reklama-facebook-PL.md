@@ -73,3 +73,36 @@ Ta cena nie będzie dostępna długo, a liczba miejsc jest ograniczona.
 - Jeśli promocja ma konkretną datę końca (np. 20 grudnia), dopisz ją zamiast „nie będzie dostępna długo”. Konkretny termin działa mocniej.
 - Grupa docelowa: kobiety 28–55 lat, język polski, w promieniu ok. 10–15 km od salonu (5 Peckover St., Bradford BD1 5BE).
 - Meta odrzuca reklamy, które sugerują, że odbiorca ma jakiś problem z wyglądem (np. „Masz zmarszczki?”, „Twoje pory są rozszerzone?”). Dlatego teksty opisują zabieg i jego efekty, a nie skórę odbiorcy. Przy ewentualnych zmianach warto się tego trzymać.
+
+---
+
+## Tekst główny – wersja D (tekst właścicielki z nowym hookiem i CTA)
+
+Ogrzewanie, mróz i zmęczenie widać na skórze najbardziej właśnie w grudniu. Wystarczy jedna wizyta, żeby przywrócić jej świeżość i blask, zanim zacznie się świąteczny sezon 🤍
+
+Elysium Signature Treatment to 6 zabiegów połączonych w jedną, relaksującą wizytę.
+
+Najpierw dokładnie oczyszczamy skórę wodorem, potem dotleniamy ją i wprowadzamy składniki aktywne mezoterapią nanoigłową. Na koniec masaż dermotlenowy, światło LED i kojąca maska algowa.
+
+Skóra po zabiegu jest czysta, świeża i promienna ✨
+✔️ redukcja zmarszczek
+✔️ wyrównany koloryt
+✔️ skóra bez zaskórników
+✔️ zwężone pory
+
+🎁 Teraz tylko £79 zamiast £140 – płacisz o £61 mniej.
+
+👉 Napisz do nas „GLOW” w wiadomości, a od razu wyślemy Ci wolne terminy.
+📞 Wolisz zadzwonić? 07505 779013
+
+Liczba miejsc w tej cenie jest ograniczona, a grudniowe terminy znikają najszybciej. Zarezerwuj swój już dziś 💛
+
+ELYSIUM Clinic
+📍 5 Peckover St., Bradford, BD1 5BE
+📞 07505 779013
+
+### Alternatywne hooki do wersji D (pierwsze zdanie)
+
+- Twoja skóra po zimie potrzebuje czegoś więcej niż kremu? Ten zabieg robi 6 rzeczy naraz ✨
+- Jedna wizyta, 6 zabiegów i skóra, która w końcu odzyskuje blask 🤍
+- Święta tuż-tuż. Twoja skóra może na nie wyglądać świeżo i promiennie – po jednej wizycie ✨

@@ -106,3 +106,20 @@ ELYSIUM Clinic
 - 6 zabiegów. 1 wizyta. £79 zamiast £140 – i skóra, która znów ma blask ✨
 - Jedna wizyta, 6 zabiegów i skóra, która w końcu odzyskuje blask 🤍
 - Święta tuż-tuż. Twoja skóra może na nie wyglądać świeżo i promiennie – po jednej wizycie ✨
+
+---
+
+## Tekst główny – wersja E (naturalny styl, jak pisany ręcznie)
+
+Kochane, grudzień to dla skóry ciężki miesiąc. Ogrzewanie, mróz, mało snu, a za chwilę święta i zdjęcia przy stole 🙈
+
+Dlatego mamy dla Was coś na ten czas. Nasz Elysium Signature Treatment, czyli 6 zabiegów na jednej wizycie, kosztuje teraz £79 zamiast £140.
+
+Co robimy? Najpierw oczyszczanie wodorowe, potem infuzja tlenowa i mezoterapia nanoigłowa. Do tego masaż dermotlenowy, lampa LED, a na koniec maska algowa. Ty leżysz i odpoczywasz, my robimy resztę 😊
+
+Po zabiegu skóra jest gładsza i czystsza, koloryt się wyrównuje, a pory i zaskórniki są dużo mniej widoczne. Drobne zmarszczki też ładnie się wygładzają.
+
+Miejsc w tej cenie mamy niewiele, więc jeśli chcesz się zapisać, napisz do nas na priv albo po prostu zadzwoń 07505 779013
+
+Elysium Clinic
+5 Peckover St., Bradford BD1 5BE

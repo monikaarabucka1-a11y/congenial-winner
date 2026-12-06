@@ -22,4 +22,8 @@ Results you'll love:
 Spaces at this price are limited, so don't wait!
 📩 Send us a message or give us a call to book your appointment.
 
+📍 Elysium Clinic
+5 Peckover St., Bradford BD1 5BE
+📞 07505 779013
+
 #ElysiumClinic #SignatureTreatment #Facial #Mesotherapy #OxygenFacial #HydrogenFacial #LEDTherapy #Skincare #GlowingSkin #FacialOffer #UKBeauty

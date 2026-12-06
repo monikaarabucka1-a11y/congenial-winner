@@ -22,4 +22,8 @@ Efekty, które pokochasz:
 Liczba miejsc w promocyjnej cenie jest ograniczona – nie czekaj!
 📩 Napisz do nas wiadomość lub zadzwoń, żeby zarezerwować wizytę.
 
+📍 Elysium Clinic
+5 Peckover St., BD1 5BE Bradford
+📞 07505 779013
+
 #ElysiumClinic #SignatureTreatment #zabiegnatwarz #mezoterapia #infuzjatlenowa #oczyszczaniewodorowe #terapiaLED #pielęgnacjaskóry #kosmetologia #promocja #glowingskin

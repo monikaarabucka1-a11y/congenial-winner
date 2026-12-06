@@ -16,6 +16,10 @@ Efekt? Gładsza skóra, wyrównany koloryt, mniej widoczne pory i zaskórniki.
 
 Liczba miejsc w promocyjnej cenie jest ograniczona. Zarezerwuj termin 👇
 
+📍 Elysium Clinic
+5 Peckover St., BD1 5BE Bradford
+📞 07505 779013
+
 ## Tekst główny – wersja B (z historią, budująca zaufanie)
 
 Zima, ogrzewanie i zmęczenie odbijają się na skórze. Ten zabieg przywraca jej świeżość i blask 🤍
@@ -31,9 +35,13 @@ Skóra po zabiegu jest czysta, świeża i promienna ✨
 
 Teraz tylko £80 zamiast £140. Liczba miejsc ograniczona – zarezerwuj swój termin już dziś 💛
 
+📍 Elysium Clinic
+5 Peckover St., BD1 5BE Bradford
+📞 07505 779013
+
 ## Tekst główny – wersja C (bardzo krótka, do Stories / Reels)
 
-Twoja skóra zasługuje na reset ✨ 6 zabiegów w 1 wizycie – teraz £80 zamiast £140. Liczba miejsc ograniczona!
+Twoja skóra zasługuje na reset ✨ 6 zabiegów w 1 wizycie – teraz £80 zamiast £140. Liczba miejsc ograniczona! 📞 07505 779013, Bradford
 
 ## Nagłówek (do 40 znaków)
 
@@ -45,6 +53,7 @@ Twoja skóra zasługuje na reset ✨ 6 zabiegów w 1 wizycie – teraz £80 zami
 
 - Liczba miejsc ograniczona
 - Oszczędzasz £60
+- Bradford · 07505 779013
 
 ## Przycisk (CTA)
 
@@ -55,5 +64,5 @@ Twoja skóra zasługuje na reset ✨ 6 zabiegów w 1 wizycie – teraz £80 zami
 
 - Na Facebooku widać tylko ok. 125 pierwszych znaków tekstu głównego, reszta jest pod „Zobacz więcej”. Dlatego cena i oferta są w pierwszym zdaniu.
 - Najlepiej puścić wersje A i B równolegle i po kilku dniach zostawić tę, która ma więcej rezerwacji.
-- Grupa docelowa: kobiety 28–55 lat, język polski, w promieniu ok. 10–15 km od salonu.
+- Grupa docelowa: kobiety 28–55 lat, język polski, w promieniu ok. 10–15 km od salonu (5 Peckover St., Bradford BD1 5BE).
 - Meta odrzuca reklamy, które sugerują, że odbiorca ma jakiś problem z wyglądem (np. „Masz zmarszczki?”, „Twoje pory są rozszerzone?”). Dlatego teksty opisują zabieg i jego efekty, a nie skórę odbiorcy. Przy ewentualnych zmianach warto się tego trzymać.

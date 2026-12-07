@@ -1,50 +1,36 @@
-# Posty do lokalnych grup na Facebooku
+# Posty do lokalnych grup na Facebooku (PL)
 
-## PL – wersja dłuższa (np. grupy „Polacy w Bradford”, „Polki w Yorkshire”)
+## Wersja dłuższa
 
-Dzień dobry wszystkim 😊
+Dzień dobry,
 
-Jestem z Elysium Clinic na 5 Peckover St. w centrum Bradford i chciałam się podzielić naszą grudniową promocją, bo może komuś się przyda przed świętami.
+zapraszamy do Elysium Clinic w centrum Bradford. W grudniu nasz autorski zabieg Elysium Signature Treatment jest dostępny w cenie promocyjnej £79 (cena regularna £140).
 
-Nasz zabieg Elysium Signature Treatment jest teraz za £79 zamiast £140. To 6 zabiegów na jednej wizycie: oczyszczanie wodorowe, infuzja tlenowa, mezoterapia nanoigłowa, masaż dermotlenowy, lampa LED i maska algowa.
+Zabieg łączy sześć etapów pielęgnacji w jednej wizycie:
+• oczyszczanie wodorowe
+• infuzję tlenową
+• mezoterapię nanoigłową
+• masaż dermotlenowy
+• terapię światłem LED
+• maskę algową
 
-Po zabiegu skóra jest gładsza i czystsza, koloryt się wyrównuje, a pory i zaskórniki są dużo mniej widoczne. No i można się porządnie zrelaksować 🙂
+Efektem jest gładsza i oczyszczona skóra, wyrównany koloryt, mniej widoczne pory i zaskórniki oraz wygładzenie drobnych zmarszczek. Sam zabieg jest przy tym bardzo relaksujący.
 
-Rozmawiamy po polsku, więc wszystko spokojnie wytłumaczymy na miejscu.
+Konsultacje i zabiegi prowadzimy w języku polskim.
 
-Miejsc w tej cenie mamy niewiele. Jeśli ktoś jest zainteresowany, zapraszam na priv albo pod numer 07505 779013.
+Liczba terminów w cenie promocyjnej jest ograniczona. Zapisy przyjmujemy telefonicznie i w wiadomości prywatnej.
 
-Jeśli ten post jest nie na miejscu, przepraszam adminów i proszę o usunięcie 🙏
+Elysium Clinic
+5 Peckover St., Bradford BD1 5BE
+tel. 07505 779013
 
-## PL – wersja krótka
+## Wersja krótka
 
-Hej! Elysium Clinic w Bradford (5 Peckover St.) ma w grudniu promocję na zabieg na twarz: 6 zabiegów w jednym za £79 zamiast £140 ✨ Oczyszczanie wodorowe, tlen, mezoterapia, LED i maska. Mówimy po polsku 😊 Zapisy na priv lub 07505 779013.
-
-## EN – longer version (e.g. "Bradford Community", "What's On in Bradford", local buy & sell groups)
-
-Hi everyone 😊
-
-I'm from Elysium Clinic on Peckover Street in Bradford city centre and just wanted to share our December offer in case it's useful for anyone before Christmas.
-
-Our Elysium Signature Treatment is now £79 instead of £140. It's 6 treatments in one appointment: a hydrogen cleanse, oxygen infusion, nano-needle mesotherapy, dermo-oxygen massage, LED light therapy and an algae mask.
-
-Afterwards your skin feels smoother and cleaner, your tone looks more even and pores and blackheads are much less visible. It's really relaxing too 🙂
-
-We've only got a limited number of spaces at this price. If you're interested, feel free to message me or give us a ring on 07505 779013.
-
-Elysium Clinic, 5 Peckover St., Bradford BD1 5BE
-
-Admins, please remove if this isn't allowed, thank you 🙏
-
-## EN – short version
-
-Hi all! Elysium Clinic in Bradford (5 Peckover St.) has a December facial offer: 6 treatments in one for £79 instead of £140 ✨ Hydrogen cleanse, oxygen, mesotherapy, LED and a mask. Message me or call 07505 779013 to book 😊
+Elysium Clinic w Bradford zaprasza na grudniową promocję. Elysium Signature Treatment, czyli sześć zabiegów na twarz w jednej wizycie, teraz w cenie £79 zamiast £140. W programie oczyszczanie wodorowe, infuzja tlenowa, mezoterapia nanoigłowa, masaż dermotlenowy, terapia LED i maska algowa. Obsługa w języku polskim. Zapisy: 07505 779013 lub w wiadomości prywatnej. 5 Peckover St., Bradford BD1 5BE.
 
 ## Wskazówki
 
-- Przed wrzuceniem przeczytaj regulamin grupy. Wiele grup pozwala na reklamy tylko w określone dni (np. „Promo Monday”) albo tylko w osobnym wątku.
-- Dodaj zdjęcie z zabiegu (to z kosmetyczką) albo grafikę 1:1. W grupach zdjęcie „z życia” zwykle działa lepiej niż grafika reklamowa.
-- Nie wklejaj identycznego tekstu do wielu grup tego samego dnia. Facebook może uznać to za spam. Lepiej 2–3 grupy dziennie i lekko zmieniony tekst.
-- Pisz z prywatnego profilu lub jako strona Elysium Clinic, zależnie od tego, na co pozwala grupa. Z prywatnego profilu posty zwykle mają większy zasięg.
-- Odpowiadaj szybko na komentarze. Każda odpowiedź podbija post w grupie.
-- Bez hashtagów, w grupach nic nie dają, a wyglądają jak reklama.
+- Przed publikacją sprawdź regulamin grupy. Wiele grup dopuszcza posty reklamowe tylko w wyznaczone dni.
+- Dołącz zdjęcie z gabinetu lub grafikę 1:1.
+- Nie publikuj identycznego tekstu w wielu grupach tego samego dnia, bo Facebook może oznaczyć go jako spam.
+- Odpowiadaj na komentarze możliwie szybko, każda odpowiedź zwiększa widoczność posta.

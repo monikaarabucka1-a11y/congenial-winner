@@ -558,4 +558,6 @@ if __name__ == '__main__':
                    'Valid 6 months · any treatment', ['Send me “ADVENT 4”', 'Pay £100 by card', 'Your e-voucher arrives instantly'], 'TODAY ONLY · PERFECT LAST-MINUTE GIFT')
     reminder_offer(5, 'DIAMOND RADIANCE PEEL FOR TWO', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£140</span>', '£100',
                    '£50 per person', ['Send me “ADVENT 5”', 'Tag your bestie', 'Come together or separately'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
+    reminder_offer(7, 'PARTY HANDS · HAND THERAPY', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£70</span>', '£49',
+                   'With mesotherapy £75 (was £95)', ['Send me “ADVENT 7”', 'Choose classic or with meso', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     print('ok')

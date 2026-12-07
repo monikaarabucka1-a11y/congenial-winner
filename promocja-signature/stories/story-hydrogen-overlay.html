@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff}
+body.preview{background:url(bgframe.jpg) center/cover}
+.g{position:absolute;inset:0;opacity:0;animation:fade .5s ease-out forwards;
+ background:linear-gradient(180deg,rgba(11,9,7,.9) 0%,rgba(11,9,7,.72) 30%,rgba(11,9,7,.45) 42%,rgba(11,9,7,0) 54%,rgba(11,9,7,0) 60%,rgba(11,9,7,.8) 82%,rgba(11,9,7,.95) 100%)}
+@keyframes fade{to{opacity:1}}
+.logo{position:absolute;top:210px;left:50%;width:300px;transform:translate(-50%,-30px);opacity:0;mix-blend-mode:lighten;
+ -webkit-mask-image:radial-gradient(ellipse 60% 62% at 50% 50%,#000 60%,transparent 100%);
+ animation:logo .8s .2s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes logo{to{opacity:1;transform:translate(-50%,0)}}
+.q1{position:absolute;top:370px;width:100%;text-align:center;font-size:50px;font-weight:600;letter-spacing:1px}
+.q1 span{display:inline-block;opacity:0;transform:translateY(40px) scale(.7);filter:blur(8px);margin:0 8px;
+ animation:word .6s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes word{to{opacity:1;transform:none;filter:blur(0)}}
+.q2{position:absolute;top:440px;width:100%;text-align:center;font-family:'Playfair Display',serif;font-weight:700;font-size:150px;line-height:1.02}
+.q2 .ln{display:block;white-space:nowrap}
+.q2 .ch{display:inline-block;opacity:0;transform:translateY(80px) rotate(8deg);
+ background:linear-gradient(100deg,#a8763a 0%,#e8c48a 30%,#fff6dc 45%,#e8c48a 60%,#a8763a 100%);background-size:300% 100%;
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 6px 18px rgba(0,0,0,.55));
+ animation:ch .7s cubic-bezier(.2,1.3,.4,1) forwards, shine 2.6s 2.4s linear infinite}
+@keyframes ch{to{opacity:1;transform:none}}
+@keyframes shine{0%{background-position:100% 0}100%{background-position:-100% 0}}
+.line{position:absolute;top:790px;left:50%;height:3px;width:0;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#e8c48a,transparent);
+ animation:line .9s 2.0s ease-out forwards}
+@keyframes line{to{width:520px}}
+.bub{position:absolute;bottom:-80px;border-radius:50%;opacity:0;
+ background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.9),rgba(200,235,255,.25) 40%,rgba(200,235,255,.05) 70%);
+ border:1.5px solid rgba(255,255,255,.55);box-shadow:0 0 12px rgba(180,225,255,.35);
+ animation:rise linear infinite}
+@keyframes rise{0%{transform:translate(0,0) scale(.6);opacity:0}10%{opacity:.9}50%{transform:translate(var(--dx),-1000px) scale(1)}90%{opacity:.8}100%{transform:translate(calc(var(--dx)*-.5),-2050px) scale(1.1);opacity:0}}
+.tap{position:absolute;top:1160px;left:50%;transform:translate(-50%,30px);opacity:0;display:flex;flex-direction:column;align-items:center;gap:14px;
+ animation:tapin .7s 3.0s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes tapin{to{opacity:1;transform:translate(-50%,0)}}
+.tap .pill{padding:16px 38px;border-radius:50px;background:rgba(11,9,7,.6);border:2px solid #d9ac67;font-size:30px;font-weight:700;letter-spacing:4px;color:#fbf0d9;
+ animation:pulse 1.4s 3.7s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(217,172,103,.6)}50%{box-shadow:0 0 0 18px rgba(217,172,103,0)}}
+.tap svg{width:54px;height:54px;animation:bounce 1s 3.7s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(14px)}}
+.offer{position:absolute;top:1530px;left:90px;right:90px;text-align:center;opacity:0;transform:translateY(60px);
+ animation:offer .8s 5.2s cubic-bezier(.2,1.2,.4,1) forwards}
+@keyframes offer{to{opacity:1;transform:none}}
+.offer .t{font-size:27px;font-weight:600;letter-spacing:1px;color:#f4ece0}
+.offer .t b{color:#e8c48a}
+.offer .p{margin-top:16px;display:inline-flex;align-items:baseline;gap:22px;padding:14px 40px;border-radius:14px;
+ background:linear-gradient(135deg,#f3dba6 0%,#d4a35c 40%,#a8763a 70%,#e6c286 100%);color:#1b130b;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.offer .p s{font-size:34px;font-weight:600;opacity:.6;text-decoration-thickness:3px}
+.offer .p span{font-family:'Playfair Display',serif;font-size:66px;font-weight:700;line-height:1}
+.offer .p em{font-style:normal;font-size:20px;font-weight:700;letter-spacing:3px}
+.spark{position:absolute;width:10px;height:10px;opacity:0;animation:tw 1.8s ease-in-out infinite}
+.spark:before,.spark:after{content:"";position:absolute;left:50%;top:50%;background:#fff6dc;border-radius:2px;transform:translate(-50%,-50%)}
+.spark:before{width:34px;height:3px}.spark:after{width:3px;height:34px}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+</style></head><body>
+<div class="g"></div>
+<div id="bubbles"></div>
+<img class="logo" src="logo.png">
+<div class="q1"><span style="animation-delay:.7s">Have</span><span style="animation-delay:.82s">you</span><span style="animation-delay:.94s">ever</span><span style="animation-delay:1.06s">had</span><span style="animation-delay:1.18s">a</span></div>
+<div class="q2" id="q2"></div>
+<div class="line"></div>
+<div class="spark" style="left:150px;top:520px;animation-delay:2.4s"></div>
+<div class="spark" style="right:140px;top:700px;animation-delay:3.1s"></div>
+<div class="spark" style="left:200px;top:770px;animation-delay:3.8s"></div>
+<div class="tap"><div class="pill">VOTE BELOW</div>
+<svg viewBox="0 0 24 24" fill="none" stroke="#e8c48a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5 12l7 7 7-7"/></svg></div>
+<div class="offer"><div class="t">Part of our 6-in-1 <b>Elysium Signature Treatment</b></div>
+<div class="p"><s>£140</s><span>£79</span><em>THIS DECEMBER</em></div></div>
+<script>
+const q2=document.getElementById('q2');let d=1.35;
+['Hydrogen','Facial?'].forEach(w=>{const ln=document.createElement('span');ln.className='ln';
+ [...w].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;s.style.animationDelay=d.toFixed(2)+'s, '+(2.4+d*0.15).toFixed(2)+'s';d+=0.045;ln.appendChild(s)});
+ q2.appendChild(ln);d+=0.1});
+const B=document.getElementById('bubbles');let seed=7;const r=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
+for(let i=0;i<26;i++){const b=document.createElement('div');b.className='bub';const sz=10+r()*44;
+ b.style.cssText=`width:${sz}px;height:${sz}px;left:${r()*1040}px;--dx:${(r()-.5)*120}px;animation-duration:${6+r()*6}s;animation-delay:${-r()*10}s`;B.appendChild(b)}
+window.setT=t=>{document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000})};
+</script></body></html>

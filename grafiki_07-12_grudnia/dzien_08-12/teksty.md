@@ -35,3 +35,25 @@ Individual results vary.
 #RFSkinTightening #Radiofrequency #CollagenBoost #NonSurgicalFacelift #BradfordSkinClinic #BradfordAesthetics #WestYorkshireSkin #AdventCalendar
 
 **Przypięty komentarz:** Needles or no needles: what's your vote? 💉 / 🙅‍♀️
+
+## Dodatkowa rolka-trend „Do you have a team?” (Twoje nagranie) · wt 8.12 ok. 13:00
+**Opis (EN):**
+Small business owners, you know exactly how this goes 😂
+
+Meet the team behind Elysium Clinic:
+🎨 Canva: Head of Design
+🤖 ChatGPT: copywriter on call
+🛠️ My husband: IT, deliveries, flat-pack furniture and moral support
+👩🏼 Me: everything else, including your skin
+
+Every treatment, every post and every reply to your messages is me. So when you book at Elysium, you get me every single time, not whoever's on shift 🤍
+
+👇 Tag a small business owner who needs to see this, and tell me: who's the MVP of your team?
+
+🎄 PS Door 8 is open today: RF Firming Lift £69 (was £90). Send "ADVENT 8".
+
+📍 Elysium Clinic, 5 Peckover St, Bradford
+
+#SmallBusinessUK #SupportSmallBusiness #WomenInBusiness #SmallBusinessOwner #BehindTheScenes #SkinTherapist #BradfordSmallBusiness #BradfordSkinClinic #WestYorkshire
+
+**Przypięty komentarz:** Honestly, the husband deserves a pay rise 😂 Who's in your team? 👇

@@ -118,6 +118,27 @@
   .gifts .seal { width: 12mm; height: 12mm; border: .25mm dashed var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 4pt; letter-spacing: .15em; color: var(--muted); text-transform: uppercase; flex: none; }
   .gifts .note { text-align: center; font-size: 4.6pt; color: var(--muted); margin-top: 3.4mm; letter-spacing: .05em; line-height: 1.5; }
 
+  /* domowa rutyna */
+  .routine .head { margin-bottom: 3mm; }
+  .rcols { display: flex; gap: 3mm; }
+  .rcol { flex: 1; border: .25mm solid var(--gold); background: linear-gradient(180deg, #fffdf8, #f7eedc); padding: 2.4mm 2.2mm 1.6mm; position: relative; }
+  .rcol::before { content: ""; position: absolute; inset: .8mm; border: .15mm solid rgba(184,149,90,.4); pointer-events: none; }
+  .rhd { text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 12.5pt; color: var(--ink); margin-bottom: 1.8mm; }
+  .rhd .ico { display: block; font-style: normal; font-size: 7pt; color: var(--gold); line-height: 1; margin-bottom: .6mm; }
+  .rcol ol { list-style: none; }
+  .rcol li { display: flex; gap: 1.6mm; align-items: flex-start; padding: 1.75mm 0; border-top: .15mm solid rgba(184,149,90,.35); }
+  .rcol li:first-child { border-top: 0; }
+  .rn { flex: none; width: 3.8mm; height: 3.8mm; border-radius: 50%; border: .2mm solid var(--gold); color: var(--gold-d); font-family: 'Playfair Display', serif; font-size: 4.6pt; display: flex; align-items: center; justify-content: center; margin-top: .2mm; }
+  .rcol li b { display: block; font-family: 'Playfair Display', serif; font-weight: 500; font-size: 6.9pt; color: var(--ink); line-height: 1.25; }
+  .rcol li small { display: block; font-size: 5pt; font-weight: 300; color: #5a4e40; line-height: 1.35; margin-top: .2mm; }
+  .aboxes { display: flex; gap: 3mm; margin-top: 4mm; }
+  .abox { flex: 1; background: var(--black2); color: #e9dcc0; padding: 2.8mm 2.6mm 2.6mm; }
+  .ahd { font-size: 5pt; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-l); text-align: center; margin-bottom: 1.4mm; padding-bottom: 1.2mm; border-bottom: .15mm solid rgba(217,189,132,.45); }
+  .abox ul { list-style: none; }
+  .abox li { font-size: 5.2pt; font-weight: 300; line-height: 1.45; padding-left: 2.6mm; position: relative; margin-top: .9mm; }
+  .abox li::before { content: "✕"; position: absolute; left: 0; color: var(--gold); font-size: 4pt; top: .1mm; }
+  .rnote { text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 8pt; color: var(--gold-d); margin-top: 4mm; }
+
   /* tył */
   .back .inner { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 14mm; }
   .back .name { font-size: 15pt; }
@@ -202,11 +223,31 @@ for (let p = 0; p < 4; p++) {
     ${folio(p + 3)}</div></section>`;
 }
 
-const card = (n, h, txt) => `<div class="card"><div class="badge">${L.visitN(n)}</div><h3>${h}</h3><p>${txt}</p>
-  <div class="stamp"><div class="f"><i></i><small>${L.recv}</small></div><div class="f"><i></i><small>${L.signLbl}</small></div><div class="seal">${L.seal}</div></div></div>`;
-html += `<section class="page light gifts"><div class="trim">${head(L.giftsH)}
-  ${card(10, L.gift10, L.gift10p)}${card(20, L.gift20, L.gift20p)}
-  <div class="note">${L.note}</div>${folio(7)}</div></section>`;
+const R = {
+  pl: {
+    h: 'Twój <em>rytuał domowy</em>', am: 'Rano', pm: 'Wieczór',
+    amSteps: [['Oczyszczanie', 'delikatny żel lub pianka'], ['Tonik', 'nawilżenie i przygotowanie skóry'], ['Serum', 'antyoksydanty, np. witamina C'], ['Krem pod oczy', 'lekka, nawilżająca formuła'], ['Krem nawilżający', 'lekki, pod makijaż'], ['Filtr SPF 30–50', 'zawsze, przez cały rok']],
+    pmSteps: [['Demakijaż', 'olejek lub balsam myjący'], ['Oczyszczanie', 'drugi etap: żel lub pianka'], ['Tonik', 'przywrócenie równowagi'], ['Serum aktywne', 'retinol lub kwasy, naprzemiennie'], ['Krem pod oczy', 'odżywczy, regenerujący'], ['Krem na noc', 'bogata, odbudowująca formuła']],
+    avoidAm: 'Rano unikaj', avoidAmList: ['retinolu i retinoidów (uwrażliwiają na słońce)', 'mocnych kwasów AHA/BHA i peelingów', 'ciężkich olejków pod makijaż'],
+    avoidPm: 'Wieczorem pomiń', avoidPmList: ['filtra SPF (w nocy jest zbędny)', 'witaminy C razem z retinolem (C stosuj rano)', 'retinolu i kwasów tego samego wieczoru'],
+    note: 'Po zabiegach stosuj się do indywidualnych zaleceń kosmetologa.'
+  },
+  en: {
+    h: 'Your <em>home ritual</em>', am: 'Morning', pm: 'Evening',
+    amSteps: [['Cleanse', 'a gentle gel or foam'], ['Tone', 'hydrate and prep the skin'], ['Serum', 'antioxidants, e.g. vitamin C'], ['Eye cream', 'a light, hydrating formula'], ['Moisturiser', 'lightweight, under make-up'], ['SPF 30–50', 'every day, all year round']],
+    pmSteps: [['Remove make-up', 'a cleansing oil or balm'], ['Cleanse', 'second step: gel or foam'], ['Tone', 'restore the skin’s balance'], ['Active serum', 'retinol or acids, alternately'], ['Eye cream', 'nourishing and restorative'], ['Night cream', 'a rich, replenishing formula']],
+    avoidAm: 'Avoid in the morning', avoidAmList: ['retinol and retinoids (sun sensitising)', 'strong AHA/BHA acids and peels', 'heavy oils under make-up'],
+    avoidPm: 'Skip in the evening', avoidPmList: ['SPF (not needed overnight)', 'vitamin C with retinol (use C in the morning)', 'retinol and acids on the same night'],
+    note: 'After treatments, always follow your therapist’s personal aftercare advice.'
+  }
+}[L === T.en ? 'en' : 'pl'];
+const col = (ico, title, steps) => `<div class="rcol"><div class="rhd"><span class="ico">${ico}</span>${title}</div>
+  <ol>${steps.map(([a, b], i) => `<li><span class="rn">${i + 1}</span><div><b>${a}</b><small>${b}</small></div></li>`).join('')}</ol></div>`;
+const avoid = (t, list) => `<div class="abox"><div class="ahd">${t}</div><ul>${list.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
+html += `<section class="page light routine"><div class="trim">${head(R.h)}
+  <div class="rcols">${col('☀', R.am, R.amSteps)}${col('☾', R.pm, R.pmSteps)}</div>
+  <div class="aboxes">${avoid(R.avoidAm, R.avoidAmList)}${avoid(R.avoidPm, R.avoidPmList)}</div>
+  <div class="rnote">${R.note}</div>${folio(7)}</div></section>`;
 
 html += `<section class="page dark back"><div class="trim">${frame}
   <div class="inner">${wordmark}

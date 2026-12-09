@@ -30,7 +30,7 @@ E.I.shieldsp = '<path d="M32 7 51 14v15c0 14-8 23-19 27C21 52 13 43 13 29V14Z"/>
 const snow = (n, seed = 7) => { let s = '', r = seed; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
   for (let i = 0; i < n; i++) { const x = rnd() * 1080, y = 120 + rnd() * 1080, d = 3 + rnd() * 7; s += `<div class="a" style="left:${x}px;top:${y}px;width:${d}px;height:${d}px;border-radius:50%;background:#fff;opacity:${.5 + rnd() * .5};box-shadow:0 0 ${d}px rgba(255,255,255,.9)"></div>`; } return s; };
 
-add('post_christmas_glow', 1080, 1350, `${fade('inset:0;background:radial-gradient(ellipse at 30% 40%,#fffaf0 0%,#f6ebdb 55%,#ecd9bb 100%)')}
+add('post_christmas_glow', 1080, 1350, `<style>.dark{background:linear-gradient(180deg,#1d1b1a,#060606)!important}</style>${fade('inset:0;background:radial-gradient(ellipse at 30% 40%,#fffaf0 0%,#f6ebdb 55%,#ecd9bb 100%)')}
   ${ph('hydrogen_foto.png', 430, 0, 650, 1232, '1000px auto', '-250px -40px')}
   ${fade('left:420px;top:0;width:330px;height:1240px;background:linear-gradient(90deg,#f6ebdb 8%,rgba(246,235,219,0))')}
   ${fade('left:430px;top:960px;width:650px;height:280px;background:linear-gradient(180deg,rgba(246,235,219,0),#f1e2ca 95%)')}

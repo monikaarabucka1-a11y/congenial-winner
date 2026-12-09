@@ -83,10 +83,6 @@
   .welcome .salute { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 13pt; color: var(--gold-d); margin-bottom: 3mm; }
   .welcome p { font-size: 6.6pt; line-height: 1.75; color: #4a4035; font-weight: 300; margin-bottom: 2.6mm; }
   .welcome p strong { font-weight: 500; color: var(--ink); }
-  .how { margin-top: 2mm; border-top: .2mm solid rgba(184,149,90,.5); border-bottom: .2mm solid rgba(184,149,90,.5); padding: 3mm 0; display: flex; justify-content: space-around; }
-  .how > div { width: 32%; text-align: center; }
-  .how .n { font-family: 'Playfair Display', serif; font-size: 14pt; color: var(--gold); line-height: 1; }
-  .how .t { font-size: 4.9pt; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: 1.2mm; line-height: 1.5; }
   .sign { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 10pt; color: var(--ink); margin-top: 3.5mm; }
 
   /* tabela */
@@ -144,13 +140,12 @@ const T = {
     salute: 'Droga Klientko,',
     p1: 'ta książeczka jest <strong>Twoim osobistym dziennikiem piękna</strong>. Zapisuj w niej datę każdej wizyty, nazwę zabiegu i swoje wrażenia, aby zawsze pamiętać, co i kiedy dla siebie zrobiłaś.',
     p2: 'To również <strong>Twoja karta lojalnościowa</strong>. Przy 10. i 20. wizycie czeka na Ciebie wyjątkowy upominek od nas, w podziękowaniu za zaufanie.',
-    how: ['Przynoś kartę<br>na każdą wizytę', 'Złoty<br>upominek', 'Wielki Rytuał<br>Elysium'],
     sign: 'Z miłością, zespół Elysium',
     visits: 'Wizyty', cols: ['Data', 'Nazwa zabiegu', 'Twoja opinia <span class="g">o zabiegu</span>'], date: '__ . __ . ____',
     giftLbl: 'Upominek', g10: 'Złoty', g20: 'Wielki Rytuał',
     giftsH: 'Twoje <em>upominki</em>', visitN: n => n + '. wizyta',
-    gift10: 'Złoty Upominek', gift10p: 'Pełnowymiarowe serum premium do pielęgnacji domowej, dobrane do potrzeb Twojej skóry, abyś mogła przedłużyć efekty zabiegów.',
-    gift20: 'Wielki Rytuał Elysium', gift20p: 'Wyjątkowy upominek: luksusowy, pełnowymiarowy kosmetyk premium w eleganckim opakowaniu prezentowym, nasze podziękowanie za Twoją lojalność.',
+    gift10: 'Złoty Upominek', gift10p: 'Na Twoją dziesiątą wizytę przygotowaliśmy coś wyjątkowego. Co to będzie? Niech pozostanie słodką niespodzianką.',
+    gift20: 'Wielki Rytuał Elysium', gift20p: 'Dwudziesta wizyta to powód do świętowania. Czeka na Ciebie nasz najpiękniejszy upominek, ale szczegóły zachowamy w tajemnicy.',
     recv: 'Data odbioru', signLbl: 'Podpis', seal: 'Pieczęć',
     note: 'Upominek wydawany jest po okazaniu karty z kompletem wpisów.<br>Karta jest imienna i nie podlega wymianie na gotówkę.',
     quote: '„Piękno to rytuał,<br>nie przypadek.”', visit: 'Zapraszamy', tel: 'tel.'
@@ -160,13 +155,12 @@ const T = {
     salute: 'Dear Client,',
     p1: 'This little book is <strong>your personal beauty journal</strong>. Note down the date of each visit, the treatment you had and how you felt about it, so you will always remember what you did for yourself, and when.',
     p2: 'It is also <strong>your loyalty card</strong>. On your 10th and 20th visits, a special gift awaits you as our thank you for your trust.',
-    how: ['Bring your card<br>to every visit', 'Golden<br>gift', 'The Grand<br>Elysium Ritual'],
     sign: 'With love, the Elysium team',
     visits: 'Visits', cols: ['Date', 'Treatment', 'Your <span class="g">thoughts</span>'], date: '__ / __ / ____',
     giftLbl: 'Gift', g10: 'Golden', g20: 'Grand Ritual',
     giftsH: 'Your <em>gifts</em>', visitN: n => n + 'th visit',
-    gift10: 'The Golden Gift', gift10p: 'A full-size premium serum for your home routine, chosen to suit your skin, so you can prolong the results of your treatments.',
-    gift20: 'The Grand Elysium Ritual', gift20p: 'A truly special gift: a luxurious, full-size premium product, beautifully gift-wrapped, as our thank you for your loyalty.',
+    gift10: 'The Golden Gift', gift10p: 'For your tenth visit we have prepared something special. What is it? That will remain a sweet surprise.',
+    gift20: 'The Grand Elysium Ritual', gift20p: 'Your twentieth visit deserves a celebration. Our most special gift awaits you, but the details are our little secret.',
     recv: 'Date collected', signLbl: 'Signature', seal: 'Stamp',
     note: 'Gifts are given on presentation of a fully completed card.<br>This card is personal and non-transferable, with no cash alternative.',
     quote: '‘Beauty is a ritual,<br>not a coincidence.’', visit: 'Visit us', tel: 'tel.'
@@ -192,7 +186,6 @@ html += `<section class="page dark cover"><div class="trim">${frame}
 html += `<section class="page light welcome"><div class="trim">${head('')}
   <div class="body">
     <div class="salute">${L.salute}</div><p>${L.p1}</p><p>${L.p2}</p>
-    <div class="how">${[1, 10, 20].map((n, i) => `<div><div class="n">${n}</div><div class="t">${L.how[i]}</div></div>`).join('')}</div>
     <div class="sign">${L.sign}</div>
   </div>${folio(2)}</div></section>`;
 

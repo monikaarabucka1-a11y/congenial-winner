@@ -25,6 +25,7 @@ const pieces = [];
 const add = (name, w, h, html, tr) => pieces.push([name, w, h, html, tr]);
 
 const {seal, giftBox, bub} = E;
+const {branch, glassBauble, warmLights} = require('./fir.js');
 E.I.shieldsp = '<path d="M32 7 51 14v15c0 14-8 23-19 27C21 52 13 43 13 29V14Z"/><path d="M32 22v14M25 29h14"/>';
 const snow = (n, seed = 7) => { let s = '', r = seed; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
   for (let i = 0; i < n; i++) { const x = rnd() * 1080, y = 120 + rnd() * 1080, d = 3 + rnd() * 7; s += `<div class="a" style="left:${x}px;top:${y}px;width:${d}px;height:${d}px;border-radius:50%;background:#fff;opacity:${.5 + rnd() * .5};box-shadow:0 0 ${d}px rgba(255,255,255,.9)"></div>`; } return s; };
@@ -33,8 +34,10 @@ add('post_christmas_glow', 1080, 1350, `${fade('inset:0;background:radial-gradie
   ${ph('hydrogen_foto.png', 430, 0, 650, 1232, '1000px auto', '-250px -40px')}
   ${fade('left:420px;top:0;width:330px;height:1240px;background:linear-gradient(90deg,#f6ebdb 8%,rgba(246,235,219,0))')}
   ${fade('left:430px;top:960px;width:650px;height:280px;background:linear-gradient(180deg,rgba(246,235,219,0),#f1e2ca 95%)')}
-  ${snow(70)}${garland()}
-  ${sprig(1140, 1230, .85, 205)}${sprig(1130, 1250, .65, 190)}${sprig(-60, 1240, .55, -25)}${bauble(960, 40, 170, 40)}${bauble(1030, 40, 90, 26)}
+  ${warmLights([[700,90,70,.55],[860,250,46,.5],[600,40,40,.5],[1010,330,36,.45],[760,1150,60,.5],[980,1010,44,.45]])}${snow(18)}
+  ${branch(1150, -40, 150, 560, {sd: 3})}${branch(1130, 120, 172, 380, {sd: 8})}${branch(1160, -80, 128, 420, {sd: 21, blur: 5})}
+  ${glassBauble(905, 150, 80, 42)}${glassBauble(1000, 240, 40, 30, 'pearl')}
+  ${branch(1160, 1320, 200, 520, {sd: 5})}${branch(1150, 1200, 188, 360, {sd: 14, blur: 4})}${branch(-90, 1300, -18, 400, {sd: 9})}
   ${LOGO(70, 150, 250)}
   <div class="a" style="left:70px;top:260px;width:560px">
    <div style="font-size:24px;letter-spacing:.34em;font-weight:600;color:#8a6534">THE CHRISTMAS GLOW EDIT</div>
@@ -43,8 +46,8 @@ add('post_christmas_glow', 1080, 1350, `${fade('inset:0;background:radial-gradie
   ${[['bubbles', 'Deep, gentle cleanse', 'pores cleared, no scrubbing'], ['shieldsp', 'Antioxidant support', 'calms winter & party stress'], ['drop', 'Hydrated glow', 'make-up sits beautifully']].map(([k, a, b], i) => `
    <div class="a pill" style="left:60px;width:620px;top:${740 + i * 150}px;height:128px;gap:22px;align-items:center">${pearl(k, 104)}
     <div><div class="cz" style="font-size:30px;color:#2a1f17;white-space:nowrap">${a}</div><div class="bd" style="font-size:28px;color:#6b5440">${b}</div></div></div>`).join('')}
-  ${seal(915, 760, 96, 'Glow for<br>Christmas')}
-  ${giftBox(770, 1060, .48)}${giftBox(890, 1100, .36)}
+  ${seal(915, 700, 96, 'Glow for<br>Christmas')}
+  ${glassBauble(840, 1085, 0, 30)}
   ${bub(560, 300, 22)}${bub(600, 360, 12)}${bub(980, 600, 26)}
   ${bottomBand('<span class="sc" style="font-size:44px;color:#e9cd96">Gift vouchers available</span>')}${frame()}`);
 (async () => {

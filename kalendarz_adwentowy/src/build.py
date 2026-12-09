@@ -519,4 +519,6 @@ if __name__ == '__main__':
     door_story(7, post=True)
     door_story(8)
     door_story(8, post=True)
+    door_story(9)
+    door_story(9, post=True)
     print('ok')

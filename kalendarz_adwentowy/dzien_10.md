@@ -1,12 +1,11 @@
 # Czw 10.12: Door 10, Russian Lips £125 (zamiast £150), tylko 4 miejsca
 
 Grafiki: `grafiki/door_10.png` (story 1080×1920), `grafiki/door_10_post.png` (post 1080×1350, opcjonalnie).
-Wyjątek od reguły: zabieg do 19.12 (nie do 31.01), żeby ewentualny obrzęk zszedł przed świętami.
-Wolne terminy: czw 10, pt 11, sob 12, wt 15, śr 16, czw 17, pt 18, sob 19.12.
+Jak przy pozostałych ofertach: rezerwacja dziś, zabieg do 31.01.2027.
 
 ## Tekst na story (rano)
-EN: Door 10 is open 💋✨ Russian Lips £125 instead of £150. Defined, lifted, party-ready lips for Christmas. Only 4 spots, treatment by 19 December! Send “ADVENT 10” 🤍
-PL: Drzwi nr 10 otwarte 💋✨ Russian Lips za £125 zamiast £150. Wyraźne, uniesione usta na święta. Tylko 4 miejsca, zabieg do 19 grudnia! Napisz „ADVENT 10” 🤍
+EN: Door 10 is open 💋✨ Russian Lips £125 instead of £150. Defined, lifted lips for the festive season. Only 4 spots! Book today, enjoy any time until 31 January. Send “ADVENT 10” 🤍
+PL: Drzwi nr 10 otwarte 💋✨ Russian Lips za £125 zamiast £150. Wyraźne, uniesione usta na sezon świąteczny. Tylko 4 miejsca! Rezerwacja dziś, zabieg do 31 stycznia. Napisz „ADVENT 10” 🤍
 Naklejki: odliczanie do 23:59 + „Wyślij wiadomość”.
 
 ## Story w ciągu dnia (aktualizuj, ile miejsc zostało)
@@ -21,7 +20,7 @@ Russian Lips: £125 (was £150)
 The Russian lip technique creates a flatter, lifted profile with a beautifully defined cupid's bow: fuller-looking lips that still look elegant and natural. Perfect for festive red lipstick 💄
 
 ✦ Valid ONLY today, 10 December, for 4 clients
-✦ Treatment must take place by 19 December, so you're fully settled before Christmas
+✦ Enjoy your treatment any time until 31 January 2027
 ✦ Every treatment starts with a consultation
 
 💬 Send “ADVENT 10” and I'll reply within 1 hour
@@ -35,13 +34,13 @@ The Russian lip technique creates a flatter, lifted profile with a beautifully d
 Drzwi nr 10 otwarte! 💋✨
 Russian Lips za £125 zamiast £150. Technika rosyjska unosi usta i podkreśla łuk Kupidyna: pełniej, ale elegancko i naturalnie. Idealnie pod czerwoną szminkę na święta 💄
 ✦ Tylko dziś, 10 grudnia, dla 4 osób
-✦ Zabieg do 19 grudnia, żeby usta były gotowe na święta
+✦ Zabieg do wykorzystania do 31 stycznia 2027
 ✦ Każdy zabieg poprzedza konsultacja
 💬 Napisz „ADVENT 10”
 
 #PolkiWUK #KosmetologBradford #PolskaKosmetologia #KalendarzAdwentowy #RussianLips
 
 ## Odpowiedź na DM „ADVENT 10”
-EN: Hi lovely! 💋 Thank you for opening Door 10 with us ✨ Today Russian Lips is £125 instead of £150, and I have only 4 spots before 19 December. Which day suits you best? I'll send you the available times. Have you had lip filler before? 🤍
-PL: Hej! 💋 Dziękuję, że otwierasz z nami drzwi nr 10 ✨ Dziś Russian Lips kosztują £125 zamiast £150, a mam tylko 4 miejsca do 19 grudnia. Jaki dzień Ci pasuje? Podeślę wolne terminy. Czy miałaś już wcześniej powiększanie ust? 🤍
+EN: Hi lovely! 💋 Thank you for opening Door 10 with us ✨ Today Russian Lips is £125 instead of £150, and I have only 4 spots. Book today and come in any time until 31 January. Which day suits you best? Have you had lip filler before? 🤍
+PL: Hej! 💋 Dziękuję, że otwierasz z nami drzwi nr 10 ✨ Dziś Russian Lips kosztują £125 zamiast £150, a mam tylko 4 miejsca. Rezerwacja dziś, zabieg do 31 stycznia. Jaki dzień Ci pasuje? Czy miałaś już wcześniej powiększanie ust? 🤍
 (Gdy miejsca się skończą: „So sorry, all 4 spots are booked 🤍 Keep an eye on tomorrow's door!” / „Przykro mi, wszystkie 4 miejsca są już zajęte 🤍 Zajrzyj jutro do kolejnych drzwi!”)

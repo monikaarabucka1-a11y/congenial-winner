@@ -286,7 +286,7 @@ OFFERS = {
  7: ('Party Hands', 'Hand Anti-Ageing Therapy', '£49', '£70', 'strike', 'With mesotherapy £75'),
  8: ('RF Firming Lift', 'Needle-free lifting with zero downtime', '£69', '£90', 'strike', None),
  9: ('Hydrogen Pure Glow<br>+ Eye Radiance', 'Deep cleanse, hydration &amp; brighter eyes in one visit', '£99', '£150', 'worth', None),
- 10: ('Russian Lips', 'Party-ready lips, treatment by 19 December', '£125', '£150', 'strike', 'Only 4 spots'),
+ 10: ('Russian Lips', 'Defined, lifted lips for the festive season', '£125', '£150', 'strike', 'Only 4 spots'),
  11: ('Eternal Radiance<br>Ritual', 'Face &amp; neck for the price of face', '£160', '£200', 'strike', None),
  12: ('Scalp Treatments', 'Folli-Force · PureKio Scalp', '£75', '£95', 'strike', 'PRP Scalp from £160'),
  13: ('RF Microneedling<br>Course of 3', 'Your new skin for 2027', '£390', '£540', 'strike', 'Save £150'),
@@ -343,7 +343,7 @@ def leaf_svg(w, h, left=True):
             f'</svg>')
 
 FINE = {4: 'TODAY ONLY · E-VOUCHER SENT INSTANTLY', 20: 'TODAY ONLY · VOUCHER VALID 6 MONTHS',
-        10: 'TODAY ONLY · TREATMENT BY 19 DECEMBER', 13: 'TODAY ONLY · COURSE COMPLETED BY 30 APR 2027',
+        13: 'TODAY ONLY · COURSE COMPLETED BY 30 APR 2027',
         23: 'TODAY ONLY · FOR JANUARY 2027 APPOINTMENTS', 24: 'TODAY ONLY · TREATMENT IN JANUARY 2027'}
 
 def door_story(n, post=False):

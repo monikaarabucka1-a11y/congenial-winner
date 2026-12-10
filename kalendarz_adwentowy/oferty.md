@@ -83,7 +83,7 @@ Hydrogen Pure Glow (£75) + Eye Radiance (£75): **£99 zamiast £150**. Zestaw,
 EN: *Door 9: Hydrogen Pure Glow + Eye Radiance. £99 (worth £150)*
 
 **10.12 (czw) · Party Lips**
-Russian Lips **£125 zamiast £150**. Limit 4 miejsca, zabieg najpóźniej do 19.12, żeby obrzęk zszedł przed świętami.
+Russian Lips **£125 zamiast £150**. Limit 4 miejsca, zabieg do 31.01 jak w pozostałych ofertach.
 EN: *Door 10: Russian Lips £125. Only 4 spots*
 
 **11.12 (pt) · Signature Upgrade**

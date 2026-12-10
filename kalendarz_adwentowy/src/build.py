@@ -562,4 +562,6 @@ if __name__ == '__main__':
                    'With mesotherapy £75 (was £95)', ['Send me “ADVENT 7”', 'Choose classic or with meso', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     reminder_offer(8, 'RF FIRMING LIFT', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£90</span>', '£69',
                    'No needles · zero downtime', ['Send me “ADVENT 8”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
+    reminder_offer(10, 'RUSSIAN LIPS', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£150</span>', '£125',
+                   'Party-ready lips before Christmas', ['Send me “ADVENT 10”', 'Pick your date', 'Treatment by 19 December'], 'BOOK TODAY · LIMITED SPOTS')
     print('ok')

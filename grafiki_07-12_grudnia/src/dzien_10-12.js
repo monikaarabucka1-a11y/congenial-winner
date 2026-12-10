@@ -55,24 +55,24 @@ add('stories/1300_nakladka_you_asked', 1080, 1920, `
    ${ic('chat', 70, '#e2c48f')}<div><div class="cz gl" style="font-size:38px">Got a skin question?</div><div class="bd" style="font-size:32px;color:#e8d9bd">Ask me in the box from 12:00 👆 I answer every one</div></div></div>`, true);
 
 // 13:00 · gotowa odpowiedź (najczęstsze pytanie o usta)
-add('stories/1300_odpowiedz_russian_lips', 1080, 1920, `${bokeh(20)}${glitter(0, 150, 1080, 700, 60)}
+add('stories/1300_odpowiedz_russian_lips', 1080, 1920, `<style>.dark{background:linear-gradient(180deg,#1d1b1a,#060606)!important}</style>${bokeh(20)}${glitter(0, 150, 1080, 700, 60)}
   ${LOGO(400, 140, 280)}
   <div class="a" style="left:0;right:0;top:290px;text-align:center"><div style="font-size:26px;letter-spacing:.34em;font-weight:600;color:#8a6534">YOU ASKED · I ANSWERED</div></div>
   <div class="a" style="left:110px;right:110px;top:370px;border-radius:44px;padding:34px 40px;background:#fff;box-shadow:0 24px 50px -20px rgba(60,40,20,.4);text-align:center">
    <div class="bd" style="font-size:30px;color:#8a7a68">Question</div>
    <div class="cz" style="font-size:52px;color:#2a1f17;line-height:1.15;margin-top:6px">“Will Russian Lips<br>look fake?”</div></div>
-  ${pair(110, 660, 418, 554)}${irv(1236)}
+  ${pair(110, 660, 418, 554)}
   <div class="a" style="left:110px;right:110px;top:1340px;text-align:center">
    <div class="sc g" style="font-size:92px;padding-bottom:6px">Not when done well.</div>
    <div class="bd" style="font-size:40px;color:#4a3a2c;line-height:1.28;margin-top:10px">The Russian technique <b>lifts and shapes</b> your lips from the middle instead of pushing them forward. Defined, but still <i>you</i>.</div></div>
   ${band('<span class="sc" style="font-size:46px;color:#e9cd96">Save this ♡</span>', 150)}${frame()}`);
 
 // 19:00 · Russian Lips przed/po + Door 10
-add('stories/1900_russian_lips_przed_po', 1080, 1920, `${bokeh(22)}${glitter(0, 150, 1080, 700, 60)}
+add('stories/1900_russian_lips_przed_po', 1080, 1920, `<style>.dark{background:linear-gradient(180deg,#1d1b1a,#060606)!important}</style>${bokeh(22)}${glitter(0, 150, 1080, 700, 60)}
   ${LOGO(400, 130, 280)}
   <div class="a" style="left:0;right:0;top:270px;text-align:center"><div style="font-size:26px;letter-spacing:.34em;font-weight:600;color:#8a6534">REAL RESULT AT ELYSIUM</div>
    <div class="cz" style="font-size:80px;color:#2a1f17;margin-top:8px">Russian <span class="g">Lips</span></div></div>
-  ${pair(70, 470, 458, 606)}${irv(1100)}
+  ${pair(70, 470, 458, 606)}
   <div class="a" style="left:60px;right:60px;top:1175px;display:flex;justify-content:space-around">
    ${[['face', 'LIFTED FROM<br>THE MIDDLE'], ['glow', 'DEFINED<br>CUPID’S BOW'], ['drop', 'SOFT,<br>NATURAL SHAPE']].map(([k, t]) => `<div style="display:flex;flex-direction:column;align-items:center;gap:12px;width:300px">${pearl(k, 104)}<span style="font-size:22px;letter-spacing:.18em;font-weight:600;color:#5e4b3b;text-align:center;line-height:1.3">${t}</span></div>`).join('')}</div>
   ${brush(190, 1410, 700, 104, '<span class="cz" style="font-size:40px;color:#3a2810">Advent · Door 10</span>')}

@@ -36,6 +36,16 @@ const lips = (x, y, w, {h = 1, peak = 1, mid = 1, id = 'l'} = {}) => {
    <ellipse cx="${c}" cy="${118 + 14 * h}" rx="${40 + 6 * h}" ry="${7 + 2 * h}" fill="#fff" opacity=".35"/><ellipse cx="${c - 50}" cy="${56}" rx="22" ry="5" fill="#fff" opacity=".3" transform="rotate(-14 ${c - 50} 56)"/></svg>`;
 };
 
+
+const pair = (x, y, w, h, gap = 24) => {
+  const one = (src, lx, lab, gold) => `<div class="a" style="left:${lx}px;top:${y}px;width:${w}px;height:${h}px;border-radius:26px;overflow:hidden;box-shadow:0 26px 50px -22px rgba(60,40,20,.55)">
+    <div style="position:absolute;inset:0;background:url(${src}) center/cover"></div>
+    <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(30,20,12,.55))"></div>
+    <div style="position:absolute;left:50%;bottom:24px;transform:translateX(-50%);padding:10px 30px;border-radius:40px;font-family:Montserrat;font-weight:600;font-size:24px;letter-spacing:.3em;${gold ? 'background:linear-gradient(90deg,#b8904f,#f1d7a2,#b8904f);color:#3a2810' : 'background:rgba(255,250,240,.92);color:#5e4b3b'}">${lab}</div></div>`;
+  return one('lips_przed.jpg', x, 'BEFORE', false) + one('lips_po.jpg', x + w + gap, 'AFTER', true);
+};
+const irv = (top) => `<div class="a" style="left:0;right:0;top:${top}px;text-align:center;font-size:22px;letter-spacing:.24em;color:#8a7a68;font-weight:600">SHARED WITH CONSENT · INDIVIDUAL RESULTS VARY</div>`;
+
 // 13:00 · nakładka „You asked, I answered” (na udostępnioną odpowiedź z naklejki Pytanie)
 add('stories/1300_nakladka_you_asked', 1080, 1920, `
   <div class="a" style="left:90px;right:90px;top:170px;border-radius:30px;padding:30px 40px;text-align:center;background:linear-gradient(180deg,rgba(255,252,246,.96),rgba(246,235,219,.96));box-shadow:0 20px 40px -18px rgba(60,40,20,.45);border:1.5px solid rgba(184,144,79,.6)">
@@ -51,31 +61,24 @@ add('stories/1300_odpowiedz_russian_lips', 1080, 1920, `${bokeh(20)}${glitter(0,
   <div class="a" style="left:110px;right:110px;top:370px;border-radius:44px;padding:34px 40px;background:#fff;box-shadow:0 24px 50px -20px rgba(60,40,20,.4);text-align:center">
    <div class="bd" style="font-size:30px;color:#8a7a68">Question</div>
    <div class="cz" style="font-size:52px;color:#2a1f17;line-height:1.15;margin-top:6px">“Will Russian Lips<br>look fake?”</div></div>
-  ${lips(290, 690, 500, {h: .8, peak: 1.5, mid: 1.4, id: 'a'})}
-  <div class="a" style="left:110px;right:110px;top:1060px;text-align:center">
-   <div class="sc g" style="font-size:100px;padding-bottom:6px">Not when done well.</div>
-   <div class="bd" style="font-size:40px;color:#4a3a2c;line-height:1.25;margin-top:6px">The Russian technique doesn't push your lips forward.<br>It <b>lifts and shapes</b> them from the middle, for a defined, heart-shaped look that still looks like <i>you</i>.</div></div>
-  <div class="a" style="left:110px;right:110px;top:1500px;display:flex;justify-content:space-around">
-   ${[['face', 'NATURAL<br>SHAPE'], ['glow', 'SUBTLE<br>VOLUME'], ['calendar', 'READY BY<br>CHRISTMAS']].map(([k, t]) => `<div style="display:flex;flex-direction:column;align-items:center;gap:12px">${pearl(k, 110)}<span style="font-size:23px;letter-spacing:.18em;font-weight:600;color:#5e4b3b;text-align:center;line-height:1.3">${t}</span></div>`).join('')}</div>
+  ${pair(110, 660, 418, 554)}${irv(1236)}
+  <div class="a" style="left:110px;right:110px;top:1340px;text-align:center">
+   <div class="sc g" style="font-size:92px;padding-bottom:6px">Not when done well.</div>
+   <div class="bd" style="font-size:40px;color:#4a3a2c;line-height:1.28;margin-top:10px">The Russian technique <b>lifts and shapes</b> your lips from the middle instead of pushing them forward. Defined, but still <i>you</i>.</div></div>
   ${band('<span class="sc" style="font-size:46px;color:#e9cd96">Save this ♡</span>', 150)}${frame()}`);
 
-// 19:00 · Russian vs classic
-add('stories/1900_russian_vs_classic', 1080, 1920, `${bokeh(22)}${glitter(0, 150, 1080, 700, 60)}
-  ${LOGO(400, 140, 280)}
-  <div class="a" style="left:0;right:0;top:290px;text-align:center"><div style="font-size:26px;letter-spacing:.34em;font-weight:600;color:#8a6534">WHAT'S THE DIFFERENCE?</div>
-   <div class="cz" style="font-size:74px;color:#2a1f17;margin-top:10px">Classic <span class="sc g" style="font-size:80px;text-transform:none">vs</span> <span class="g">Russian</span></div></div>
-  <div class="a" style="left:80px;width:430px;top:520px;height:720px;border-radius:30px;background:rgba(255,255,255,.55);border:1.5px solid rgba(184,144,79,.35);text-align:center">
-   <div class="cz" style="font-size:40px;color:#6b5440;margin-top:40px">Classic</div>
-   ${lips(45, 140, 340, {h: 2.1, peak: .35, mid: .2, id: 'c'})}
-   <div class="bd" style="font-size:33px;color:#5e4b3b;line-height:1.25;position:absolute;left:30px;right:30px;top:420px">Volume added<br>from the front<br><br>Fuller, more<br>projected lips</div></div>
-  <div class="a" style="left:570px;width:430px;top:520px;height:720px;border-radius:30px;background:linear-gradient(180deg,#fffaf0,#f3e3c4);border:2px solid #c49d5e;box-shadow:0 24px 50px -20px rgba(120,80,30,.45);text-align:center">
-   <div class="cz g" style="font-size:40px;margin-top:40px">Russian</div>
-   ${lips(45, 140, 340, {h: .75, peak: 2.3, mid: 2.2, id: 'r'})}
-   <div class="bd" style="font-size:33px;color:#3a2a1f;line-height:1.25;position:absolute;left:30px;right:30px;top:420px">Lifted from<br>the middle<br><br>Heart shape,<br>defined bow</div></div>
-  ${brush(190, 1300, 700, 112, '<span class="cz" style="font-size:42px;color:#3a2810">Advent · Door 10</span>')}
-  <div class="a" style="left:0;right:0;top:1440px;text-align:center">
+// 19:00 · Russian Lips przed/po + Door 10
+add('stories/1900_russian_lips_przed_po', 1080, 1920, `${bokeh(22)}${glitter(0, 150, 1080, 700, 60)}
+  ${LOGO(400, 130, 280)}
+  <div class="a" style="left:0;right:0;top:270px;text-align:center"><div style="font-size:26px;letter-spacing:.34em;font-weight:600;color:#8a6534">REAL RESULT AT ELYSIUM</div>
+   <div class="cz" style="font-size:80px;color:#2a1f17;margin-top:8px">Russian <span class="g">Lips</span></div></div>
+  ${pair(70, 470, 458, 606)}${irv(1100)}
+  <div class="a" style="left:60px;right:60px;top:1175px;display:flex;justify-content:space-around">
+   ${[['face', 'LIFTED FROM<br>THE MIDDLE'], ['glow', 'DEFINED<br>CUPID’S BOW'], ['drop', 'SOFT,<br>NATURAL SHAPE']].map(([k, t]) => `<div style="display:flex;flex-direction:column;align-items:center;gap:12px;width:300px">${pearl(k, 104)}<span style="font-size:22px;letter-spacing:.18em;font-weight:600;color:#5e4b3b;text-align:center;line-height:1.3">${t}</span></div>`).join('')}</div>
+  ${brush(190, 1410, 700, 104, '<span class="cz" style="font-size:40px;color:#3a2810">Advent · Door 10</span>')}
+  <div class="a" style="left:0;right:0;top:1530px;text-align:center">
    <div class="cz" style="font-size:44px;color:#2a1f17">Russian Lips <span style="color:#9e8f7c;text-decoration:line-through;font-size:40px">£150</span> <span class="g" style="font-size:88px">£125</span></div>
-   <div style="font-size:24px;letter-spacing:.24em;font-weight:600;color:#8a6534;margin-top:6px">TODAY ONLY · TREATMENT BY 19 DECEMBER</div></div>
+   <div style="font-size:24px;letter-spacing:.24em;font-weight:600;color:#8a6534;margin-top:4px">TODAY ONLY · TREATMENT BY 19 DECEMBER</div></div>
   ${band('<div style="display:flex;align-items:center;gap:14px">' + ic('chat', 44, '#e2c48f') + '<span class="cz gl" style="font-size:34px">Send “ADVENT 10”</span></div>', 160)}${frame()}`);
 
 // 20:00 · nakładka do udostępnienia rolki R2

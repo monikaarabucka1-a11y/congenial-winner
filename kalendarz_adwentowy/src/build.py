@@ -287,7 +287,7 @@ OFFERS = {
  8: ('RF Firming Lift', 'Needle-free lifting with zero downtime', '£69', '£90', 'strike', None),
  9: ('Hydrogen Pure Glow<br>+ Eye Radiance', 'Deep cleanse, hydration &amp; brighter eyes in one visit', '£99', '£150', 'worth', None),
  10: ('Russian Lips', 'Defined, lifted lips for the festive season', '£125', '£150', 'strike', 'Only 4 spots'),
- 11: ('Eternal Radiance<br>Ritual', 'Face &amp; neck for the price of face', '£160', '£200', 'strike', None),
+ 11: ('Riviena Luminous Oxygen', 'Oxygen infusion for luminous, plumped skin', '£80', '£120', 'strike', None),
  12: ('Scalp Treatments', 'Folli-Force · PureKio Scalp', '£75', '£95', 'strike', 'PRP Scalp from £160'),
  13: ('RF Microneedling<br>Course of 3', 'Your new skin for 2027', '£390', '£540', 'strike', 'Save £150'),
  14: ('Eye Radiance', 'Bright eyes after the party season', '£55', '£75', 'strike', None),
@@ -433,6 +433,8 @@ def door_story(n, post=False):
     ty = atop + ah + (48 if post else 70)
     tl = title.count('<br>') + 1
     tfs = (70 if tl == 1 else 60) if not post else (60 if tl == 1 else 52)
+    if tl == 1 and len(title) > 20 and not post:
+        tfs = 62
     body += (f'<div class="z" style="left:70px;right:70px;top:{ty}px;text-align:center">'
              f'<div class="serif" style="font-size:{tfs}px;line-height:1.08;color:#fbf2e2;font-weight:400">{title}</div>'
              f'<div class="corm" style="font-size:{32 if post else 36}px;font-style:italic;color:#d9c7aa;margin-top:{10 if post else 16}px;line-height:1.25">{desc}</div>')
@@ -523,4 +525,6 @@ if __name__ == '__main__':
     door_story(9, post=True)
     door_story(10)
     door_story(10, post=True)
+    door_story(11)
+    door_story(11, post=True)
     print('ok')

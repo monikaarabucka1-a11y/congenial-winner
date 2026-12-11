@@ -27,7 +27,7 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | 8 | wt | RF Firming Lift | £90 | **£69** | £21 |
 | 9 | śr | Hydrogen Pure Glow + Eye Radiance | £150 | **£99** | £51 |
 | 10 | czw | Russian Lips | £150 | **£125** | £25 |
-| 11 | pt | Eternal Radiance Ritual: twarz + szyja w cenie twarzy | £200 | **£160** | £40 |
+| 11 | pt | Riviena Luminous Oxygen | £120 | **£80** | £40 |
 | 12 | sob | Zabiegi na skórę głowy | £95 / od £190 | **£75 / od £160** | £20–30 |
 | 13 | nd | Pakiet 3× Fractional RF Renewal | £540 | **£390** | £150 |
 | 14 | pon | Eye Radiance | £75 | **£55** | £20 |
@@ -86,9 +86,9 @@ EN: *Door 9: Hydrogen Pure Glow + Eye Radiance. £99 (worth £150)*
 Russian Lips **£125 zamiast £150**. Limit 4 miejsca, zabieg do 31.01 jak w pozostałych ofertach.
 EN: *Door 10: Russian Lips £125. Only 4 spots*
 
-**11.12 (pt) · Signature Upgrade**
-Eternal Radiance Ritual **na twarz i szyję w cenie samej twarzy: £160** (zamiast £200).
-EN: *Door 11: Eternal Radiance Ritual, face & neck for the price of face*
+**11.12 (pt) · Riviena Luminous Oxygen**
+Riviena Luminous Oxygen **£80 zamiast £120**. (Zmiana: wcześniej Eternal Radiance Ritual twarz + szyja w cenie twarzy.)
+EN: *Door 11: Riviena Luminous Oxygen £80 (was £120)*
 
 **12.12 (sob) · Scalp Care**
 Folli-Force lub PureKio Scalp **£75** (zamiast £95), PRP Scalp **od £160** (zamiast od £190). Zimą włosy wypadają bardziej.

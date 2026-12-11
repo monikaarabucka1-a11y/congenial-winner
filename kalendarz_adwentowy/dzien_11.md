@@ -1,10 +1,12 @@
 # Pt 11.12: Door 11, Riviena Luminous Oxygen £80 (zamiast £120)
 
 Grafiki: `grafiki/door_11.png` (story 1080×1920), `grafiki/door_11_post.png` (post 1080×1350, opcjonalnie).
+Zabieg działa jak OxyGeneo: 3 w 1, czyli złuszczanie, natlenianie od wewnątrz (mikropęcherzyki CO₂, skóra sama „przyciąga” tlen) i wprowadzanie serum.
+Nazwy OxyGeneo nie używamy w postach, bo to zastrzeżona marka innej firmy. Opisujemy działanie.
 
 ## Tekst na story (rano)
-EN: Door 11 is open ✨ Riviena Luminous Oxygen £80 instead of £120. An oxygen boost for tired, winter skin: instantly brighter, plumper and glowing. Today only! Send “ADVENT 11” 🤍
-PL: Drzwi nr 11 otwarte ✨ Riviena Luminous Oxygen za £80 zamiast £120. Tlenowy zastrzyk energii dla zmęczonej, zimowej skóry: od razu jaśniejsza, jędrniejsza i promienna. Tylko dziś! Napisz „ADVENT 11” 🤍
+EN: Door 11 is open ✨ Riviena Luminous Oxygen £80 instead of £120. 3-in-1 facial: exfoliates, oxygenates your skin from within and infuses active serums. Instant glow, zero downtime. Today only! Send “ADVENT 11” 🤍
+PL: Drzwi nr 11 otwarte ✨ Riviena Luminous Oxygen za £80 zamiast £120. Zabieg 3 w 1: złuszcza, dotlenia skórę od wewnątrz i wprowadza aktywne serum. Natychmiastowy glow, bez rekonwalescencji. Tylko dziś! Napisz „ADVENT 11” 🤍
 Naklejki: odliczanie do 23:59 + „Wyślij wiadomość”.
 
 ## Story wieczorne (ok. 18:00)
@@ -15,7 +17,12 @@ Door 11 is open! ✨
 
 Riviena Luminous Oxygen: £80 (was £120)
 
-Cold air outside, central heating inside… winter leaves skin dull, dry and tired. Riviena Luminous Oxygen infuses your skin with oxygen and active serums, so it looks instantly fresher, plumper and radiant. No downtime, just a beautiful glow right before the weekend 🤍
+A 3-in-1 facial that does it all in one session 🤍
+1️⃣ Exfoliates: gently removes dull, dead skin cells
+2️⃣ Oxygenates from within: thousands of tiny CO₂ bubbles prompt your skin to draw in fresh, oxygen-rich blood
+3️⃣ Infuses: active serums are pushed deep into freshly prepared skin
+
+The result? Skin that looks instantly brighter, plumper and more even, with an amazing glow. No downtime, so you can go straight to your weekend plans ✨
 
 ✦ Valid ONLY today, 11 December. Book today to get this price
 ✦ Enjoy your treatment any time until 31 January 2027
@@ -26,11 +33,15 @@ Cold air outside, central heating inside… winter leaves skin dull, dry and tir
 
 📍 Elysium Clinic, 5 Peckover St, Bradford
 
-#AdventCalendar #OxygenFacial #GlowingSkin #WinterSkin #BradfordSkinClinic #BradfordAesthetics #ChristmasBeauty #WestYorkshireSkin
+#AdventCalendar #OxygenFacial #3in1Facial #GlowingSkin #BradfordSkinClinic #BradfordAesthetics #ChristmasBeauty #WestYorkshireSkin
 
 ## Opis posta (PL)
 Drzwi nr 11 otwarte! ✨
-Riviena Luminous Oxygen za £80 zamiast £120. Zimą skóra jest szara, sucha i zmęczona. Ten zabieg dotlenia ją i wprowadza aktywne serum: od razu wygląda świeżo, jędrnie i promiennie. Bez rekonwalescencji.
+Riviena Luminous Oxygen za £80 zamiast £120. Zabieg 3 w 1:
+1️⃣ złuszcza martwy naskórek
+2️⃣ dotlenia od wewnątrz: mikropęcherzyki CO₂ sprawiają, że skóra sama przyciąga bogatą w tlen krew
+3️⃣ wprowadza aktywne serum głęboko w skórę
+Efekt: od razu jaśniejsza, jędrniejsza i promienna skóra, bez rekonwalescencji.
 ✦ Tylko dziś, 11 grudnia. Umów się dziś, żeby skorzystać z tej ceny
 ✦ Zabieg do wykorzystania do 31 stycznia 2027
 💬 Napisz „ADVENT 11”
@@ -38,5 +49,5 @@ Riviena Luminous Oxygen za £80 zamiast £120. Zimą skóra jest szara, sucha i 
 #PolkiWUK #KosmetologBradford #PolskaKosmetologia #KalendarzAdwentowy #ZabiegTlenowy
 
 ## Odpowiedź na DM „ADVENT 11”
-EN: Hi lovely! ✨ Thank you for opening Door 11 with us 🎄 Today Riviena Luminous Oxygen is £80 instead of £120. Which day suits you best? I'll send you the available times. Book today and come in any time until 31 January 🤍
-PL: Hej! ✨ Dziękuję, że otwierasz z nami drzwi nr 11 🎄 Dziś Riviena Luminous Oxygen kosztuje £80 zamiast £120. Jaki dzień Ci pasuje? Podeślę wolne terminy. Rezerwacja dziś, zabieg do 31 stycznia 🤍
+EN: Hi lovely! ✨ Thank you for opening Door 11 with us 🎄 Today Riviena Luminous Oxygen, our 3-in-1 exfoliate, oxygenate and infuse facial, is £80 instead of £120. Which day suits you best? I'll send you the available times. Book today and come in any time until 31 January 🤍
+PL: Hej! ✨ Dziękuję, że otwierasz z nami drzwi nr 11 🎄 Dziś Riviena Luminous Oxygen (zabieg 3 w 1: złuszczanie, dotlenienie, serum) kosztuje £80 zamiast £120. Jaki dzień Ci pasuje? Podeślę wolne terminy. Rezerwacja dziś, zabieg do 31 stycznia 🤍

@@ -287,7 +287,7 @@ OFFERS = {
  8: ('RF Firming Lift', 'Needle-free lifting with zero downtime', '£69', '£90', 'strike', None),
  9: ('Hydrogen Pure Glow<br>+ Eye Radiance', 'Deep cleanse, hydration &amp; brighter eyes in one visit', '£99', '£150', 'worth', None),
  10: ('Russian Lips', 'Defined, lifted lips for the festive season', '£125', '£150', 'strike', 'Only 4 spots'),
- 11: ('Riviena Luminous Oxygen', 'Oxygen infusion for luminous, plumped skin', '£80', '£120', 'strike', None),
+ 11: ('Riviena Luminous Oxygen', '3-in-1: exfoliate, oxygenate &amp; infuse', '£80', '£120', 'strike', None),
  12: ('Scalp Treatments', 'Folli-Force · PureKio Scalp', '£75', '£95', 'strike', 'PRP Scalp from £160'),
  13: ('RF Microneedling<br>Course of 3', 'Your new skin for 2027', '£390', '£540', 'strike', 'Save £150'),
  14: ('Eye Radiance', 'Bright eyes after the party season', '£55', '£75', 'strike', None),

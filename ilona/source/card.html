@@ -9,9 +9,10 @@ html,body{width:var(--w);height:var(--h);background:#0d0d0d}
 .c{position:relative;width:var(--w);height:var(--h);overflow:hidden;color:#f4efe8}
 .photo{position:absolute;inset:0;background:url(ilona.jpg) center var(--py)/cover no-repeat}
 .shade{position:absolute;inset:0;background:
- linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,0) 16%,rgba(10,10,10,0) var(--g0),rgba(10,10,10,.82) var(--g1),rgba(10,10,10,.96) 100%)}
+ linear-gradient(180deg,rgba(10,10,10,.78) 0%,rgba(10,10,10,.45) 14%,rgba(10,10,10,0) 30%,rgba(10,10,10,0) var(--g0),rgba(10,10,10,.82) var(--g1),rgba(10,10,10,.96) 100%)}
 .frame{position:absolute;inset:34px;border:1px solid rgba(214,190,150,.55)}
-.top{position:absolute;top:70px;left:0;right:0;text-align:center;font:500 20px Mont;letter-spacing:.42em;text-transform:uppercase;color:#e9dcc4}
+.logo{position:absolute;top:var(--lt);left:50%;transform:translateX(-50%);width:440px;filter:drop-shadow(0 3px 14px rgba(0,0,0,.6))}
+.top{position:absolute;top:var(--tt);left:0;right:0;text-align:center;font:500 20px Mont;letter-spacing:.42em;text-transform:uppercase;color:#e9dcc4}
 .top span{display:inline-block;width:46px;height:1px;background:#c9a96e;vertical-align:middle;margin:0 18px 4px}
 .btm{text-shadow:0 2px 18px rgba(0,0,0,.55);position:absolute;left:0;right:0;bottom:var(--bb);text-align:center}
 .kick{font:300 italic 46px Corm;color:#d8bf92;letter-spacing:.02em}
@@ -25,6 +26,7 @@ html,body{width:var(--w);height:var(--h);background:#0d0d0d}
 .quote{font:300 italic 34px Corm;color:#efe6d8;margin-top:34px}
 </style></head><body><div class="c">
 <div class="photo"></div><div class="shade"></div><div class="frame"></div>
+<img class="logo" src="logo.png">
 <div class="top"><span></span>New to the team<span></span></div>
 <div class="btm">
  <div class="kick">Please welcome</div>

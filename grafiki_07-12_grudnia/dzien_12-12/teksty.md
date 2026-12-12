@@ -2,6 +2,8 @@
 
 | Godzina | Plik | Naklejka |
 |---|---|---|
+| 8:30 | stories/0830_drzwi_12.png | Odliczanie do 23:59 + „Send ADVENT 12” |
+| 9:30 | stories/0930_dzien_dobry.png albo 0930_nakladka_dzien_dobry.png na Twoje wideo | Muzyka |
 | 12:00 | stories/1200_mit_czy_fakt_goraca_woda.png | Quiz: MYTH ✅ / FACT |
 | 13:00 | stories/1300_odpowiedz_mit.png | – |
 | 15:00 | stories/1500_nakladka_skora_glowy.png | na 5–10 s wideo z zabiegu na skórę głowy |

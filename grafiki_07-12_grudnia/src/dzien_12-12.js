@@ -29,6 +29,22 @@ E.I.snow = '<path d="M32 6v52M9 19l46 26M55 19 9 45"/><path d="m26 10 6 6 6-6M26
 E.I.scalp = '<path d="M14 40c0-16 8-28 18-28s18 12 18 28"/><path d="M22 18c2 6 2 12 0 18M32 12v22M42 18c-2 6-2 12 0 18"/><path d="M12 46h40"/>';
 const winterTop = (h) => `${ph('winter.jpg', 0, 0, 1080, h, '1080px auto', '0 -60px')}${fade(`left:0;top:${h - 420}px;width:1080px;height:430px;background:linear-gradient(180deg,rgba(246,235,219,0),#f6ebdb 92%)`)}`;
 
+E.I.coffee = '<path d="M12 26h34v14a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14Z"/><path d="M46 30h4a7 7 0 0 1 0 14h-5"/><path d="M22 10c-3 4 3 6 0 10M32 8c-3 4 3 6 0 10"/>';
+// 9:30 · dzień dobry (gotowa plansza ze zdjęciem gabinetu)
+add('stories/0930_dzien_dobry', 1080, 1920, `${BLACK}${ph('gabinet.jpg', 0, 0, 1080, 1250, 'auto 1250px', 'center')}
+  ${fade('left:0;top:0;width:1080px;height:330px;background:linear-gradient(180deg,rgba(246,235,219,.95) 25%,rgba(246,235,219,0))')}
+  ${fade('left:0;top:820px;width:1080px;height:440px;background:linear-gradient(180deg,rgba(246,235,219,0),#f6ebdb 90%)')}
+  ${fade('left:0;top:1250px;width:1080px;height:670px;background:#f6ebdb')}
+  ${LOGO(400, 110, 280)}
+  <div class="a" style="left:0;right:0;top:1080px;text-align:center">
+   <div class="sc g" style="font-size:130px;padding-bottom:8px">Good morning</div>
+   <div class="cz" style="font-size:52px;color:#2a1f17;margin-top:4px">from <span class="g">Elysium</span></div></div>
+  <div class="a" style="left:110px;right:110px;top:1390px;display:flex;justify-content:space-around">
+   ${[['coffee', 'COFFEE<br>IS ON'], ['calendar', 'SATURDAY<br>APPOINTMENTS'], ['scalp', 'DOOR 12:<br>SCALP DAY']].map(([k, t]) => `<div style="display:flex;flex-direction:column;align-items:center;gap:12px;width:260px">${pearl(k, 110)}<span style="font-size:22px;letter-spacing:.18em;font-weight:600;color:#5e4b3b;text-align:center;line-height:1.35">${t}</span></div>`).join('')}</div>
+  ${band('<span class="sc" style="font-size:44px;color:#e9cd96">Have a beautiful Saturday</span>', 150)}${frame()}`);
+// 9:30 · nakładka na własne wideo (kawa, przygotowanie łóżka)
+add('stories/0930_nakladka_dzien_dobry', 1080, 1920, lightCard('SATURDAY AT ELYSIUM', 'Good morning', 'coffee on, room ready ☕').replace('☕', '') + darkPill('scalp', 'Today: Door 12', 'scalp treatments from £75', 1480), true);
+
 // 12:00 · mit czy fakt
 add('stories/1200_mit_czy_fakt_goraca_woda', 1080, 1920, `${BLACK}${winterTop(1000)}
   ${LOGO(400, 110, 280)}

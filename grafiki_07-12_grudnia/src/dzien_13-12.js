@@ -143,6 +143,7 @@ add('stories/1300_odpowiedz_jeden_zabieg', 1080, 1920, `${BLACK}${bokeh(20)}${gl
   ${band('<span class="sc" style="font-size:42px;color:#e9cd96">Door 13: course of 3 · £390</span>', 150)}${frame()}`);
 add('stories/1100_nakladka_udostepnij_karuzele', 1080, 1920, lightCard('NEW POST', '6 acne myths', 'that keep you breaking out') + darkPill('chat', 'Send this', 'to a friend who still uses toothpaste on spots', 1480), true);
 add('stories/2000_nakladka_udostepnij_rolke', 1080, 1920, lightCard('NEW REEL', '3 sessions of RF', 'what really changes') + darkPill('chat', 'Door 13 ends at midnight', 'send me “ADVENT 13”', 1480), true);
+if (require.main !== module) { module.exports = {R, E}; return; }
 (async () => {
   const b = await chromium.launch();
   let i = 0;

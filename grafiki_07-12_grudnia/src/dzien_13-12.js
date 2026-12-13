@@ -96,9 +96,8 @@ const R = [
     ${darkB(420, '<span class="cz gl" style="font-size:44px;white-space:nowrap">That glow is fresh blood flow</span><span class="bd" style="font-size:38px;color:#fbf1df">Redness usually settles in 1–3 days.<br>Then the collagen work begins.</span>')}${frame()}`],
   ['5_co_sie_zmienia', board(`<div class="a" style="left:0;right:0;top:300px;text-align:center"><div style="font-size:26px;letter-spacing:.34em;font-weight:600;color:#8a6534">AFTER A COURSE OF 3</div>
      <div class="cz" style="font-size:86px;color:#2a1f17;margin-top:10px">What <span class="g">changes</span></div></div>
-    ${circ('front_przed.jpg', '-178px -366px', '650px auto', 70, 520, 280, 'TEXTURE')}
-    ${circ('front_przed.jpg', '-48px -430px', '650px auto', 400, 520, 280, 'PORES')}
-    ${circ('front_przed.jpg', '-168px -100px', '650px auto', 730, 520, 280, 'FINE LINES')}
+    ${circ('front_przed.jpg', '-178px -366px', '650px auto', 180, 520, 280, 'TEXTURE')}
+    ${circ('front_przed.jpg', '-168px -100px', '650px auto', 580, 520, 280, 'FINE LINES')}
     ${[['lines', 'Smoother texture'], ['pores', 'Refined-looking pores'], ['scar', 'Softer acne scars'], ['firm', 'Firmer, bouncier skin']].map(([k, t], i) => `
      <div class="a pill" style="left:90px;right:0;top:${930 + i * 140}px;height:120px;gap:28px">${pearl(k, 96)}<span class="cz" style="font-size:40px;color:#2a1f17">${t}</span></div>`).join('')}
     ${darkB(300, '<span class="sc" style="font-size:76px;color:#e9cd96">Your new skin for 2027</span>')}`)],

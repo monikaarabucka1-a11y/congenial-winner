@@ -95,7 +95,7 @@ Folli-Force lub PureKio Scalp **£75** (zamiast £95), PRP Scalp **od £160** (z
 EN: *Door 12: Scalp treatments from £75*
 
 **13.12 (nd) · New Skin 2027 (pakiet)**
-3× Fractional RF Renewal **£390 zamiast £540** (£130 za zabieg). Pierwszy zabieg w grudniu albo styczniu, cała seria do końca kwietnia. Najwyższa wartość koszyka w całym kalendarzu.
+3× Fractional RF Renewal **£390 zamiast £540** (£130 za zabieg). Pierwszy zabieg do 31.01, kolejne co 4–6 tygodni (seria do końca kwietnia). Najwyższa wartość koszyka w całym kalendarzu.
 EN: *Door 13: Course of 3 RF Microneedling. £390 (save £150)*
 
 **14.12 (pon) · Bright Eyes**

@@ -343,7 +343,7 @@ def leaf_svg(w, h, left=True):
             f'</svg>')
 
 FINE = {4: 'TODAY ONLY · E-VOUCHER SENT INSTANTLY', 20: 'TODAY ONLY · VOUCHER VALID 6 MONTHS',
-        13: 'TODAY ONLY · COURSE COMPLETED BY 30 APR 2027',
+        13: 'TODAY ONLY · FIRST SESSION BY 31 JAN 2027',
         23: 'TODAY ONLY · FOR JANUARY 2027 APPOINTMENTS', 24: 'TODAY ONLY · TREATMENT IN JANUARY 2027'}
 
 def door_story(n, post=False):
@@ -529,4 +529,6 @@ if __name__ == '__main__':
     door_story(11, post=True)
     door_story(12)
     door_story(12, post=True)
+    door_story(13)
+    door_story(13, post=True)
     print('ok')

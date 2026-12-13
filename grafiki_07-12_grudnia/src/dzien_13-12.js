@@ -61,7 +61,7 @@ function skin(x, y, w, h, {needles = true, fibers = 14, heat = true, id = 's'} =
 const lbl = (x, y, t, side = 'r') => `<div class="a" style="left:${x}px;top:${y}px;display:flex;align-items:center;gap:12px;${side === 'l' ? 'flex-direction:row-reverse;transform:translateX(-100%)' : ''}"><div style="width:16px;height:16px;border-radius:50%;background:#b8904f;box-shadow:0 0 0 6px rgba(184,144,79,.25)"></div><div style="width:60px;height:2px;background:#b8904f"></div><div style="padding:10px 22px;border-radius:30px;background:rgba(255,251,244,.95);border:1.5px solid #c49d5e;font-size:22px;letter-spacing:.2em;font-weight:600;color:#3a2a1f;white-space:nowrap">${t}</div></div>`;
 const circ = (src, pos, size, x, y, d, t) => `<div class="a" style="left:${x}px;top:${y}px;width:${d + 40}px;text-align:center"><div style="width:${d}px;height:${d}px;margin:0 auto;border-radius:50%;background:url(${src}) ${pos}/${size} no-repeat;box-shadow:0 0 0 6px #fbf3e6,0 0 0 8px #c49d5e,0 26px 44px -16px rgba(90,60,25,.55)"></div><div style="margin-top:20px;font-size:22px;letter-spacing:.22em;font-weight:600;color:#3a2a1f">${t}</div></div>`;
 const R = [
-  ['1_hook', `${BLACK}${ph('rf1.jpg', 0, 0, 1080, 1920, 'auto 1920px', '-180px 0')}
+  ['1_hook', `${BLACK}${ph('rfmn.png', 0, 0, 1080, 1920, 'auto 1920px', '-60px 0')}
     ${fade('left:0;top:0;width:1080px;height:360px;background:linear-gradient(180deg,rgba(10,8,6,.55),rgba(10,8,6,0))')}
     ${fade('left:0;top:900px;width:1080px;height:1020px;background:linear-gradient(180deg,rgba(8,6,5,0),rgba(8,6,5,.82) 40%,#070605 80%)')}
     <img class="a" src="logo_light.png" style="left:400px;top:110px;width:280px;filter:brightness(1.6) saturate(.8)">
@@ -101,7 +101,7 @@ const R = [
     ${[['lines', 'Smoother texture'], ['pores', 'Refined-looking pores'], ['scar', 'Softer acne scars'], ['firm', 'Firmer, bouncier skin']].map(([k, t], i) => `
      <div class="a pill" style="left:90px;right:0;top:${930 + i * 140}px;height:120px;gap:28px">${pearl(k, 96)}<span class="cz" style="font-size:40px;color:#2a1f17">${t}</span></div>`).join('')}
     ${darkB(300, '<span class="sc" style="font-size:76px;color:#e9cd96">Your new skin for 2027</span>')}`)],
-  ['6_cta', `${BLACK}${ph('rf1.jpg', 0, 0, 1080, 900, '1080px auto', '0 -120px')}
+  ['6_cta', `${BLACK}${ph('rfmn.png', 0, 0, 1080, 900, '1080px auto', '0 -60px')}
     ${fade('left:0;top:0;width:1080px;height:300px;background:linear-gradient(180deg,rgba(246,235,219,.95) 25%,rgba(246,235,219,0))')}
     ${fade('left:0;top:560px;width:1080px;height:350px;background:linear-gradient(180deg,rgba(246,235,219,0),#f6ebdb 90%)')}
     ${bokeh(16, [0, 700, 1080, 900])}${LOGO(400, 110, 280)}

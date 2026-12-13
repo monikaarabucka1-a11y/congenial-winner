@@ -88,11 +88,11 @@ const R = [
     ${darkB(240, '<span class="bd" style="font-size:46px;color:#fbf1df">Results build on each other<br><b style="color:#e9cd96">and last longer</b></span>')}`)],
   ['4_prawdziwa_skora', `${BLACK}${bokeh(14)}${LOGO(400, 120, 280)}
     <div class="a" style="left:0;right:0;top:250px;text-align:center"><div style="font-size:24px;letter-spacing:.34em;font-weight:600;color:#8a6534">REAL CLIENT · SESSION 1</div><div class="sc g" style="font-size:118px;padding-bottom:8px">Honest results</div></div>
-    ${ph('front_przed.jpg', 0, 500, 540, 1000, 'cover', 'center 38%')}${ph('front_po.jpg', 540, 500, 540, 1000, 'cover', 'center 38%')}
-    ${fade('left:0;top:500px;width:1080px;height:140px;background:linear-gradient(180deg,#f6ebdb,rgba(246,235,219,0))')}
-    ${fade('left:0;top:1360px;width:1080px;height:160px;background:linear-gradient(0deg,#0a0908,rgba(10,9,8,0))')}
-    <div class="a" style="left:538px;top:560px;width:4px;height:940px;background:linear-gradient(180deg,rgba(226,196,143,0),#e2c48f 20%,#e2c48f 80%,rgba(226,196,143,0))"></div>
-    <div class="a out" style="left:150px;top:1400px;background:#fbf3e6">BEFORE</div><div class="a out" style="left:655px;top:1400px;background:linear-gradient(90deg,#d9b778,#f1d7a2,#c49a58);color:#2a1f17">RIGHT AFTER</div>
+    ${ph('rf_przed_crop.jpg', 0, 515, 1080, 480, 'cover', 'center')}${ph('rf_po_crop.jpg', 0, 1015, 1080, 480, 'cover', 'center')}
+    ${fade('left:0;top:515px;width:1080px;height:90px;background:linear-gradient(180deg,#f6ebdb,rgba(246,235,219,0))')}
+    <div class="a" style="left:0;right:0;top:996px;height:18px;background:linear-gradient(180deg,#f6ebdb,#efe0c6)"></div>
+    <div class="a" style="left:0;right:0;top:1003px;height:3px;background:linear-gradient(90deg,rgba(184,144,79,0),#b8904f 20%,#b8904f 80%,rgba(184,144,79,0))"></div>
+    <div class="a out" style="left:60px;top:910px;background:#fbf3e6">BEFORE</div><div class="a out" style="left:60px;top:1410px;background:linear-gradient(90deg,#d9b778,#f1d7a2,#c49a58);color:#2a1f17">RIGHT AFTER</div>
     ${darkB(420, '<span class="cz gl" style="font-size:44px;white-space:nowrap">That glow is fresh blood flow</span><span class="bd" style="font-size:38px;color:#fbf1df">Redness usually settles in 1–3 days.<br>Then the collagen work begins.</span>')}${frame()}`],
   ['5_co_sie_zmienia', board(`<div class="a" style="left:0;right:0;top:300px;text-align:center"><div style="font-size:26px;letter-spacing:.34em;font-weight:600;color:#8a6534">AFTER A COURSE OF 3</div>
      <div class="cz" style="font-size:86px;color:#2a1f17;margin-top:10px">What <span class="g">changes</span></div></div>

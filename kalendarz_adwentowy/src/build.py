@@ -566,4 +566,6 @@ if __name__ == '__main__':
                    'Party-ready lips before Christmas', ['Send me “ADVENT 10”', 'Pick your date', 'Treatment by 19 December'], 'BOOK TODAY · LIMITED SPOTS')
     reminder_offer(12, 'SCALP TREATMENTS', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£95</span>', '£75',
                    'Folli-Force · PureKio Scalp · PRP from £160', ['Send me “ADVENT 12”', 'Choose your treatment', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
+    reminder_offer(13, 'RF MICRONEEDLING · COURSE OF 3', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£540</span>', '£390',
+                   'Save £150 · your new skin for 2027', ['Send me “ADVENT 13”', 'Book your first session', 'Finish the course by 30 April'], 'BOOK TODAY · COURSE COMPLETED BY 30 APR 2027')
     print('ok')

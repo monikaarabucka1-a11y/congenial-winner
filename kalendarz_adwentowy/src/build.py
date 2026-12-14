@@ -501,103 +501,132 @@ def reminder_story():
              '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">BOOK TODAY · TREATMENT BY 31 JAN 2027</div></div>')
     page('door_01_przypomnienie', W, H, body)
 
-def _info_shell(rng, seed_baubles=True):
+# ---------------------------------------------------------------- Colostrelle explainer, champagne palette
+CREAM_CSS = """<style>
+.cv.cr{color:#2b2838;background:
+ radial-gradient(ellipse 55% 35% at 12% 18%, rgba(255,214,140,.55), transparent 70%),
+ radial-gradient(ellipse 60% 40% at 92% 88%, rgba(232,190,120,.45), transparent 70%),
+ linear-gradient(170deg,#f8f0e3 0%,#f1e4cd 45%,#e9d6b6 100%)}
+.cv.cr::after{background:radial-gradient(ellipse 80% 75% at 50% 50%, transparent 60%, rgba(150,105,50,.22) 100%)}
+.cr .frame{border-color:rgba(168,122,62,.55)} .cr .frame::before{border-color:rgba(168,122,62,.22)}
+.cr .kick{color:#a5773d}
+.cr .logo img{filter:brightness(.62) saturate(1.3) drop-shadow(0 2px 6px rgba(255,255,255,.5))}
+.ink{color:#2b2838} .soft{color:#5d5566}
+.gold{color:#a5773d}
+.goldt{background:linear-gradient(178deg,#c99456 0%,#a8763c 45%,#7d5226 70%,#b98a4c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cpanel{background:rgba(255,251,244,.72);border:1.5px solid rgba(168,122,62,.55);border-radius:22px;
+ box-shadow:0 18px 50px rgba(120,80,30,.18), inset 0 0 0 7px rgba(255,251,244,.6), inset 0 0 0 8px rgba(168,122,62,.22)}
+.cpill{display:inline-block;padding:20px 52px;border-radius:60px;background:linear-gradient(180deg,#3a3548,#24212f);
+ color:#f6e3bd;font-weight:700;letter-spacing:.26em;font-size:25px;box-shadow:0 10px 30px rgba(40,30,20,.3)}
+</style>"""
+
+def _bokeh(rng, W, H):
+    s = []
+    for _ in range(70):
+        x = rng.uniform(0, W); y = rng.uniform(0, H)
+        near = (x < 380 and y < 700) or (x > 700 and y > 1300)
+        if not near and rng.random() < .6: continue
+        r = rng.uniform(10, 46)
+        s.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r:.0f}" fill="#ffd27a" opacity="{rng.uniform(.18,.5):.2f}" filter="url(#soft)"/>')
+    for _ in range(140):
+        x = rng.uniform(0, W); y = rng.uniform(0, H)
+        s.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rng.choice([1,1.3,1.8,2.4])}" fill="#c08a45" opacity="{rng.uniform(.25,.7):.2f}"/>')
+    return ''.join(s)
+
+def _cream_shell(seed):
     W, H = 1080, 1920
-    sv = [f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{DEFS}', dust(rng, W, H, 160)]
-    for x, L, rr, k in [(90, 190, 30, 'gold'), (170, 300, 22, 'em'), (245, 130, 17, 'pearl'), (110, 420, 14, 'star'),
-                        (990, 210, 30, 'gold'), (910, 300, 22, 'wine'), (835, 130, 17, 'pearl'), (970, 420, 14, 'star')]:
+    rng = random.Random(seed)
+    sv = [f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{DEFS}', _bokeh(rng, W, H)]
+    for x, L, rr, k in [(90, 190, 30, 'gold'), (170, 290, 20, 'pearl'), (245, 120, 16, 'gold'), (110, 400, 14, 'star'),
+                        (990, 210, 30, 'gold'), (910, 290, 20, 'pearl'), (835, 120, 16, 'gold'), (970, 400, 14, 'star')]:
         sv.append(bauble(x, 0, L, rr, k))
-    sv.append('<ellipse cx="540" cy="1080" rx="520" ry="560" fill="#d9a35a" opacity=".14" filter="url(#big)"/>')
-    for x, y, s in [(80, 1700, 14), (1000, 1730, 12), (70, 930, 10), (1010, 1010, 12)]:
-        sv.append(sparkle(x, y, s))
     sv.append('</svg>')
-    return ''.join(sv) + '<div class="frame"></div><div class="logo" style="top:178px;width:300px"><img src="../logo.png"></div>'
+    return CREAM_CSS + ''.join(sv) + '<div class="frame"></div><div class="logo" style="top:178px;width:300px"><img src="../logo.png"></div>'
 
-PANEL = ('background:rgba(8,16,12,.62);border:1.5px solid rgba(216,173,116,.6);border-radius:22px;'
-         'box-shadow:0 20px 50px rgba(0,0,0,.5), inset 0 0 0 7px rgba(8,16,12,.62), inset 0 0 0 8px rgba(216,173,116,.25)')
+def _cpage(name, body):
+    page(name, 1080, 1920, body)
+    f = OUT / f'{name}.html'
+    f.write_text(f.read_text().replace('<div class="cv">', '<div class="cv cr">', 1))
 
-def _head(kick, title, sub, ts=112):
-    return (f'<div class="kick" style="top:288px;font-size:20px">{kick}</div>'
-            f'<div class="z serif foil" style="left:0;right:0;top:330px;text-align:center;font-size:{ts}px;font-style:italic;'
-            f'line-height:1.08;font-weight:400">{title}</div>'
-            f'<div class="z corm" style="left:0;right:0;top:470px;text-align:center;font-size:44px;font-style:italic;color:#f3e3c6">{sub}</div>')
+def _chead(kick, title, sub, top=288):
+    return (f'<div class="kick" style="top:{top}px;font-size:20px">{kick}</div>'
+            f'<div class="z serif ink" style="left:0;right:0;top:{top+40}px;text-align:center;font-size:96px;letter-spacing:.06em;'
+            f'line-height:1.05;font-weight:600">{title}</div>'
+            f'<div class="z corm goldt" style="left:0;right:0;top:{top+152}px;text-align:center;font-size:46px;font-style:italic;font-weight:600">{sub}</div>')
 
-TEASER = ('<div class="z" style="left:0;right:0;top:1560px;text-align:center"><span style="display:inline-block;padding:16px 40px;'
-          'border:1.5px solid rgba(216,173,116,.7);border-radius:60px;font-size:21px;letter-spacing:.24em;color:#f1d49e;font-weight:600">'
-          'DOOR 14 · TODAY £79 ›</span></div>')
+CTEASER = ('<div class="z" style="left:0;right:0;top:1585px;text-align:center"><span style="display:inline-block;padding:16px 40px;'
+           'border:1.5px solid rgba(43,40,56,.55);border-radius:60px;font-size:21px;letter-spacing:.24em;color:#2b2838;font-weight:600">'
+           'DOOR 14 · TODAY £79 ›</span></div>')
 
 def colostrelle_info():
-    # 1 — what is it
-    rng = random.Random(1401)
-    items = [('Lactoferrin', 'calms &amp; helps keep blemish-causing bacteria in check'),
-             ('Immunoglobulins', 'support the skin&rsquo;s natural defences'),
-             ('Peptides', 'for softness, smoothness &amp; elasticity'),
-             ('Growth factors', 'support repair &amp; cell renewal')]
-    rows = ''.join(
-        f'<div style="display:flex;gap:26px;align-items:flex-start;margin-top:34px">'
-        f'<div class="serif foil" style="font-size:54px;font-style:italic;line-height:1;width:46px;flex:none">{i+1}</div>'
-        f'<div><div class="serif" style="font-size:40px;color:#f6eee2;line-height:1.1">{a}</div>'
-        f'<div class="corm" style="font-size:33px;font-style:italic;color:#d9cbb6;line-height:1.2;margin-top:4px">{b}</div></div></div>'
-        for i, (a, b) in enumerate(items))
-    body = _info_shell(rng) + _head('SKIN NOTES · DOOR 14', 'Colostrelle', 'what makes it so special?')
-    body += (f'<div class="z" style="left:110px;right:110px;top:600px;height:810px;padding:46px 60px 0;{PANEL}">'
-             '<div style="text-align:center;font-size:20px;letter-spacing:.3em;color:#d8ad74;font-weight:600;padding-left:.3em">THE KEY INGREDIENT</div>'
-             '<div class="serif foil" style="text-align:center;font-size:62px;font-weight:600;line-height:1.15;margin-top:8px">Colostrum</div>'
-             '<div class="corm" style="text-align:center;font-size:34px;font-style:italic;color:#f3e3c6;line-height:1.25;margin-top:10px">'
-             'nature&rsquo;s first nourishment, rich in bioactive proteins</div>'
-             f'{rows}</div>')
-    body += ('<div class="z" style="left:0;right:0;top:1460px;text-align:center;font-size:23px;letter-spacing:.24em;color:#e7cf9f;font-weight:600;padding-left:.24em">'
-             'BARRIER × HYDRATION × NOURISHMENT × COMFORT</div>')
-    body += TEASER
-    page('door_14_info_1', 1080, 1920, body)
+    # 1 — photo + what is it
+    photo = ('<div class="z" style="left:265px;top:300px;width:550px;height:710px;border-radius:275px 275px 18px 18px;padding:12px;'
+             'background:linear-gradient(180deg,#e8c88f,#b98a4c);box-shadow:0 24px 60px rgba(120,80,30,.35)">'
+             '<div style="width:100%;height:100%;border-radius:263px 263px 10px 10px;overflow:hidden;'
+             'background:url(../kobieta.jpg) center 30%/cover"></div></div>')
+    body = _cream_shell(1411)
+    body += '<div class="kick" style="top:262px;font-size:20px;z-index:7">SKIN NOTES · DOOR 14</div>'.replace('top:262px', 'top:288px') if False else ''
+    body += photo
+    body += ('<div class="z" style="left:0;right:0;top:1040px;text-align:center">'
+             '<div style="font-size:20px;letter-spacing:.38em;color:#a5773d;font-weight:600;padding-left:.38em">SKIN NOTES · DOOR 14</div>'
+             '<div class="serif ink" style="font-size:92px;letter-spacing:.06em;font-weight:600;line-height:1.1;margin-top:6px">COLOSTRELLE</div>'
+             '<div class="corm goldt" style="font-size:46px;font-style:italic;font-weight:600">the colostrum regeneration facial</div></div>')
+    items = [('Lactoferrin', 'calms &amp; keeps blemish bacteria in check'), ('Immunoglobulins', 'support the skin&rsquo;s defences'),
+             ('Peptides', 'softness, smoothness &amp; elasticity'), ('Growth factors', 'support repair &amp; renewal')]
+    cells = ''.join(f'<div style="padding:14px 18px;text-align:center"><div class="serif ink" style="font-size:33px;font-weight:600">{a}</div>'
+                    f'<div class="corm soft" style="font-size:27px;font-style:italic;line-height:1.15;margin-top:4px">{b}</div></div>' for a, b in items)
+    body += (f'<div class="z cpanel" style="left:110px;right:110px;top:1275px;padding:14px 20px">'
+             f'<div style="display:grid;grid-template-columns:1fr 1fr">{cells}</div></div>')
+    body += CTEASER.replace('top:1585px', 'top:1620px')
+    _cpage('door_14_info_1', body)
 
     # 2 — who is it for
-    rng = random.Random(1402)
-    who = ['Dry, tight skin that never feels comfortable',
-           'Sensitive, reactive skin &amp; visible redness',
+    who = ['Dry, tight skin that never feels comfortable', 'Sensitive, reactive skin &amp; visible redness',
            'A barrier weakened by cold, wind &amp; central heating',
-           'Skin that needs to recover after acids, retinoids or stronger treatments',
+           'Skin recovering after acids, retinoids or stronger treatments',
            'Anyone who wants a soft, calm glow without irritation']
-    rows = ''.join(
-        f'<div style="display:flex;gap:22px;align-items:flex-start;margin-top:30px">'
-        f'<svg width="30" height="30" viewBox="-15 -15 30 30" style="flex:none;margin-top:6px">'
-        f'<path d="{star_path(0, 0, 14, 5.5, 4, -90)}" fill="#e7c48a"/></svg>'
-        f'<div class="serif" style="font-size:37px;color:#f6eee2;line-height:1.22">{t}</div></div>' for t in who)
-    body = _info_shell(rng) + _head('SKIN NOTES · DOOR 14', 'Who is it for?', 'Colostrelle loves skin that needs care')
-    body += (f'<div class="z" style="left:110px;right:110px;top:600px;height:780px;padding:20px 58px 0;{PANEL}">{rows}'
-             '<div style="height:1px;background:linear-gradient(90deg,transparent,#d8ad74,transparent);margin:40px 0 26px"></div>'
-             '<div class="corm" style="text-align:center;font-size:38px;font-style:italic;color:#f3e3c6;line-height:1.25">'
+    rows = ''.join(f'<div style="display:flex;gap:22px;align-items:flex-start;margin-top:28px">'
+                   f'<svg width="28" height="28" viewBox="-15 -15 30 30" style="flex:none;margin-top:7px">'
+                   f'<path d="{star_path(0, 0, 14, 5.5, 4, -90)}" fill="#b98a4c"/></svg>'
+                   f'<div class="serif ink" style="font-size:36px;line-height:1.22">{t}</div></div>' for t in who)
+    photo2 = ('<div class="z" style="left:430px;top:300px;width:220px;height:220px;border-radius:50%;padding:7px;'
+              'background:linear-gradient(180deg,#e8c88f,#b98a4c);box-shadow:0 14px 34px rgba(120,80,30,.3)">'
+              '<div style="width:100%;height:100%;border-radius:50%;background:url(../kobieta.jpg) center 28%/cover"></div></div>')
+    body = _cream_shell(1412) + photo2 + _chead('SKIN NOTES · DOOR 14', 'WHO IS IT FOR?', 'Colostrelle loves skin that needs care', top=560)
+    body += (f'<div class="z cpanel" style="left:110px;right:110px;top:800px;padding:14px 56px 34px">{rows}'
+             '<div style="height:1px;background:linear-gradient(90deg,transparent,#b98a4c,transparent);margin:36px 0 24px"></div>'
+             '<div class="corm goldt" style="text-align:center;font-size:40px;font-style:italic;font-weight:600;line-height:1.25">'
              'First we rebuild the skin.<br>Then we can ask more of it.</div></div>')
-    body += ('<div class="z corm" style="left:150px;right:150px;top:1420px;text-align:center;font-size:29px;font-style:italic;color:#b9ab96;line-height:1.3">'
-             'Colostrum is a milk-derived ingredient, so this facial is not suitable if you have a diagnosed milk protein allergy. '
+    body += ('<div class="z corm soft" style="left:150px;right:150px;top:1545px;text-align:center;font-size:28px;font-style:italic;line-height:1.3">'
+             'Colostrum is milk-derived, so this facial is not suitable with a diagnosed milk protein allergy. '
              'Lactose intolerance alone is not a contraindication. Not sure? Just ask me.</div>')
-    body += TEASER
-    page('door_14_info_2', 1080, 1920, body)
+    body += CTEASER.replace('top:1585px', 'top:1680px')
+    _cpage('door_14_info_2', body)
 
     # 3 — results + CTA
-    rng = random.Random(1403)
     stats = [('+47%', 'hydration'), ('−28%', 'water loss'), ('−32%', 'roughness'), ('−24%', 'redness')]
-    grid = ''.join(
-        f'<div style="text-align:center;padding:16px 0"><div class="serif foil" style="font-size:66px;font-weight:600;line-height:1">{a}</div>'
-        f'<div style="font-size:20px;letter-spacing:.22em;color:#d8ad74;font-weight:600;margin-top:10px;padding-left:.22em">{b.upper()}</div></div>'
-        for a, b in stats)
-    body = _info_shell(rng) + _head('SKIN NOTES · DOOR 14', 'The results', 'measured, not just felt')
-    body += (f'<div class="z" style="left:110px;right:110px;top:600px;height:860px;padding:44px 56px 0;{PANEL}">'
-             '<div style="text-align:center;font-size:20px;letter-spacing:.3em;color:#d8ad74;font-weight:600;padding-left:.3em">AFTER 6 WEEKLY TREATMENTS</div>'
-             '<div class="serif foil" style="text-align:center;font-size:150px;font-weight:600;line-height:1.05;margin-top:6px">+135%</div>'
-             '<div class="corm" style="text-align:center;font-size:36px;font-style:italic;color:#f3e3c6">skin hydration · client aged 42</div>'
-             '<div style="height:1px;background:linear-gradient(90deg,transparent,#d8ad74,transparent);margin:34px 0 18px"></div>'
-             '<div style="text-align:center;font-size:20px;letter-spacing:.3em;color:#d8ad74;font-weight:600;padding-left:.3em">28 DAYS OF HOME CARE</div>'
-             f'<div style="display:grid;grid-template-columns:1fr 1fr;margin-top:8px">{grid}</div>'
-             '<div class="corm" style="text-align:center;font-size:33px;font-style:italic;color:#f3e3c6;margin-top:14px">'
-             '94% say their skin feels softer &amp; more comfortable</div>'
-             '<div style="text-align:center;font-size:16px;letter-spacing:.16em;color:#8f8070;margin-top:18px">MANUFACTURER DATA · THÉO MARVÉE PROFESSIONAL</div></div>')
-    body += ('<div class="z" style="left:0;right:0;top:1500px;text-align:center">'
-             '<div class="corm" style="font-size:40px;font-style:italic;color:#f3e3c6;margin-bottom:18px">Today only: '
-             '<span style="text-decoration:line-through;color:#8f8070">£110</span> <span class="serif foil" style="font-weight:600;font-style:normal">£79</span></div>'
-             '<span class="pill">SEND “ADVENT 14”</span>'
-             '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">BOOK TODAY · TREATMENT BY 31 JAN 2027</div></div>')
-    page('door_14_info_3', 1080, 1920, body)
+    grid = ''.join(f'<div style="text-align:center;padding:14px 0"><div class="serif goldt" style="font-size:66px;font-weight:600;line-height:1">{a}</div>'
+                   f'<div style="font-size:20px;letter-spacing:.22em;color:#2b2838;font-weight:600;margin-top:10px;padding-left:.22em">{b.upper()}</div></div>'
+                   for a, b in stats)
+    body = _cream_shell(1413) + _chead('SKIN NOTES · DOOR 14', 'THE RESULTS', 'measured, not just felt')
+    body += ('<div class="z cpanel" style="left:110px;right:110px;top:560px;height:830px;padding:40px 56px 0">'
+             '<div style="display:flex;gap:34px;align-items:center">'
+             '<div style="width:210px;height:270px;flex:none;border-radius:105px 105px 12px 12px;padding:6px;background:linear-gradient(180deg,#e8c88f,#b98a4c)">'
+             '<div style="width:100%;height:100%;border-radius:99px 99px 8px 8px;background:url(../kobieta.jpg) center 30%/cover"></div></div>'
+             '<div style="flex:1;text-align:center"><div style="font-size:19px;letter-spacing:.26em;color:#a5773d;font-weight:600">AFTER 6 WEEKLY<br>TREATMENTS</div>'
+             '<div class="serif goldt" style="font-size:118px;font-weight:600;line-height:1.05;margin-top:6px">+135%</div>'
+             '<div class="corm soft" style="font-size:33px;font-style:italic">skin hydration · client aged 42</div></div></div>'
+             '<div style="height:1px;background:linear-gradient(90deg,transparent,#b98a4c,transparent);margin:34px 0 16px"></div>'
+             '<div style="text-align:center;font-size:20px;letter-spacing:.3em;color:#a5773d;font-weight:600;padding-left:.3em">28 DAYS OF HOME CARE</div>'
+             f'<div style="display:grid;grid-template-columns:1fr 1fr;margin-top:6px">{grid}</div>'
+             '<div class="corm ink" style="text-align:center;font-size:33px;font-style:italic;margin-top:12px">94% say their skin feels softer &amp; more comfortable</div>'
+             '<div style="text-align:center;font-size:16px;letter-spacing:.16em;color:#8a7f72;margin-top:16px">MANUFACTURER DATA · THÉO MARVÉE PROFESSIONAL</div></div>')
+    body += ('<div class="z" style="left:0;right:0;top:1450px;text-align:center">'
+             '<div class="corm ink" style="font-size:42px;font-style:italic;margin-bottom:18px">Today only: '
+             '<span style="text-decoration:line-through;color:#8a7f72">£110</span> <span class="serif goldt" style="font-weight:700;font-style:normal">£79</span></div>'
+             '<span class="cpill">SEND “ADVENT 14”</span>'
+             '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#5d5566">BOOK TODAY · TREATMENT BY 31 JAN 2027</div></div>')
+    _cpage('door_14_info_3', body)
 
 if __name__ == '__main__':
     announcement('zapowiedz_story', 1080, 1920, story=True)

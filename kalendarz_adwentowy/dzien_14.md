@@ -50,7 +50,7 @@ PL: Hej! ✨ Dziękuję, że otwierasz z nami drzwi nr 14 🎄 Dziś Colostrelle
 
 ---
 
-## Story edukacyjne (13:00): 3 slajdy `grafiki/door_14_info_1–3.png`
+## Story edukacyjne (13:00): 3 slajdy `grafiki/door_14_info_1–3.png` (jasna, szampańska wersja ze zdjęciem)
 
 Kolejność: 1 → 2 → 3. Na slajdzie 3 dodaj naklejkę z odliczaniem do 23:59 albo link do Fresha.
 

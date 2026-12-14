@@ -290,7 +290,7 @@ OFFERS = {
  11: ('Riviena Luminous Oxygen', '3-in-1: exfoliate, oxygenate &amp; infuse', '£80', '£120', 'strike', None),
  12: ('Scalp Treatments', 'Folli-Force · PureKio Scalp', '£75', '£95', 'strike', 'PRP Scalp from £160'),
  13: ('RF Microneedling<br>Course of 3', 'Your new skin for 2027', '£390', '£540', 'strike', 'Save £150'),
- 14: ('Eye Radiance', 'Bright, rested eyes for the party season', '£55', '£75', 'strike', None),
+ 14: ('Collostrelle', 'Colostrum facial to repair &amp; nourish winter skin', '£79', '£110', 'strike', None),
  15: ('OxiVelour +<br>VivaLumix Glow', 'Oxygen infusion &amp; light for luminous skin', '£110', '£140', 'strike', None),
  16: ('Clarity &amp; Youth<br>Protocol', 'For acne, pigmentation and dull skin', '£105', '£130', 'strike', None),
  17: ('Vampire Lift', 'Face &amp; neck for the price of face', '£200', '£250', 'strike', None),

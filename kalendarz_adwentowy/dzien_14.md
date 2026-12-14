@@ -81,28 +81,44 @@ Styl: kość słoniowa + satynowy szmaragd + złoto, gałązki świerku z bombka
 5. Ciemny finał: duży zegar 23:59, Last call · ENDS AT MIDNIGHT, SEND “ADVENT 14”
 
 **Opis (EN):**
-Door 14 closes at MIDNIGHT ⏳✨
+⏳ The clock is ticking… Door 14 closes at MIDNIGHT ✨
 
-Colostrelle, our colostrum regeneration facial: £79 instead of £110, tonight only.
+Tonight only: Colostrelle, our colostrum regeneration facial, £79 instead of £110.
 
-Swipe to see what's inside, who it's for and the results 👉
+Cold wind outside, central heating inside… if your skin feels tight, dry or irritated this December, this is the treatment it's asking for 🤍
 
-✦ Colostrum: lactoferrin, immunoglobulins, peptides & growth factors
-✦ For dry, tight, sensitive or post-treatment skin
-✦ +135% skin hydration after 6 treatments (manufacturer data)
+Swipe through 👉
+1️⃣ The offer
+2️⃣ The secret: colostrum, nature's first nourishment, rich in lactoferrin, immunoglobulins, peptides and growth factors
+3️⃣ Who it's for: dry, sensitive and reactive skin, a weakened barrier, skin recovering after acids or stronger treatments
+4️⃣ The results: +135% skin hydration after 6 treatments*
+5️⃣ How to book before the clock strikes twelve 🕛
+
+First we rebuild the skin. Then it glows ✨
 
 ⏰ Book before 23:59 tonight, enjoy your treatment any time until 31 January 2027
-💬 Send "ADVENT 14" now
+💬 Send "ADVENT 14" now and I'll reply tonight
+
+*Manufacturer data, Théo Marvée Professional. Not suitable with a diagnosed milk protein allergy.
 
 📍 Elysium Clinic, 5 Peckover St, Bradford
 
-#AdventCalendar #Colostrum #WinterSkin #SensitiveSkin #SkinBarrier #BradfordSkinClinic #BradfordAesthetics #WestYorkshireSkin
+#AdventCalendar #Colostrelle #Colostrum #WinterSkin #SensitiveSkin #SkinBarrier #BradfordSkinClinic #BradfordAesthetics #WestYorkshireSkin #ChristmasBeauty
 
 **Opis (PL):**
-Drzwi nr 14 zamykają się o PÓŁNOCY ⏳✨
-Colostrelle, zabieg regenerujący z kolostrum: £79 zamiast £110, tylko do 23:59.
-Przesuń, żeby zobaczyć, co zawiera, dla kogo jest i jakie daje efekty 👉
-⏰ Rezerwacja do północy, zabieg do 31 stycznia 2027
-💬 Napisz „ADVENT 14"
+⏳ Zegar tyka… drzwi nr 14 zamykają się o PÓŁNOCY ✨
 
-#PolkiWUK #KosmetologBradford #PolskaKosmetologia #KalendarzAdwentowy #Kolostrum
+Tylko dziś: Colostrelle, zabieg regenerujący z kolostrum, £79 zamiast £110.
+
+Mróz na zewnątrz, kaloryfery w domu… jeśli Twoja skóra jest ściągnięta, sucha albo podrażniona, właśnie tego teraz potrzebuje 🤍
+
+Przesuń 👉 oferta, sekret kolostrum, dla kogo jest zabieg, efekty (+135% nawilżenia po 6 zabiegach*) i jak się umówić.
+
+Najpierw odbudowujemy skórę. Potem ona promienieje ✨
+
+⏰ Rezerwacja do 23:59, zabieg do 31 stycznia 2027
+💬 Napisz „ADVENT 14", odpiszę jeszcze dziś
+
+*Dane producenta, Théo Marvée Professional. Przeciwwskazanie: alergia na białka mleka.
+
+#PolkiWUK #KosmetologBradford #PolskaKosmetologia #KalendarzAdwentowy #Kolostrum #Colostrelle

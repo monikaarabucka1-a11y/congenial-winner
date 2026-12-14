@@ -73,12 +73,12 @@ Uwaga: liczby pochodzą z danych producenta (Théo Marvée Professional) i tak s
 
 ## Karuzela wieczorna (ok. 18:00): `grafiki/door_14_post_karuzela_1–5.png`
 
-Styl: kość słoniowa + szmaragd + złoto, złota plakietka „Until midnight” na każdym slajdzie.
-1. Tonight only · COLOSTRELLE · £79 (was £110)
-2. The secret of COLOSTRUM: 4 składniki
-3. Made for YOUR SKIN: dla kogo
-4. The RESULTS: +135%, wyniki po 28 dniach
-5. Last call · ENDS AT MIDNIGHT · SEND “ADVENT 14”
+Styl: kość słoniowa + satynowy szmaragd + złoto, gałązki świerku z bombkami, złoty zegar na 23:59.
+1. Okładka: zdjęcie zabiegu, Tonight only · COLOSTRELLE, £79 (było £110), zegar „until 23:59”
+2. The secret of COLOSTRUM: kropla kolostrum i 4 składniki
+3. Made for YOUR SKIN: zdjęcie w łuku i dla kogo jest zabieg
+4. The RESULTS: +135%, wykres 23 → 54, wyniki po 28 dniach
+5. Ciemny finał: duży zegar 23:59, Last call · ENDS AT MIDNIGHT, SEND “ADVENT 14”
 
 **Opis (EN):**
 Door 14 closes at MIDNIGHT ⏳✨

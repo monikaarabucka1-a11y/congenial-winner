@@ -1,227 +1,347 @@
-"""Evening carousel (1080x1350) for Door 14, ivory / emerald / gold style.
+"""Evening carousel Door 14 (1080x1350): ivory / emerald satin / gold, Christmas luxe.
 python3 build_karuzela.py && node render.js door_14_post_karuzela_1 ... _5"""
-import pathlib, random
+import math, random, pathlib
+import build as B
 D = pathlib.Path(__file__).parent
 OUT = D / 'html'; OUT.mkdir(exist_ok=True)
 W, H = 1080, 1350
+N = 'door_14_post_karuzela_'
 
-FONTS = ('<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600'
-         '&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">')
+FONTS = ('<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600'
+         '&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,600;1,700;1,800&display=swap" rel="stylesheet">')
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;background:#efe5d4}
-.cv{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:Montserrat,sans-serif;color:#13352a;
+.cv{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:Montserrat,sans-serif;color:#10322a;
  background:
-  radial-gradient(ellipse 40% 30% at 85% 12%, rgba(255,236,200,.9), transparent 70%),
-  radial-gradient(ellipse 50% 40% at 10% 55%, rgba(255,246,230,.8), transparent 70%),
-  repeating-linear-gradient(90deg, rgba(255,255,255,0) 0 60px, rgba(255,255,255,.35) 75px, rgba(255,255,255,0) 95px, rgba(0,0,0,0) 140px),
-  linear-gradient(180deg,#f8f2e8 0%,#f1e7d6 55%,#e7d8bf 100%)}
+  radial-gradient(ellipse 45% 35% at 82% 30%, rgba(255,238,205,.95), transparent 70%),
+  radial-gradient(ellipse 50% 40% at 15% 60%, rgba(255,247,232,.85), transparent 70%),
+  repeating-linear-gradient(90deg, rgba(255,255,255,0) 0, rgba(255,255,255,.32) 38px, rgba(200,180,150,.10) 80px, rgba(255,255,255,0) 120px),
+  linear-gradient(180deg,#faf5ec 0%,#f2e8d8 55%,#e8d9c0 100%)}
+.cv.dark{background:#071d16;color:#f6ead2}
 .z{position:absolute;z-index:5}
 .layer{position:absolute;left:0;top:0}
+.top{z-index:9}
 .serif{font-family:'Playfair Display',serif}
 .corm{font-family:'Cormorant Garamond',serif}
 .script{font-family:'Great Vibes',cursive;font-weight:400}
-.goldt{background:linear-gradient(175deg,#f7e2b2 0%,#d9ab62 30%,#a8752f 55%,#e9c98a 80%,#b98a45 100%);
+.gold{background:linear-gradient(176deg,#fff3d2 0%,#f0cf8e 22%,#c9944c 45%,#8f5f24 58%,#e7c07c 78%,#fbe6b6 92%,#c4914b 100%);
  -webkit-background-clip:text;background-clip:text;color:transparent}
-.goldd{background:linear-gradient(175deg,#c8964f 0%,#9b6a2a 50%,#c99a58 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.card{background:linear-gradient(180deg,#fffcf6,#f6eddd);border-radius:34px;
- box-shadow:0 0 0 3px #d4ab6a, 0 0 0 9px rgba(255,250,240,.9), 0 0 0 11px #c99a58, 0 24px 50px rgba(90,60,20,.28)}
-.photo{border-radius:28px;overflow:hidden;box-shadow:0 0 0 4px #d4ab6a, 0 20px 46px rgba(60,30,10,.35)}
-.photo div{width:100%;height:100%;background:url(../zabieg_colostrelle.jpg) no-repeat}
-.gpill{display:inline-block;padding:10px 34px;border-radius:40px;background:linear-gradient(180deg,#f3d9a4,#d2a35c 55%,#b9873f);
- color:#13352a;font-weight:700;letter-spacing:.14em;font-family:'Playfair Display',serif}
-.epill{display:inline-block;padding:20px 50px;border-radius:60px;background:linear-gradient(180deg,#1c5a43,#0e3427);
- color:#f6dfae;font-weight:700;letter-spacing:.22em;font-size:26px;box-shadow:0 0 0 2px #d4ab6a, 0 12px 28px rgba(10,40,30,.35)}
-.logo img{width:100%;display:block;filter:brightness(.78) saturate(1.2)}
-.lab{font-size:21px;color:#f3e6cc;text-align:center;line-height:1.2;font-weight:500}
+.emb{filter:drop-shadow(0 1px 0 rgba(255,248,225,.9)) drop-shadow(0 4px 4px rgba(70,40,5,.45))}
+.embd{filter:drop-shadow(0 2px 0 rgba(0,0,0,.35)) drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+.emer{color:#0f3a2b}
+.card{background:linear-gradient(180deg,#fffdf8,#f7efe1);border-radius:30px;
+ box-shadow:0 0 0 2px #d9b273, 0 0 0 8px #fffaf0, 0 0 0 10px #c08d48, 0 30px 60px rgba(70,45,15,.30)}
+.gpill{display:inline-block;padding:11px 32px;border-radius:40px;background:linear-gradient(180deg,#f8e3b3,#dcae66 50%,#b47f3a);
+ color:#10322a;font-weight:700;letter-spacing:.16em;font-family:'Playfair Display',serif;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 6px 14px rgba(120,80,20,.3)}
+.cta{display:inline-block;padding:24px 60px;border-radius:70px;background:linear-gradient(180deg,#fae7bd,#dfb26a 45%,#b8823b 100%);
+ color:#0d2d22;font-weight:700;letter-spacing:.22em;font-size:30px;box-shadow:inset 0 2px 0 rgba(255,255,255,.75), 0 0 0 2px #8f5f24, 0 16px 34px rgba(0,0,0,.45)}
+.logo img{width:100%;display:block}
+.cap{font-size:18px;letter-spacing:.3em;font-weight:700;color:#a8752f;padding-left:.3em}
+.ph{background:url(../zabieg_colostrelle.jpg) no-repeat}
 """
 
-DEFS = """<defs>
-<linearGradient id="em" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5641"/><stop offset=".5" stop-color="#0f3a2b"/><stop offset="1" stop-color="#0a281e"/></linearGradient>
-<linearGradient id="satin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a271c"/><stop offset=".25" stop-color="#3f8063"/><stop offset=".45" stop-color="#0f3a2b"/>
+DEFS = B.DEFS.replace('</defs>', """
+<linearGradient id="em" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5a44"/><stop offset=".55" stop-color="#0f3a2b"/><stop offset="1" stop-color="#0a281e"/></linearGradient>
+<linearGradient id="satin" x1="0" y1="0" x2="1" y2="0">
+ <stop offset="0" stop-color="#082018"/><stop offset=".09" stop-color="#1d5942"/><stop offset=".16" stop-color="#0b2b20"/><stop offset=".27" stop-color="#2f7158"/>
+ <stop offset=".36" stop-color="#0d3326"/><stop offset=".5" stop-color="#174a38"/><stop offset=".6" stop-color="#3a7f65"/><stop offset=".68" stop-color="#0c2f23"/>
+ <stop offset=".8" stop-color="#245f49"/><stop offset=".9" stop-color="#0a281d"/><stop offset="1" stop-color="#1b5440"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
+<linearGradient id="satinB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a271c"/><stop offset=".25" stop-color="#4b8d6f"/><stop offset=".45" stop-color="#0f3a2b"/>
  <stop offset=".7" stop-color="#2e6b51"/><stop offset="1" stop-color="#071d15"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8752f"/><stop offset=".3" stop-color="#f4dcaa"/><stop offset=".55" stop-color="#c9964f"/><stop offset=".8" stop-color="#f7e2b2"/><stop offset="1" stop-color="#a8752f"/></linearGradient>
-<linearGradient id="goldv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e2b2"/><stop offset=".5" stop-color="#d1a259"/><stop offset="1" stop-color="#a8752f"/></linearGradient>
-<radialGradient id="coin" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#fff4d6"/><stop offset=".3" stop-color="#ecc98a"/><stop offset=".7" stop-color="#c08a42"/><stop offset="1" stop-color="#7a5020"/></radialGradient>
-<filter id="brush" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.18" numOctaves="3" seed="7"/>
- <feDisplacementMap in="SourceGraphic" scale="34" xChannelSelector="R" yChannelSelector="G"/></filter>
-<filter id="brush2" x="-5%" y="-30%" width="110%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.3" numOctaves="3" seed="3"/>
- <feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter>
-<filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
-<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3a2408" flood-opacity=".35"/></filter>
-</defs>"""
+<linearGradient id="gH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a6a2c"/><stop offset=".25" stop-color="#f6dfae"/><stop offset=".5" stop-color="#c58f47"/><stop offset=".75" stop-color="#fbe8bf"/><stop offset="1" stop-color="#9a6a2c"/></linearGradient>
+<linearGradient id="gV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe8bf"/><stop offset=".45" stop-color="#d4a55e"/><stop offset="1" stop-color="#8f5f24"/></linearGradient>
+<radialGradient id="coin2" cx="36%" cy="30%" r="80%"><stop offset="0" stop-color="#fff6dc"/><stop offset=".25" stop-color="#f0d197"/><stop offset=".6" stop-color="#c38c44"/><stop offset=".85" stop-color="#8a5a22"/><stop offset="1" stop-color="#5e3b12"/></radialGradient>
+<radialGradient id="face" cx="45%" cy="38%" r="70%"><stop offset="0" stop-color="#fffdf7"/><stop offset=".7" stop-color="#f4e9d4"/><stop offset="1" stop-color="#dcc7a2"/></radialGradient>
+<radialGradient id="milk" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#fbf3e2"/><stop offset=".85" stop-color="#e6cfa4"/><stop offset="1" stop-color="#c49a5a"/></radialGradient>
+<filter id="brush" x="-5%" y="-25%" width="110%" height="150%"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.16" numOctaves="4" seed="7"/>
+ <feDisplacementMap in="SourceGraphic" scale="38" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="brushB" x="-5%" y="-25%" width="110%" height="150%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.35" numOctaves="3" seed="11"/>
+ <feDisplacementMap in="SourceGraphic" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#2a1804" flood-opacity=".4"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>""")
 
-def brush(x, y, w, h, fill='url(#em)', f='brush', streaks=True):
-    s = f'<g filter="url(#sh)"><g filter="url(#{f})"><path d="M{x+30},{y+8} L{x+w-10},{y} L{x+w},{y+h-14} L{x+14},{y+h} L{x},{y+h*.5}Z" fill="{fill}"/></g></g>'
-    if streaks:
-        rng = random.Random(x + y)
-        for _ in range(14):
-            yy = rng.uniform(y + 10, y + h - 10); x0 = rng.uniform(x + 20, x + w * .5); x1 = rng.uniform(x0 + 120, x + w - 20)
-            s += f'<line x1="{x0:.0f}" y1="{yy:.0f}" x2="{x1:.0f}" y2="{yy+rng.uniform(-3,3):.0f}" stroke="#ffffff" stroke-opacity="{rng.uniform(.04,.12):.2f}" stroke-width="{rng.uniform(1,3):.1f}"/>'
+def grain(op=.07):
+    return f'<rect width="{W}" height="{H}" filter="url(#grain)" opacity="{op}" style="mix-blend-mode:multiply"/>'
+
+def bokeh(rng, n, area, col='#ffd58a', rr=(8, 40), op=(.15, .5)):
+    x0, y0, x1, y1 = area
+    return ''.join(f'<circle cx="{rng.uniform(x0,x1):.0f}" cy="{rng.uniform(y0,y1):.0f}" r="{rng.uniform(*rr):.0f}" fill="{col}" '
+                   f'opacity="{rng.uniform(*op):.2f}" filter="url(#soft)"/>' for _ in range(n))
+
+def dust(rng, n, area, col='#c99a55'):
+    x0, y0, x1, y1 = area
+    return ''.join(f'<circle cx="{rng.uniform(x0,x1):.0f}" cy="{rng.uniform(y0,y1):.0f}" r="{rng.choice([1,1.4,1.9,2.5])}" fill="{col}" '
+                   f'opacity="{rng.uniform(.3,.85):.2f}"/>' for _ in range(n))
+
+def corner(rng, side='l', reach=330):
+    """pine bough sweeping across a top corner, with lights and hanging baubles"""
+    pts = []
+    for i in range(15):
+        t = i / 14
+        if side == 'l':
+            x = -40 + (reach + 40) * t; y = reach - (reach + 40) * t ** .9 + 30 * math.sin(t * math.pi)
+        else:
+            x = W + 40 - (reach + 40) * t; y = reach - (reach + 40) * t ** .9 + 30 * math.sin(t * math.pi)
+        pts.append((x, y))
+    P = []
+    for i, (x, y) in enumerate(pts):
+        a = pts[min(i + 1, 14)]; b = pts[max(i - 1, 0)]
+        ang = math.atan2(a[1] - b[1], a[0] - b[0]) + (math.pi / 2 if side == 'l' else -math.pi / 2)
+        P.append((x, y, ang))
+    s = B.garland_along(rng, P, density=1.25, scale=1.05, spread=1.1)
     return s
 
-def bow(x, y, s=1, rot=-18):
-    return (f'<g transform="translate({x},{y}) rotate({rot}) scale({s})" filter="url(#sh)">'
-            '<path d="M0,0 C-20,90 -60,170 -110,250 L-60,262 L-52,225 C-20,160 0,90 14,8Z" fill="url(#satin)"/>'
-            '<path d="M6,4 C40,80 70,150 120,215 L150,180 L170,190 C120,130 80,70 22,0Z" fill="url(#satin)"/>'
-            '<path d="M0,0 C-70,-110 -230,-90 -210,0 C-195,70 -80,50 0,0Z" fill="url(#satin)"/>'
-            '<path d="M-20,-8 C-80,-80 -190,-70 -180,-5" fill="none" stroke="#6fae90" stroke-opacity=".5" stroke-width="5"/>'
-            '<path d="M0,0 C70,-110 230,-90 210,0 C195,70 80,50 0,0Z" fill="url(#satin)"/>'
-            '<path d="M20,-8 C80,-80 190,-70 180,-5" fill="none" stroke="#6fae90" stroke-opacity=".45" stroke-width="5"/>'
-            '<ellipse cx="0" cy="0" rx="34" ry="30" fill="url(#satin)"/><ellipse cx="-6" cy="-8" rx="14" ry="9" fill="#5e9c80" opacity=".45"/>'
-            '</g>')
+def hang(items):
+    return ''.join(B.bauble(x, y, L, r, k) for x, y, L, r, k in items)
 
-ICONS = {
- 'shield': '<path d="M0,-26 L22,-16 V2 C22,18 10,26 0,30 C-10,26 -22,18 -22,2 V-16Z"/><path d="M-9,2 L-2,9 L11,-6"/>',
- 'drop': '<path d="M0,-28 C12,-10 22,2 22,12 A22,22 0 0 1 -22,12 C-22,2 -12,-10 0,-28Z"/><path d="M-10,12 A10,10 0 0 0 0,22"/>',
- 'leaf': '<path d="M-22,24 C-26,-10 0,-28 26,-26 C26,0 10,26 -22,24Z"/><path d="M-22,24 L14,-14"/>',
- 'heart': '<path d="M0,24 C-30,4 -26,-22 -10,-22 C-4,-22 0,-16 0,-12 C0,-16 4,-22 10,-22 C26,-22 30,4 0,24Z"/>',
- 'clock': '<circle r="26"/><path d="M0,-15 V0 L11,8"/>',
-}
-def icon_circle(cx, cy, name, r=62):
-    return (f'<g transform="translate({cx},{cy})"><circle r="{r}" fill="#0c3125" stroke="url(#gold)" stroke-width="4"/>'
-            f'<circle r="{r-9}" fill="none" stroke="#d4ab6a" stroke-opacity=".4" stroke-width="1.5"/>'
-            f'<g fill="none" stroke="#e8c88b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">{ICONS[name]}</g></g>')
+def brush(x, y, w, h, light=False):
+    rng = random.Random(int(x * 7 + y))
+    s = '<g filter="url(#sh)">'
+    s += f'<g filter="url(#brush)"><path d="M{x+40},{y+10} L{x+w-20},{y} L{x+w},{y+h-18} L{x+20},{y+h} L{x-6},{y+h*.55}Z" fill="url(#em)"/></g>'
+    s += f'<g filter="url(#brushB)" opacity=".55"><path d="M{x+70},{y+14} L{x+w-60},{y+8} L{x+w-40},{y+h*.45} L{x+60},{y+h*.5}Z" fill="#2c7258"/></g>'
+    s += '</g>'
+    for _ in range(26):
+        yy = rng.uniform(y + 8, y + h - 8); x0 = rng.uniform(x + 10, x + w * .55); x1 = rng.uniform(x0 + 140, x + w - 10)
+        s += (f'<line x1="{x0:.0f}" y1="{yy:.0f}" x2="{x1:.0f}" y2="{yy+rng.uniform(-4,4):.0f}" stroke="{rng.choice(["#ffffff","#7fc0a2","#000000"])}" '
+              f'stroke-opacity="{rng.uniform(.04,.14):.2f}" stroke-width="{rng.uniform(1,3.5):.1f}" stroke-linecap="round"/>')
+    # gold dry-brush flick under
+    s += f'<g filter="url(#brushB)"><path d="M{x+w*.18},{y+h+8} L{x+w*.9},{y+h-2} L{x+w*.88},{y+h+6} L{x+w*.2},{y+h+15}Z" fill="url(#gH)"/></g>'
+    return s
 
-def coin(cx, cy, r=118, l1='UNTIL', l2='MIDNIGHT'):
-    svg = (f'<g filter="url(#sh)"><circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#coin)"/>'
-           f'<circle cx="{cx}" cy="{cy}" r="{r-10}" fill="none" stroke="#8a5a22" stroke-opacity=".5" stroke-width="2"/>'
-           f'<circle cx="{cx}" cy="{cy}" r="{r-15}" fill="none" stroke="#fff3d0" stroke-opacity=".7" stroke-width="1.5"/></g>'
-           f'<g transform="translate({cx},{cy-r*.45}) scale(.95)" fill="none" stroke="#1a1208" stroke-width="4" stroke-linecap="round">{ICONS["clock"]}</g>')
-    txt = (f'<div class="z serif" style="left:{cx-r}px;top:{cy-r*.12}px;width:{2*r}px;text-align:center;font-style:italic;font-weight:800;'
-           f'color:#1a1208;font-size:{r*.27:.0f}px;line-height:1.02;letter-spacing:.01em">{l1}<br>{l2}</div>')
+def gold_strip(y, text, x=95, w=890, h=84):
+    svg = f'<g filter="url(#sh)"><g filter="url(#brushB)"><path d="M{x+20},{y+6} L{x+w-10},{y} L{x+w},{y+h-10} L{x+10},{y+h} L{x},{y+h*.5}Z" fill="url(#gH)"/></g></g>'
+    txt = (f'<div class="z serif top" style="left:{x}px;width:{w}px;top:{y+h/2-21:.0f}px;text-align:center;font-style:italic;font-weight:800;'
+           f'font-size:31px;letter-spacing:.11em;color:#0d2d22">{text}</div>')
     return svg, txt
 
-def band(top, gold_text, strip_top=None):
-    """green bottom band with gold wavy edge + gold brush strip"""
-    svg = (f'<path d="M0,{top+40} C260,{top-10} 520,{top+70} 760,{top+20} C900,{top-10} 1000,{top+10} 1080,{top} L1080,1350 L0,1350Z" fill="url(#em)"/>'
-           f'<path d="M0,{top+40} C260,{top-10} 520,{top+70} 760,{top+20} C900,{top-10} 1000,{top+10} 1080,{top}" fill="none" stroke="url(#gold)" stroke-width="5"/>')
-    st = strip_top or 1225
-    svg += brush(110, st, 860, 86, 'url(#gold)', 'brush2', streaks=False)
-    txt = (f'<div class="z serif" style="left:110px;width:860px;top:{st+20}px;text-align:center;font-style:italic;font-weight:700;'
-           f'font-size:31px;letter-spacing:.12em;color:#13352a">{gold_text}</div>')
-    return svg, txt
+def satin(top):
+    """emerald satin drape at the bottom with gold piping"""
+    e = f'M0,{top+46} C220,{top-14} 470,{top+74} 720,{top+26} C870,{top-2} 980,{top+8} 1080,{top-6}'
+    s = f'<path d="{e} L1080,1350 L0,1350Z" fill="url(#satin)"/>'
+    s += f'<path d="{e} L1080,1350 L0,1350Z" fill="url(#shade)"/>'
+    rng = random.Random(top)
+    for _ in range(9):
+        x = rng.uniform(0, 1080); s += (f'<path d="M{x:.0f},{top+30} C{x+40:.0f},{top+180} {x-30:.0f},{top+300} {x+20:.0f},1350" fill="none" '
+                                       f'stroke="#9fd6bb" stroke-opacity="{rng.uniform(.05,.12):.2f}" stroke-width="{rng.uniform(10,30):.0f}" filter="url(#soft)"/>')
+    s += f'<path d="{e}" fill="none" stroke="#3a2408" stroke-opacity=".35" stroke-width="10" transform="translate(0,6)" filter="url(#soft2)"/>'
+    s += f'<path d="{e}" fill="none" stroke="url(#gH)" stroke-width="6"/>'
+    return s
 
-def logo(top=34, w=230):
-    return f'<div class="z logo" style="left:{(W-w)//2}px;top:{top}px;width:{w}px"><img src="../logo.png"></div>'
+def clock(cx, cy, r, label=True):
+    s = f'<g filter="url(#sh)"><circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#coin2)"/></g>'
+    s += f'<circle cx="{cx}" cy="{cy}" r="{r*.93}" fill="none" stroke="#6b4416" stroke-opacity=".55" stroke-width="2"/>'
+    for k in range(48):  # milled bezel
+        a = k / 48 * 2 * math.pi
+        s += f'<line x1="{cx+r*.88*math.cos(a):.1f}" y1="{cy+r*.88*math.sin(a):.1f}" x2="{cx+r*.97*math.cos(a):.1f}" y2="{cy+r*.97*math.sin(a):.1f}" stroke="#fff3cf" stroke-opacity=".35" stroke-width="2"/>'
+    fr = r * .8
+    s += f'<circle cx="{cx}" cy="{cy}" r="{fr}" fill="url(#face)" stroke="#8f5f24" stroke-width="3"/>'
+    s += f'<circle cx="{cx}" cy="{cy}" r="{fr*.9}" fill="none" stroke="#c49a5a" stroke-opacity=".5" stroke-width="1.2"/>'
+    for k in range(60):
+        a = k / 60 * 2 * math.pi - math.pi / 2; big = k % 5 == 0
+        r0 = fr * (.80 if big else .86)
+        s += (f'<line x1="{cx+r0*math.cos(a):.1f}" y1="{cy+r0*math.sin(a):.1f}" x2="{cx+fr*.92*math.cos(a):.1f}" y2="{cy+fr*.92*math.sin(a):.1f}" '
+              f'stroke="#10322a" stroke-width="{3 if big else 1.2}"/>')
+    for txt, k in [('XII', 0), ('III', 3), ('VI', 6), ('IX', 9)]:
+        a = k / 12 * 2 * math.pi - math.pi / 2
+        s += (f'<text x="{cx+fr*.62*math.cos(a):.1f}" y="{cy+fr*.62*math.sin(a)+fr*.075:.1f}" text-anchor="middle" '
+              f'font-family="Playfair Display" font-weight="700" font-size="{fr*.2:.0f}" fill="#10322a">{txt}</text>')
+    # hands at 11:59
+    def hand(deg, L, w, col):
+        a = math.radians(deg - 90)
+        x2, y2 = cx + L * math.cos(a), cy + L * math.sin(a)
+        xb, yb = cx - L * .18 * math.cos(a), cy - L * .18 * math.sin(a)
+        px, py = -math.sin(a) * w, math.cos(a) * w
+        return (f'<path d="M{xb+px:.1f},{yb+py:.1f} L{x2:.1f},{y2:.1f} L{xb-px:.1f},{yb-py:.1f}Z" fill="{col}"/>')
+    s += hand(359.5, fr * .5, fr * .055, '#10322a') + hand(354, fr * .78, fr * .04, '#10322a') + hand(330, fr * .82, 1.2, '#a8323e')
+    s += f'<circle cx="{cx}" cy="{cy}" r="{fr*.07}" fill="url(#coin2)" stroke="#5e3b12"/>'
+    # crown
+    s += f'<rect x="{cx-r*.12}" y="{cy-r-r*.17}" width="{r*.24}" height="{r*.16}" rx="4" fill="url(#gV)"/>'
+    s += f'<circle cx="{cx}" cy="{cy-r-r*.24}" r="{r*.1}" fill="none" stroke="url(#gV)" stroke-width="5"/>'
+    return s
 
-def header(script, banner, sub, top=150, bsize=92, bw=760):
+def logo(top=40, w=250, dark=False):
+    f = 'filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))' if dark else 'filter:brightness(.8) saturate(1.25)'
+    return f'<div class="z logo top" style="left:{(W-w)//2}px;top:{top}px;width:{w}px"><img style="{f}" src="../logo.png"></div>'
+
+def title(script, word, top, sub=None, bw=780, bsize=96, script_size=128):
     bx = (W - bw) // 2
-    svg = brush(bx, top + 70, bw, 150)
-    txt = (f'<div class="z script goldt" style="left:0;right:0;top:{top-30}px;text-align:center;font-size:130px;line-height:1;'
-           f'filter:drop-shadow(0 3px 2px rgba(60,30,0,.35));z-index:7">{script}</div>'
-           f'<div class="z serif" style="left:{bx}px;width:{bw}px;top:{top+98}px;text-align:center;font-size:{bsize}px;font-weight:700;'
-           f'color:#fbf3e4;letter-spacing:.02em;line-height:1">{banner}</div>'
-           f'<div class="z serif" style="left:0;right:0;top:{top+238}px;text-align:center;font-size:30px;font-style:italic;font-weight:700;'
-           f'letter-spacing:.42em;color:#13352a;padding-left:.42em">{sub}</div>')
+    svg = brush(bx, top + 72, bw, 150)
+    txt = (f'<div class="z script gold top" style="left:0;right:0;top:{top-26}px;text-align:center;font-size:{script_size}px;line-height:1;'
+           f'filter:drop-shadow(0 1px 0 rgba(255,245,220,.8)) drop-shadow(0 4px 3px rgba(40,20,0,.45))">{script}</div>'
+           f'<div class="z serif" style="left:{bx}px;width:{bw}px;top:{top+100}px;text-align:center;font-size:{bsize}px;font-weight:800;'
+           f'color:#fdf6e8;letter-spacing:.02em;line-height:1;text-shadow:0 3px 8px rgba(0,0,0,.35)">{word}</div>')
+    if sub:
+        txt += (f'<div class="z serif" style="left:0;right:0;top:{top+242}px;text-align:center;font-size:27px;font-style:italic;font-weight:700;'
+                f'letter-spacing:.4em;color:#10322a;padding-left:.4em">{sub}</div>')
     return svg, txt
 
-def page(name, svg, html):
+def page(name, svg, html, cls=''):
     (OUT / f'{name}.html').write_text(
-        f'<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>{CSS}</style></head><body><div class="cv">'
-        f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{DEFS}{svg}</svg>{html}</div></body></html>')
+        f'<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>{CSS}</style></head><body><div class="cv {cls}">'
+        f'{html.split("<!--BG-->")[0] if "<!--BG-->" in html else ""}'
+        f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="z-index:1">{DEFS}{svg}</svg>'
+        f'{html.split("<!--BG-->")[-1]}</div></body></html>')
 
-def sparkles(rng, n=26):
-    s = ''
-    for _ in range(n):
-        x, y = rng.uniform(40, 1040), rng.uniform(40, 1000)
-        s += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rng.choice([1.2,1.8,2.4])}" fill="#d0a35a" opacity="{rng.uniform(.3,.8):.2f}"/>'
-    return s
-
-N = 'door_14_post_karuzela_'
-
+# ---------------------------------------------------------------- slides
 def s1():
-    rng = random.Random(1)
-    svg, html = sparkles(rng), logo()
-    a, b = header('Tonight only', 'COLOSTRELLE', 'DOOR 14', top=150); svg += a; html += b
-    html += f'<div class="z photo" style="left:56px;top:505px;width:560px;height:420px"><div style="background-size:auto 112%;background-position:46% 70%"></div></div>'
-    html += ('<div class="z card" style="left:560px;top:520px;width:460px;height:390px;text-align:center;padding-top:30px;z-index:6">'
-             '<div class="serif" style="font-size:30px;font-weight:700;letter-spacing:.06em">REGENERATION<br>FACIAL</div>'
-             '<div style="margin:16px 0 4px"><span class="gpill" style="font-size:24px">WAS <s>£110</s></span></div>'
-             '<div class="serif" style="font-size:168px;font-weight:800;line-height:1;color:#0f3a2b;letter-spacing:-.02em">£79</div></div>')
-    c1, c2 = coin(972, 122, 92); svg += c1; html += c2
-    svg += bow(150, 1000, .62, 22).replace('translate(150,1000)', 'translate(120,40)')
-    b1, b2 = band(985, 'OFFER ENDS TONIGHT AT MIDNIGHT'); svg += b1; html += b2
-    for i, (ic, lab) in enumerate([('shield', 'Barrier<br>repair'), ('drop', 'Deep<br>hydration'), ('leaf', 'Nourished<br>skin'), ('heart', 'Calm &amp;<br>comfort')]):
-        cx = 175 + i * 243
-        svg += icon_circle(cx, 1075, ic, 50)
-        html += f'<div class="z lab" style="left:{cx-110}px;width:220px;top:1132px">{lab}</div>'
-    html += '<div class="z" style="right:40px;top:930px;font-size:20px;letter-spacing:.3em;font-weight:700;color:#13352a">SWIPE ›</div>'
+    rng = random.Random(11)
+    bg = ('<div class="z ph" style="z-index:0;left:0;top:0;width:1080px;height:760px;background-size:1150px auto;background-position:50% 62%;'
+          '-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)"></div>'
+          '<div class="z" style="z-index:0;left:0;top:0;width:1080px;height:760px;background:radial-gradient(ellipse 80% 70% at 50% 40%,transparent 50%,rgba(40,5,10,.45));'
+          '-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%)"></div><!--BG-->')
+    svg = bokeh(rng, 18, (0, 0, 1080, 520), '#ffcf8a', (6, 26), (.1, .35))
+    svg += corner(rng, 'l', 300) + corner(random.Random(12), 'r', 300)
+    svg += hang([(70, 60, 120, 26, 'gold'), (170, 40, 70, 18, 'pearl'), (1010, 60, 120, 26, 'gold'), (910, 40, 70, 18, 'wine')])
+    a, b = title('Tonight only', 'COLOSTRELLE', 560, 'DOOR 14 · THE ADVENT CALENDAR'); svg += a
+    svg += clock(850, 1010, 128)
+    svg += satin(1185)
+    g1, g2 = gold_strip(1236, 'OFFER ENDS TONIGHT AT MIDNIGHT')
+    svg += g1 + dust(rng, 60, (0, 520, 1080, 1180)) + grain()
+    html = bg + logo(42, 260, dark=True) + b + g2
+    html += ('<div class="z card" style="left:70px;top:880px;width:560px;height:270px;padding:26px 34px 0;text-align:left">'
+             '<div class="cap" style="letter-spacing:.2em;white-space:nowrap">COLOSTRUM REGENERATION FACIAL</div>'
+             '<div style="display:flex;align-items:flex-end;gap:22px;margin-top:6px">'
+             '<div class="serif emer" style="font-size:176px;font-weight:900;line-height:1;letter-spacing:-.03em;text-shadow:0 2px 0 #fff,0 6px 10px rgba(60,40,10,.25)">£79</div>'
+             '<div style="padding-bottom:30px"><div class="serif" style="font-size:40px;color:#8b7d6b;text-decoration:line-through;text-decoration-color:#a8323e;text-decoration-thickness:3px">£110</div>'
+             '<span class="gpill" style="font-size:21px;margin-top:8px;white-space:nowrap">SAVE £31</span></div></div></div>')
+    html += ('<div class="z serif top" style="left:722px;width:256px;top:1148px;text-align:center;font-size:19px;font-weight:800;letter-spacing:.2em;color:#10322a">'
+             'UNTIL 23:59</div>')
+    html += '<div class="z top" style="right:44px;top:1310px;font-size:17px;letter-spacing:.32em;font-weight:700;color:#e9cd95">SWIPE ›</div>'
     page(N + '1', svg, html)
 
+ICON = {
+ 'lacto': '<path d="M0,-26 L22,-16 V2 C22,18 10,26 0,30 C-10,26 -22,18 -22,2 V-16Z"/><path d="M-9,2 L-2,9 L11,-6"/>',
+ 'immuno': '<path d="M0,-26 V4 M0,4 L-18,24 M0,4 L18,24 M0,-6 L-14,-22 M0,-6 L14,-22"/><circle cx="-18" cy="24" r="4"/><circle cx="18" cy="24" r="4"/>',
+ 'pept': '<circle cx="-18" cy="10" r="7"/><circle cx="0" cy="-8" r="7"/><circle cx="18" cy="10" r="7"/><path d="M-13,5 L-5,-3 M5,-3 L13,5"/><circle cx="0" cy="26" r="5"/><path d="M-13,15 L-4,22 M13,15 L4,22"/>',
+ 'growth': '<path d="M0,28 V-6"/><path d="M0,-6 C-4,-22 -18,-26 -26,-24 C-24,-12 -14,-4 0,-6Z"/><path d="M0,4 C6,-12 20,-14 26,-12 C22,0 12,6 0,4Z"/>',
+}
+def medal(cx, cy, key, r=66):
+    return (f'<g filter="url(#sh)"><circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#coin2)"/></g>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r*.84}" fill="#0f3a2b" stroke="#6b4416" stroke-width="2"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r*.76}" fill="none" stroke="#d9b273" stroke-opacity=".45" stroke-width="1.5"/>'
+            f'<g transform="translate({cx},{cy}) scale({r/62:.2f})" fill="none" stroke="#f0d197" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">{ICON[key]}</g>')
+
 def s2():
-    rng = random.Random(2)
-    svg, html = sparkles(rng), logo()
-    a, b = header('the secret of', 'COLOSTRUM', 'WHAT IS IT?', top=150); svg += a; html += b
-    html += f'<div class="z photo" style="left:56px;top:505px;width:420px;height:450px"><div style="background-size:auto 118%;background-position:62% 40%"></div></div>'
-    items = [('Lactoferrin', 'calms &amp; keeps blemish bacteria in check'), ('Immunoglobulins', 'support the skin’s natural defences'),
-             ('Peptides', 'softness, smoothness &amp; elasticity'), ('Growth factors', 'support repair &amp; cell renewal')]
-    rows = ''.join(f'<div style="display:flex;gap:16px;margin-top:18px"><div class="serif goldd" style="font-size:40px;font-style:italic;font-weight:700;width:30px;line-height:1">{i+1}</div>'
-                   f'<div><div class="serif" style="font-size:31px;font-weight:700;line-height:1.1">{t}</div>'
-                   f'<div class="corm" style="font-size:25px;font-style:italic;color:#4a5a52;line-height:1.15">{d}</div></div></div>' for i, (t, d) in enumerate(items))
-    html += ('<div class="z card" style="left:510px;top:505px;width:516px;height:450px;padding:22px 34px">'
-             '<div style="font-size:18px;letter-spacing:.26em;font-weight:700;color:#a8752f">NATURE’S FIRST NOURISHMENT</div>'
-             f'{rows}</div>')
-    c1, c2 = coin(972, 122, 92); svg += c1; html += c2
-    b1, b2 = band(1010, '£79 INSTEAD OF £110 · UNTIL MIDNIGHT', 1225); svg += b1; html += b2
-    html += ('<div class="z corm" style="left:80px;right:80px;top:1085px;text-align:center;font-size:38px;font-style:italic;color:#f3e6cc;line-height:1.25">'
-             'A multi-directional regeneration ritual:<br><span class="goldt" style="font-weight:600">barrier × hydration × nourishment × comfort</span></div>')
+    rng = random.Random(21)
+    svg = bokeh(rng, 16, (0, 0, 1080, 1000), '#ffd58a', (10, 40), (.12, .35))
+    svg += corner(random.Random(22), 'l', 250) + hang([(60, 40, 90, 22, 'gold'), (150, 30, 50, 15, 'pearl')])
+    a, b = title('the secret of', 'COLOSTRUM', 140, 'NATURE’S FIRST NOURISHMENT'); svg += a
+    # central drop
+    cx, cy = 540, 760
+    svg += f'<ellipse cx="{cx}" cy="{cy+20}" rx="190" ry="200" fill="#ffd58a" opacity=".45" filter="url(#glow)"/>'
+    drop = f'M{cx},{cy-175} C{cx+70},{cy-80} {cx+125},{cy-10} {cx+125},{cy+55} A125,125 0 0 1 {cx-125},{cy+55} C{cx-125},{cy-10} {cx-70},{cy-80} {cx},{cy-175}Z'
+    svg += f'<g filter="url(#sh)"><path d="{drop}" fill="url(#milk)" stroke="url(#gV)" stroke-width="6"/></g>'
+    svg += f'<path d="M{cx-60},{cy+20} C{cx-62},{cy-20} {cx-40},{cy-60} {cx-20},{cy-90}" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/>'
+    pos = [(205, 620, 'lacto'), (875, 620, 'immuno'), (205, 905, 'pept'), (875, 905, 'growth')]
+    for x, y, k in pos:
+        svg += f'<path d="M{x + (75 if x < 540 else -75)},{y} Q{(x+cx)/2},{y} {cx + (-110 if x < 540 else 110)},{cy + (y-760)*.35}" fill="none" stroke="#c49a5a" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>'
+        svg += medal(x, y, k, 66)
+    svg += satin(1150)
+    g1, g2 = gold_strip(1236, '£79 INSTEAD OF £110 · UNTIL MIDNIGHT')
+    svg += g1 + dust(rng, 60, (0, 380, 1080, 1140)) + grain()
+    html = logo(36, 230) + b + g2
+    html += (f'<div class="z top" style="left:{cx-120}px;width:240px;top:{cy+10}px;text-align:center">'
+             '<div class="serif emer" style="font-size:30px;font-weight:800;letter-spacing:.06em">COLOSTRUM</div>'
+             '<div class="corm" style="font-size:22px;font-style:italic;color:#7a5a2c;font-weight:600">bioactive proteins</div></div>')
+    txt = {'lacto': ('Lactoferrin', 'calms &amp; keeps blemish<br>bacteria in check'), 'immuno': ('Immunoglobulins', 'support the skin’s<br>natural defences'),
+           'pept': ('Peptides', 'softness, smoothness<br>&amp; elasticity'), 'growth': ('Growth factors', 'support repair<br>&amp; cell renewal')}
+    for x, y, k in pos:
+        t, d = txt[k]
+        html += (f'<div class="z" style="left:{x-150}px;width:300px;top:{y+76}px;text-align:center">'
+                 f'<div class="serif emer" style="font-size:30px;font-weight:800">{t}</div>'
+                 f'<div class="corm" style="font-size:25px;font-style:italic;color:#4d5b53;line-height:1.1;font-weight:600">{d}</div></div>')
     page(N + '2', svg, html)
 
 def s3():
-    rng = random.Random(3)
-    svg, html = sparkles(rng), logo()
-    a, b = header('made for', 'YOUR SKIN', 'WHO IS IT FOR?', top=150); svg += a; html += b
-    who = ['Dry, tight skin that never feels comfortable', 'Sensitive, reactive skin &amp; visible redness',
-           'A barrier weakened by cold, wind &amp; heating', 'Skin recovering after acids, retinoids or stronger treatments',
-           'Anyone who wants a calm, soft glow']
-    rows = ''.join('<div style="display:flex;gap:20px;align-items:flex-start;margin-top:20px">'
-                   '<svg width="38" height="38" viewBox="-20 -20 40 40" style="flex:none;margin-top:2px"><circle r="18" fill="url(#gold)" stroke="#a8752f"/>'
-                   '<path d="M-8,0 L-2,7 L9,-6" fill="none" stroke="#13352a" stroke-width="3.5" stroke-linecap="round"/></svg>'
-                   f'<div class="serif" style="font-size:35px;line-height:1.2">{t}</div></div>' for t in who)
-    html += (f'<div class="z card" style="left:90px;right:90px;top:510px;height:450px;padding:16px 50px"><svg width="0" height="0" style="position:absolute">{DEFS}</svg>{rows}</div>')
-    c1, c2 = coin(972, 122, 92); svg += c1; html += c2
-    b1, b2 = band(1060, 'BOOK BEFORE MIDNIGHT · ADVENT 14', 1235); svg += b1; html += b2
-    html += ('<div class="z corm" style="left:90px;right:90px;top:1120px;text-align:center;font-size:33px;font-style:italic;color:#f3e6cc;line-height:1.25">'
-             '<span class="goldt" style="font-weight:600">First we rebuild the skin. Then we can ask more of it.</span><br>'
-             '<span style="font-size:24px;color:#c9bca5">Not suitable with a diagnosed milk protein allergy.</span></div>')
+    rng = random.Random(31)
+    svg = bokeh(rng, 14, (500, 0, 1080, 900), '#ffd58a', (10, 40), (.12, .35))
+    svg += corner(random.Random(32), 'r', 250) + hang([(1020, 40, 90, 22, 'gold'), (930, 30, 50, 15, 'wine')])
+    a, b = title('made for', 'YOUR SKIN', 140, 'WHO IS COLOSTRELLE FOR?'); svg += a
+    # arch photo frame
+    ax, ay, aw, ah = 60, 470, 380, 640
+    svg += f'<g filter="url(#sh)"><path d="M{ax},{ay+ah} V{ay+aw/2} A{aw/2},{aw/2} 0 0 1 {ax+aw},{ay+aw/2} V{ay+ah}Z" fill="url(#gV)"/></g>'
+    svg += satin(1175)
+    g1, g2 = gold_strip(1240, 'BOOK BEFORE MIDNIGHT · “ADVENT 14”')
+    svg += g1 + dust(rng, 50, (0, 380, 1080, 1160)) + grain()
+    html = logo(36, 230) + b + g2
+    i = 10
+    html += (f'<div class="z ph" style="left:{ax+i}px;top:{ay+i}px;width:{aw-2*i}px;height:{ah-2*i}px;border-radius:{aw/2-i}px {aw/2-i}px 0 0;'
+             'background-size:auto 105%;background-position:44% 40%;z-index:3"></div>')
+    who = [('Dry &amp; tight', 'skin that never feels comfortable'), ('Sensitive', 'reactive skin &amp; visible redness'),
+           ('Weakened barrier', 'from cold, wind &amp; central heating'), ('Recovering', 'after acids, retinoids or stronger treatments'),
+           ('Glow seekers', 'who want radiance without irritation')]
+    rows = ''.join('<div style="display:flex;gap:18px;align-items:flex-start;margin-bottom:30px">'
+                   '<div style="flex:none;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3d0,#d9ab62 50%,#8f5f24);'
+                   'box-shadow:0 3px 6px rgba(80,50,10,.35);display:flex;align-items:center;justify-content:center;color:#0f3a2b;font-weight:900;font-size:22px">✓</div>'
+                   f'<div><div class="serif emer" style="font-size:37px;font-weight:800;line-height:1.05">{t}</div>'
+                   f'<div class="corm" style="font-size:30px;font-style:italic;color:#4d5b53;font-weight:600;line-height:1.1">{d}</div></div></div>' for t, d in who)
+    html += (f'<div class="z" style="left:480px;right:50px;top:470px">{rows}'
+             '<div class="script" style="font-size:60px;line-height:1.05;margin-top:4px;color:#9b6a2a;text-shadow:0 1px 0 #fff">First we rebuild,<br>then we glow.</div></div>')
+    html += ('<div class="z corm" style="left:60px;right:60px;top:1143px;text-align:center;font-size:22px;font-style:italic;color:#6b6a5e;font-weight:600">'
+             'Not suitable with a diagnosed milk protein allergy · lactose intolerance alone is fine</div>')
     page(N + '3', svg, html)
 
 def s4():
-    rng = random.Random(4)
-    svg, html = sparkles(rng), logo()
-    a, b = header('the', 'RESULTS', 'MEASURED, NOT JUST FELT', top=150, bw=640); svg += a; html += b
-    html += ('<div class="z card" style="left:150px;right:150px;top:500px;height:380px;text-align:center;padding-top:34px">'
-             '<span class="gpill" style="font-size:22px">AFTER 6 WEEKLY TREATMENTS</span>'
-             '<div class="serif" style="font-size:190px;font-weight:800;color:#0f3a2b;line-height:1.05;letter-spacing:-.03em">+135%</div>'
-             '<div class="corm" style="font-size:36px;font-style:italic;color:#4a5a52">skin hydration · client aged 42</div></div>')
-    c1, c2 = coin(972, 122, 92); svg += c1; html += c2
-    b1, b2 = band(930, '£79 · ONLY UNTIL MIDNIGHT', 1245); svg += b1; html += b2
-    html += '<div class="z" style="left:0;right:0;top:995px;text-align:center;font-size:19px;letter-spacing:.3em;font-weight:700;color:#e8c88b">28 DAYS OF HOME CARE</div>'
+    rng = random.Random(41)
+    svg = bokeh(rng, 16, (0, 0, 1080, 900), '#ffd58a', (10, 40), (.12, .35))
+    svg += corner(random.Random(42), 'l', 240) + corner(random.Random(43), 'r', 240)
+    a, b = title('the', 'RESULTS', 140, 'MEASURED, NOT JUST FELT', bw=600); svg += a
+    # before / after bars
+    bx, base = 640, 880
+    for i, (v, lab, fill) in enumerate([(23, 'BEFORE', '#d8cbb4'), (54, 'AFTER', 'url(#gV)')]):
+        x = bx + i * 160; hgt = v * 7.2
+        svg += f'<g filter="url(#sh)"><rect x="{x}" y="{base-hgt}" width="110" height="{hgt}" rx="14" fill="{fill}"/></g>'
+    svg += f'<line x1="{bx-20}" y1="{base}" x2="{bx+290}" y2="{base}" stroke="#8f5f24" stroke-width="2"/>'
+    svg += satin(1000)
+    for i, (v, l) in enumerate([('+47%', 'HYDRATION'), ('−28%', 'WATER LOSS'), ('−32%', 'ROUGHNESS'), ('−24%', 'REDNESS')]):
+        svg += medal(165 + i * 250, 1130, 'lacto', 0) if False else ''
+    g1, g2 = gold_strip(1252, '£79 · ONLY UNTIL MIDNIGHT', h=76)
+    svg += g1 + dust(rng, 50, (0, 380, 1080, 990)) + grain()
+    html = logo(36, 230) + b + g2
+    html += ('<div class="z" style="left:70px;top:470px;width:520px;text-align:left">'
+             '<span class="gpill" style="font-size:20px">AFTER 6 WEEKLY TREATMENTS</span>'
+             '<div class="serif gold emb" style="font-size:186px;font-weight:900;line-height:1;letter-spacing:-.04em;margin-top:18px">+135%</div>'
+             '<div class="serif emer" style="font-size:36px;font-weight:800;margin-top:4px">skin hydration</div>'
+             '<div class="corm" style="font-size:28px;font-style:italic;color:#4d5b53;font-weight:600">corneometry · client aged 42</div></div>')
+    for i, (v, lab) in enumerate([(23, 'BEFORE'), (54, 'AFTER')]):
+        x = 640 + i * 160; hgt = v * 7.2
+        html += (f'<div class="z serif" style="left:{x}px;width:110px;top:{880-hgt-50:.0f}px;text-align:center;font-size:36px;font-weight:800;color:{"#8b7d6b" if i==0 else "#0f3a2b"}">{v}</div>'
+                 f'<div class="z" style="left:{x-20}px;width:150px;top:895px;text-align:center;font-size:17px;letter-spacing:.24em;font-weight:700;color:#7a5a2c">{lab}</div>')
+    html += '<div class="z" style="left:0;right:0;top:955px;text-align:center;font-size:14px;letter-spacing:.18em;color:#8b7d6b">MANUFACTURER DATA · THÉO MARVÉE PROFESSIONAL</div>'
+    html += '<div class="z top" style="left:0;right:0;top:1052px;text-align:center;font-size:18px;letter-spacing:.32em;font-weight:700;color:#e9cd95">28 DAYS OF HOME CARE</div>'
     for i, (v, l) in enumerate([('+47%', 'hydration'), ('−28%', 'water loss'), ('−32%', 'roughness'), ('−24%', 'redness')]):
-        cx = 175 + i * 243
-        svg += f'<g transform="translate({cx},1100)"><circle r="74" fill="#0c3125" stroke="url(#gold)" stroke-width="4"/><circle r="65" fill="none" stroke="#d4ab6a" stroke-opacity=".4" stroke-width="1.5"/></g>'
-        html += (f'<div class="z serif goldt" style="left:{cx-80}px;width:160px;top:1078px;text-align:center;font-size:37px;font-weight:700">{v}</div>'
-                 f'<div class="z lab" style="left:{cx-110}px;width:220px;top:1182px;font-size:19px">{l}</div>')
-    html += '<div class="z" style="left:0;right:0;top:895px;text-align:center;font-size:15px;letter-spacing:.16em;color:#7d6f5c">MANUFACTURER DATA · THÉO MARVÉE PROFESSIONAL</div>'
+        cx = 165 + i * 250
+        html += (f'<div class="z top" style="left:{cx-115}px;width:230px;top:1088px;text-align:center">'
+                 f'<div class="serif gold embd" style="font-size:66px;font-weight:900;line-height:1">{v}</div>'
+                 f'<div style="font-size:18px;letter-spacing:.2em;font-weight:600;color:#f3e6cc;margin-top:8px">{l.upper()}</div></div>')
     page(N + '4', svg, html)
 
 def s5():
-    rng = random.Random(5)
-    svg, html = sparkles(rng), logo()
-    a, b = header('Last call', 'ENDS AT MIDNIGHT', 'DOOR 14 · COLOSTRELLE', top=150, bsize=76, bw=860); svg += a; html += b
-    html += f'<div class="z photo" style="left:60px;top:510px;width:440px;height:400px"><div style="background-size:auto 112%;background-position:46% 70%"></div></div>'
-    html += ('<div class="z card" style="left:540px;top:510px;width:480px;height:400px;text-align:center;padding-top:28px">'
-             '<div style="font-size:19px;letter-spacing:.28em;font-weight:700;color:#a8752f">TODAY ONLY</div>'
-             '<div class="serif" style="font-size:170px;font-weight:800;line-height:1.05;color:#0f3a2b;letter-spacing:-.02em">£79</div>'
-             '<span class="gpill" style="font-size:22px">WAS <s>£110</s> · SAVE £31</span>'
-             '<div style="font-size:17px;letter-spacing:.14em;color:#5c6a62;margin-top:16px;font-weight:600">TREATMENT BY 31 JAN 2027</div></div>')
-    c1, c2 = coin(972, 122, 92, '23:59', 'TONIGHT'); svg += c1; html += c2
-    svg += bow(0, 0, .55, 20).replace('translate(0,0)', 'translate(110,40)')
-    b1, b2 = band(960, 'BOOK TONIGHT · ENJOY UNTIL 31 JAN', 1235); svg += b1; html += b2
-    html += ('<div class="z" style="left:0;right:0;top:1060px;text-align:center"><span class="epill" style="background:linear-gradient(180deg,#f3d9a4,#d2a35c 55%,#b9873f);color:#13352a">SEND “ADVENT 14”</span>'
-             '<div style="margin-top:18px;font-size:20px;letter-spacing:.2em;color:#e8c88b;font-weight:600">DM · FRESHA · BEFORE 23:59</div></div>')
-    page(N + '5', svg, html)
+    rng = random.Random(51)
+    bg = ('<div class="z ph" style="z-index:0;left:0;top:0;width:1080px;height:1350px;background-size:auto 1350px;background-position:48% 50%;filter:blur(3px) brightness(.55)"></div>'
+          '<div class="z" style="z-index:0;inset:0;background:linear-gradient(180deg,rgba(6,28,21,.55),rgba(6,28,21,.88) 55%,rgba(4,18,13,.97))"></div><!--BG-->')
+    svg = bokeh(rng, 30, (0, 0, 1080, 1350), '#ffcf85', (8, 36), (.12, .45))
+    svg += corner(random.Random(52), 'l', 320) + corner(random.Random(53), 'r', 320)
+    svg += hang([(70, 60, 120, 26, 'gold'), (175, 40, 70, 18, 'pearl'), (1010, 60, 120, 26, 'gold'), (905, 40, 70, 18, 'wine')])
+    svg += f'<circle cx="540" cy="520" r="240" fill="#f3c77c" opacity=".35" filter="url(#big)"/>'
+    svg += clock(540, 520, 200)
+    g1, g2 = gold_strip(1236, 'BOOK TONIGHT · ENJOY UNTIL 31 JAN 2027')
+    svg += g1 + dust(rng, 80, (0, 0, 1080, 1350), '#f3d08f')
+    html = bg + logo(42, 260, dark=True) + g2
+    html += ('<div class="z script gold top" style="left:0;right:0;top:735px;text-align:center;font-size:120px;line-height:1;'
+             'filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))">Last call</div>'
+             '<div class="z serif" style="left:0;right:0;top:845px;text-align:center;font-size:86px;font-weight:900;color:#fdf6e8;letter-spacing:.03em;'
+             'text-shadow:0 4px 14px rgba(0,0,0,.6)">ENDS AT MIDNIGHT</div>'
+             '<div class="z" style="left:0;right:0;top:965px;text-align:center;display:flex;justify-content:center;align-items:center;gap:26px">'
+             '<span class="serif" style="font-size:40px;color:#b9ab93;text-decoration:line-through;text-decoration-color:#c4505c;text-decoration-thickness:3px">£110</span>'
+             '<span class="serif gold embd" style="font-size:96px;font-weight:900;line-height:1">£79</span>'
+             '<span class="corm" style="font-size:34px;font-style:italic;color:#f0d9a8;font-weight:600">Colostrelle · Door 14</span></div>'
+             '<div class="z" style="left:0;right:0;top:1100px;text-align:center"><span class="cta">SEND “ADVENT 14”</span></div>')
+    page(N + '5', svg, html, 'dark')
 
 if __name__ == '__main__':
     for f in (s1, s2, s3, s4, s5): f()

@@ -1,12 +1,12 @@
-# Pon 14.12: Door 14, Collostrelle £79 (zamiast £110)
+# Pon 14.12: Door 14, Colostrelle £79 (zamiast £110)
 
 Grafiki: `grafiki/door_14.png` (story 1080×1920), `grafiki/door_14_post.png` (post 1080×1350, opcjonalnie).
 Poniedziałek, gabinet zamknięty: rezerwacje przez DM lub Fresha, zabiegi od wtorku do 31.01.2027.
 (Zmiana: zamiast Eye Radiance.)
 
 ## Tekst na story (rano)
-EN: Door 14 is open ✨ Collostrelle £79 instead of £110. Our colostrum facial soothes, repairs and deeply nourishes dry, tired winter skin. Today only! Send “ADVENT 14” 🤍
-PL: Drzwi nr 14 otwarte ✨ Collostrelle za £79 zamiast £110. Zabieg z kolostrum łagodzi, odbudowuje i głęboko odżywia suchą, zmęczoną zimą skórę. Tylko dziś! Napisz „ADVENT 14” 🤍
+EN: Door 14 is open ✨ Colostrelle £79 instead of £110. Our colostrum facial soothes, repairs and deeply nourishes dry, tired winter skin. Today only! Send “ADVENT 14” 🤍
+PL: Drzwi nr 14 otwarte ✨ Colostrelle za £79 zamiast £110. Zabieg z kolostrum łagodzi, odbudowuje i głęboko odżywia suchą, zmęczoną zimą skórę. Tylko dziś! Napisz „ADVENT 14” 🤍
 Naklejki: odliczanie do 23:59 + ankieta „Is your skin tight and dry this winter? Yes / No”.
 
 ## Story wieczorne (ok. 18:00)
@@ -15,9 +15,9 @@ Ta sama grafika z napisem: „Last chance ⏳ Save £31 until midnight” / „O
 ## Opis posta (EN)
 Door 14 is open! ✨
 
-Collostrelle: £79 (was £110)
+Colostrelle: £79 (was £110)
 
-Cold wind outside, central heating inside, and your skin feels tight, dry and sensitive? Collostrelle is our colostrum facial, packed with growth factors, proteins and vitamins that support your skin's natural repair:
+Cold wind outside, central heating inside, and your skin feels tight, dry and sensitive? Colostrelle is our colostrum facial, packed with growth factors, proteins and vitamins that support your skin's natural repair:
 ✦ calms redness and irritation
 ✦ rebuilds a weakened skin barrier
 ✦ deeply nourishes and restores softness and glow
@@ -37,7 +37,7 @@ The perfect rescue treatment for winter skin 🤍
 
 ## Opis posta (PL)
 Drzwi nr 14 otwarte! ✨
-Collostrelle za £79 zamiast £110. Zimą skóra jest ściągnięta, sucha i wrażliwa? Ten zabieg z kolostrum, bogaty w czynniki wzrostu, białka i witaminy, łagodzi zaczerwienienia, odbudowuje barierę ochronną i przywraca skórze miękkość i blask.
+Colostrelle za £79 zamiast £110. Zimą skóra jest ściągnięta, sucha i wrażliwa? Ten zabieg z kolostrum, bogaty w czynniki wzrostu, białka i witaminy, łagodzi zaczerwienienia, odbudowuje barierę ochronną i przywraca skórze miękkość i blask.
 ✦ Tylko dziś, 14 grudnia. Umów się dziś, żeby skorzystać z tej ceny
 ✦ Zabieg do wykorzystania do 31 stycznia 2027
 💬 Napisz „ADVENT 14”
@@ -45,5 +45,26 @@ Collostrelle za £79 zamiast £110. Zimą skóra jest ściągnięta, sucha i wra
 #PolkiWUK #KosmetologBradford #PolskaKosmetologia #KalendarzAdwentowy #Kolostrum
 
 ## Odpowiedź na DM „ADVENT 14”
-EN: Hi lovely! ✨ Thank you for opening Door 14 with us 🎄 Today Collostrelle is £79 instead of £110. Which day suits you best? I'll send you the available times. Book today and come in any time until 31 January 🤍
-PL: Hej! ✨ Dziękuję, że otwierasz z nami drzwi nr 14 🎄 Dziś Collostrelle kosztuje £79 zamiast £110. Jaki dzień Ci pasuje? Podeślę wolne terminy. Rezerwacja dziś, zabieg do 31 stycznia 🤍
+EN: Hi lovely! ✨ Thank you for opening Door 14 with us 🎄 Today Colostrelle is £79 instead of £110. Which day suits you best? I'll send you the available times. Book today and come in any time until 31 January 🤍
+PL: Hej! ✨ Dziękuję, że otwierasz z nami drzwi nr 14 🎄 Dziś Colostrelle kosztuje £79 zamiast £110. Jaki dzień Ci pasuje? Podeślę wolne terminy. Rezerwacja dziś, zabieg do 31 stycznia 🤍
+
+---
+
+## Story edukacyjne (13:00): 3 slajdy `grafiki/door_14_info_1–3.png`
+
+Kolejność: 1 → 2 → 3. Na slajdzie 3 dodaj naklejkę z odliczaniem do 23:59 albo link do Fresha.
+
+**Slajd 1 (co to jest)**
+EN: What's inside Colostrelle? ✨ Colostrum, nature's first nourishment, packed with lactoferrin, immunoglobulins, peptides and growth factors.
+PL: Co jest w Colostrelle? ✨ Kolostrum, czyli pierwsze pożywienie natury: laktoferyna, immunoglobuliny, peptydy i czynniki wzrostu.
+
+**Slajd 2 (dla kogo)**
+EN: Dry, tight, reactive or post-treatment skin? This one's for you 🤍 First we rebuild, then we stimulate.
+PL: Sucha, ściągnięta, reaktywna skóra albo skóra po mocniejszych zabiegach? To zabieg dla Ciebie 🤍 Najpierw odbudowa, potem stymulacja.
+Ankieta: „Does your skin feel tight after washing? Yes / No”
+
+**Slajd 3 (efekty + CTA)**
+EN: +135% hydration after 6 treatments 💧 Today only £79 instead of £110. Send "ADVENT 14" 🤍
+PL: +135% nawilżenia po 6 zabiegach 💧 Tylko dziś £79 zamiast £110. Napisz „ADVENT 14" 🤍
+
+Uwaga: liczby pochodzą z danych producenta (Théo Marvée Professional) i tak są podpisane na grafice. Nie podawaj ich jako własnych wyników gabinetu.

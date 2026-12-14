@@ -290,7 +290,7 @@ OFFERS = {
  11: ('Riviena Luminous Oxygen', '3-in-1: exfoliate, oxygenate &amp; infuse', '£80', '£120', 'strike', None),
  12: ('Scalp Treatments', 'Folli-Force · PureKio Scalp', '£75', '£95', 'strike', 'PRP Scalp from £160'),
  13: ('RF Microneedling<br>Course of 3', 'Your new skin for 2027', '£390', '£540', 'strike', 'Save £150'),
- 14: ('Collostrelle', 'Colostrum facial to repair &amp; nourish winter skin', '£79', '£110', 'strike', None),
+ 14: ('Colostrelle', 'Colostrum facial to repair &amp; nourish winter skin', '£79', '£110', 'strike', None),
  15: ('OxiVelour +<br>VivaLumix Glow', 'Oxygen infusion &amp; light for luminous skin', '£110', '£140', 'strike', None),
  16: ('Clarity &amp; Youth<br>Protocol', 'For acne, pigmentation and dull skin', '£105', '£130', 'strike', None),
  17: ('Vampire Lift', 'Face &amp; neck for the price of face', '£200', '£250', 'strike', None),
@@ -501,6 +501,104 @@ def reminder_story():
              '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">BOOK TODAY · TREATMENT BY 31 JAN 2027</div></div>')
     page('door_01_przypomnienie', W, H, body)
 
+def _info_shell(rng, seed_baubles=True):
+    W, H = 1080, 1920
+    sv = [f'<svg class="layer" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{DEFS}', dust(rng, W, H, 160)]
+    for x, L, rr, k in [(90, 190, 30, 'gold'), (170, 300, 22, 'em'), (245, 130, 17, 'pearl'), (110, 420, 14, 'star'),
+                        (990, 210, 30, 'gold'), (910, 300, 22, 'wine'), (835, 130, 17, 'pearl'), (970, 420, 14, 'star')]:
+        sv.append(bauble(x, 0, L, rr, k))
+    sv.append('<ellipse cx="540" cy="1080" rx="520" ry="560" fill="#d9a35a" opacity=".14" filter="url(#big)"/>')
+    for x, y, s in [(80, 1700, 14), (1000, 1730, 12), (70, 930, 10), (1010, 1010, 12)]:
+        sv.append(sparkle(x, y, s))
+    sv.append('</svg>')
+    return ''.join(sv) + '<div class="frame"></div><div class="logo" style="top:178px;width:300px"><img src="../logo.png"></div>'
+
+PANEL = ('background:rgba(8,16,12,.62);border:1.5px solid rgba(216,173,116,.6);border-radius:22px;'
+         'box-shadow:0 20px 50px rgba(0,0,0,.5), inset 0 0 0 7px rgba(8,16,12,.62), inset 0 0 0 8px rgba(216,173,116,.25)')
+
+def _head(kick, title, sub, ts=112):
+    return (f'<div class="kick" style="top:288px;font-size:20px">{kick}</div>'
+            f'<div class="z serif foil" style="left:0;right:0;top:330px;text-align:center;font-size:{ts}px;font-style:italic;'
+            f'line-height:1.08;font-weight:400">{title}</div>'
+            f'<div class="z corm" style="left:0;right:0;top:470px;text-align:center;font-size:44px;font-style:italic;color:#f3e3c6">{sub}</div>')
+
+TEASER = ('<div class="z" style="left:0;right:0;top:1560px;text-align:center"><span style="display:inline-block;padding:16px 40px;'
+          'border:1.5px solid rgba(216,173,116,.7);border-radius:60px;font-size:21px;letter-spacing:.24em;color:#f1d49e;font-weight:600">'
+          'DOOR 14 · TODAY £79 ›</span></div>')
+
+def colostrelle_info():
+    # 1 — what is it
+    rng = random.Random(1401)
+    items = [('Lactoferrin', 'calms &amp; helps keep blemish-causing bacteria in check'),
+             ('Immunoglobulins', 'support the skin&rsquo;s natural defences'),
+             ('Peptides', 'for softness, smoothness &amp; elasticity'),
+             ('Growth factors', 'support repair &amp; cell renewal')]
+    rows = ''.join(
+        f'<div style="display:flex;gap:26px;align-items:flex-start;margin-top:34px">'
+        f'<div class="serif foil" style="font-size:54px;font-style:italic;line-height:1;width:46px;flex:none">{i+1}</div>'
+        f'<div><div class="serif" style="font-size:40px;color:#f6eee2;line-height:1.1">{a}</div>'
+        f'<div class="corm" style="font-size:33px;font-style:italic;color:#d9cbb6;line-height:1.2;margin-top:4px">{b}</div></div></div>'
+        for i, (a, b) in enumerate(items))
+    body = _info_shell(rng) + _head('SKIN NOTES · DOOR 14', 'Colostrelle', 'what makes it so special?')
+    body += (f'<div class="z" style="left:110px;right:110px;top:600px;height:810px;padding:46px 60px 0;{PANEL}">'
+             '<div style="text-align:center;font-size:20px;letter-spacing:.3em;color:#d8ad74;font-weight:600;padding-left:.3em">THE KEY INGREDIENT</div>'
+             '<div class="serif foil" style="text-align:center;font-size:62px;font-weight:600;line-height:1.15;margin-top:8px">Colostrum</div>'
+             '<div class="corm" style="text-align:center;font-size:34px;font-style:italic;color:#f3e3c6;line-height:1.25;margin-top:10px">'
+             'nature&rsquo;s first nourishment, rich in bioactive proteins</div>'
+             f'{rows}</div>')
+    body += ('<div class="z" style="left:0;right:0;top:1460px;text-align:center;font-size:23px;letter-spacing:.24em;color:#e7cf9f;font-weight:600;padding-left:.24em">'
+             'BARRIER × HYDRATION × NOURISHMENT × COMFORT</div>')
+    body += TEASER
+    page('door_14_info_1', 1080, 1920, body)
+
+    # 2 — who is it for
+    rng = random.Random(1402)
+    who = ['Dry, tight skin that never feels comfortable',
+           'Sensitive, reactive skin &amp; visible redness',
+           'A barrier weakened by cold, wind &amp; central heating',
+           'Skin that needs to recover after acids, retinoids or stronger treatments',
+           'Anyone who wants a soft, calm glow without irritation']
+    rows = ''.join(
+        f'<div style="display:flex;gap:22px;align-items:flex-start;margin-top:30px">'
+        f'<svg width="30" height="30" viewBox="-15 -15 30 30" style="flex:none;margin-top:6px">'
+        f'<path d="{star_path(0, 0, 14, 5.5, 4, -90)}" fill="#e7c48a"/></svg>'
+        f'<div class="serif" style="font-size:37px;color:#f6eee2;line-height:1.22">{t}</div></div>' for t in who)
+    body = _info_shell(rng) + _head('SKIN NOTES · DOOR 14', 'Who is it for?', 'Colostrelle loves skin that needs care')
+    body += (f'<div class="z" style="left:110px;right:110px;top:600px;height:780px;padding:20px 58px 0;{PANEL}">{rows}'
+             '<div style="height:1px;background:linear-gradient(90deg,transparent,#d8ad74,transparent);margin:40px 0 26px"></div>'
+             '<div class="corm" style="text-align:center;font-size:38px;font-style:italic;color:#f3e3c6;line-height:1.25">'
+             'First we rebuild the skin.<br>Then we can ask more of it.</div></div>')
+    body += ('<div class="z corm" style="left:150px;right:150px;top:1420px;text-align:center;font-size:29px;font-style:italic;color:#b9ab96;line-height:1.3">'
+             'Colostrum is a milk-derived ingredient, so this facial is not suitable if you have a diagnosed milk protein allergy. '
+             'Lactose intolerance alone is not a contraindication. Not sure? Just ask me.</div>')
+    body += TEASER
+    page('door_14_info_2', 1080, 1920, body)
+
+    # 3 — results + CTA
+    rng = random.Random(1403)
+    stats = [('+47%', 'hydration'), ('−28%', 'water loss'), ('−32%', 'roughness'), ('−24%', 'redness')]
+    grid = ''.join(
+        f'<div style="text-align:center;padding:16px 0"><div class="serif foil" style="font-size:66px;font-weight:600;line-height:1">{a}</div>'
+        f'<div style="font-size:20px;letter-spacing:.22em;color:#d8ad74;font-weight:600;margin-top:10px;padding-left:.22em">{b.upper()}</div></div>'
+        for a, b in stats)
+    body = _info_shell(rng) + _head('SKIN NOTES · DOOR 14', 'The results', 'measured, not just felt')
+    body += (f'<div class="z" style="left:110px;right:110px;top:600px;height:860px;padding:44px 56px 0;{PANEL}">'
+             '<div style="text-align:center;font-size:20px;letter-spacing:.3em;color:#d8ad74;font-weight:600;padding-left:.3em">AFTER 6 WEEKLY TREATMENTS</div>'
+             '<div class="serif foil" style="text-align:center;font-size:150px;font-weight:600;line-height:1.05;margin-top:6px">+135%</div>'
+             '<div class="corm" style="text-align:center;font-size:36px;font-style:italic;color:#f3e3c6">skin hydration · client aged 42</div>'
+             '<div style="height:1px;background:linear-gradient(90deg,transparent,#d8ad74,transparent);margin:34px 0 18px"></div>'
+             '<div style="text-align:center;font-size:20px;letter-spacing:.3em;color:#d8ad74;font-weight:600;padding-left:.3em">28 DAYS OF HOME CARE</div>'
+             f'<div style="display:grid;grid-template-columns:1fr 1fr;margin-top:8px">{grid}</div>'
+             '<div class="corm" style="text-align:center;font-size:33px;font-style:italic;color:#f3e3c6;margin-top:14px">'
+             '94% say their skin feels softer &amp; more comfortable</div>'
+             '<div style="text-align:center;font-size:16px;letter-spacing:.16em;color:#8f8070;margin-top:18px">MANUFACTURER DATA · THÉO MARVÉE PROFESSIONAL</div></div>')
+    body += ('<div class="z" style="left:0;right:0;top:1500px;text-align:center">'
+             '<div class="corm" style="font-size:40px;font-style:italic;color:#f3e3c6;margin-bottom:18px">Today only: '
+             '<span style="text-decoration:line-through;color:#8f8070">£110</span> <span class="serif foil" style="font-weight:600;font-style:normal">£79</span></div>'
+             '<span class="pill">SEND “ADVENT 14”</span>'
+             '<div style="margin-top:20px;font-size:19px;letter-spacing:.2em;color:#a99a86">BOOK TODAY · TREATMENT BY 31 JAN 2027</div></div>')
+    page('door_14_info_3', 1080, 1920, body)
+
 if __name__ == '__main__':
     announcement('zapowiedz_story', 1080, 1920, story=True)
     announcement('post_start_jutro', 1080, 1350)
@@ -533,4 +631,5 @@ if __name__ == '__main__':
     door_story(13, post=True)
     door_story(14)
     door_story(14, post=True)
+    colostrelle_info()
     print('ok')

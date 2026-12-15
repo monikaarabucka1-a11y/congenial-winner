@@ -551,7 +551,7 @@ if __name__ == '__main__':
     door_story(3, post=True)
     door_story(4)
     door_story(4, post=True)
-    for n in range(5, 14):  # 5–13 grudnia
+    for n in range(5, 25):  # 5–24 grudnia
         door_story(n)
         door_story(n, post=True)
     reminder_offer(4, 'GIFT VOUCHER BONUS', '<span style="font-size:30px;letter-spacing:.2em;color:#bfae98;margin-right:22px;vertical-align:40px">PAY £100 · GET</span>', '£120',
@@ -568,4 +568,6 @@ if __name__ == '__main__':
                    'Folli-Force · PureKio Scalp · PRP from £160', ['Send me “ADVENT 12”', 'Choose your treatment', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     reminder_offer(13, 'RF MICRONEEDLING · COURSE OF 3', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£540</span>', '£390',
                    'Save £150 · your new skin for 2027', ['Send me “ADVENT 13”', 'Book your first session', 'Finish the course by 30 April'], 'BOOK TODAY · COURSE COMPLETED BY 30 APR 2027')
+    reminder_offer(15, 'OXIVELOUR + VIVALUMIX GLOW', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£140</span>', '£110',
+                   'Oxygen infusion &amp; LED light · zero downtime', ['Send me “ADVENT 15”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     print('ok')

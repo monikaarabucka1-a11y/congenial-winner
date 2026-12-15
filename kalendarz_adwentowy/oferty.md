@@ -31,7 +31,7 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | 12 | sob | Zabiegi na skórę głowy | £95 / od £190 | **£75 / od £160** | £20–30 |
 | 13 | nd | Pakiet 3× Fractional RF Renewal | £540 | **£390** | £150 |
 | 14 | pon | Colostrelle (kolostrum) | £110 | **£79** | £31 |
-| 15 | wt | OxiVelour + VivaLumix Glow | £140 | **£110** | £30 |
+| 15 | wt | OxiVelour + VivaLumix Glow | £140 | **£99** | £41 |
 | 16 | śr | Clarity & Youth Protocol | £130 | **£105** | £25 |
 | 17 | czw | Vampire Lift: twarz + szyja w cenie twarzy | £250 | **£200** | £50 |
 | 18 | pt | Riviena + RF Lift | £155 | **£125** | £30 |
@@ -103,8 +103,8 @@ Colostrelle **£79 zamiast £110**. (Zmiana: wcześniej Eye Radiance £55.)
 EN: *Door 14: Colostrelle colostrum facial £79*
 
 **15.12 (wt) · Oxygen Glow**
-OxiVelour + VivaLumix Glow **£110 zamiast £140**.
-EN: *Door 15: OxiVelour + VivaLumix Glow £110*
+OxiVelour + VivaLumix Glow **£99 zamiast £140**.
+EN: *Door 15: OxiVelour + VivaLumix Glow £99*
 
 **16.12 (śr) · Clear Skin**
 Clarity & Youth Protocol **£105 zamiast £130**. Na trądzik, przebarwienia i szarą skórę.

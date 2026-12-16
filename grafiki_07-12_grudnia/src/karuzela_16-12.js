@@ -127,7 +127,7 @@ const skinSVG = (() => { let r = 9, sp = '', dots = ''; const rnd = () => (r = (
 
 const S = [];
 const THEMES = {
-  czarny:   {bg: 'satyna_czarna.jpg',   ink: '#f6ead4', body: '#d9ccb6', brush: [[0, '#b8843c', 0], [.06, '#d9b46f'], [.45, '#f6e1ad'], [.7, '#e0bd7a'], [.94, '#c99f5c'], [1, '#c99f5c', 0]], brushInk: '#141210', base: ['#2a2622', '#050505'], logo: false},
+  czarny:   {bg: 'satyna_czarna.jpg',   ink: '#f6ead4', body: '#d9ccb6', brush: [[0, '#b8843c', 0], [.06, '#d9b46f'], [.45, '#f6e1ad'], [.7, '#e0bd7a'], [.94, '#c99f5c'], [1, '#c99f5c', 0]], brushInk: '#141210', base: ['#2a2622', '#050505'], logo: false, bow: 'kokarda_zlota.png'},
   blush:    {bg: 'satyna_blush.jpg',    ink: '#4a1f28', body: '#6b3a42', brush: [[0, '#4a1f28', 0], [.05, '#4a1f28'], [.45, '#6e3340'], [.6, '#55242f'], [.95, '#3d1820'], [1, '#3d1820', 0]], brushInk: '#fff3ef', base: ['#5a2a33', '#2e0f16'], logo: true},
   bordo:    {bg: 'satyna_bordo.jpg',    ink: '#fbeee0', body: '#ead2c4', brush: [[0, '#b8843c', 0], [.06, '#d9b46f'], [.45, '#f6e1ad'], [.7, '#e0bd7a'], [.94, '#c99f5c'], [1, '#c99f5c', 0]], brushInk: '#3a0a16', base: ['#3a0a16', '#12030a'], logo: false},
   espresso: {bg: 'satyna_espresso.jpg', ink: '#f7ecdd', body: '#e2d2bd', brush: [[0, '#f3e6d3', 0], [.05, '#efe0c8'], [.45, '#fff7ea'], [.7, '#ecdcc2'], [.95, '#e2cfb2'], [1, '#e2cfb2', 0]], brushInk: '#2b1d15', base: ['#3b2a20', '#140c08'], logo: false},
@@ -140,7 +140,8 @@ const themed = (h) => { if (!T) return h;
    .replace(/color:#141210/g, 'color:' + T.ink).replace(/color:#3d342b/g, 'color:' + T.body)
    .replace(/color:#fffaf0;text-shadow/g, `color:${T.brushInk};text-shadow`)
    .replace(/stop-color="#1e1c1a"/g, `stop-color="${T.base[0]}"`).replace(/stop-color="#080808"/g, `stop-color="${T.base[1]}"`);
-  if (!T.logo) h = h.replace(/filter:brightness\(\.55\) sepia\(1\) saturate\(2\.2\) hue-rotate\(-8deg\) drop-shadow\(0 1px 0 rgba\(255,255,255,\.6\)\)/g, 'filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))');
+  if (T.bow) h = h.replace(/kokarda_czarna\.png/g, T.bow);
+  if (!T.logo) h = h.replace(/filter:brightness\(\.55\) sepia\(1\) saturate\(2\.2\) hue-rotate\(-8deg\) drop-shadow\(0 1px 0 rgba\(255,255,255,\.6\)\)/g, 'filter:brightness(1.35) drop-shadow(0 2px 6px rgba(0,0,0,.5))');
   return h; };
 // 1 okładka
 S.push(`${backdropLux(1080, 1350, 900)}

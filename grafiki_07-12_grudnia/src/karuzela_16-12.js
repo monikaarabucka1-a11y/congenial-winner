@@ -11,6 +11,7 @@ const HEAD = (w, h) => `<!doctype html><html><head><meta charset="utf-8">
 .pf{font-family:'Playfair Display',serif}.gv{font-family:'Great Vibes',cursive}
 .gold{background:linear-gradient(180deg,#fff3cf 0%,#f0cf86 30%,#c08a3e 55%,#f6dc9c 75%,#a8742f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .green{color:#141210}
+.goldd{background:linear-gradient(180deg,#e2b86a 0%,#b8843a 50%,#9a6a28 80%,#d0a45c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 </style></head><body>`;
 const brushC = (x, y, w, h, stops, inner = '', rot = 0) => { const id = 'c' + (uid++);
   return `<svg class="a" style="left:${x}px;top:${y}px;overflow:visible;rotate:${rot}deg" width="${w}" height="${h}"><defs>
@@ -70,16 +71,18 @@ const backdrop = (W, H, tableY) => `<div class="a" style="inset:-40px;background
 const header = (top, sc = 1) => `<img class="a" src="logo_light.png" style="left:${540 - 150 * sc}px;top:${top}px;width:${300 * sc}px;filter:brightness(.55) sepia(1) saturate(2.2) hue-rotate(-8deg) drop-shadow(0 1px 0 rgba(255,255,255,.6))">`;
 
 const BLK = GREEN;
+const backdropLux = (W, H, ty) => `<div class="a" style="inset:0;background:url(bg_lux_${ty}.jpg) center/cover"></div>`;
+
 const BA2 = (x, y, w, h, a, b, rows, pos = 'center') => { const lab = (t, i) => `<span style="display:inline-block;padding:8px 24px;border-radius:30px;font-weight:700;font-size:22px;letter-spacing:.3em;${i ? 'background:linear-gradient(90deg,#f6e1ad,#d4a352);color:#1f1406' : 'background:#0a0a0a;color:#f0cf86;border:1.5px solid #d9b26c'}">${t}</span>`;
   const cell = (src, t, i) => `<div style="flex:1;position:relative;background:url(${src}) ${pos}/cover">${rows ? `<div style="position:absolute;left:14px;top:14px">${lab(t, i)}</div>` : `<div style="position:absolute;bottom:16px;left:0;right:0;text-align:center">${lab(t, i)}</div>`}</div>`;
   return `<div class="a" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;padding:10px;border-radius:22px;background:linear-gradient(135deg,#f7e3b0,#c08a3e 40%,#f3d58e 60%,#a8742f);box-shadow:0 30px 50px -18px rgba(30,20,5,.6)">
   <div style="width:100%;height:100%;border-radius:14px;overflow:hidden;display:flex;flex-direction:${rows ? 'column' : 'row'};gap:4px;background:#0a0a0a">${cell(a, 'BEFORE', 0)}${cell(b, 'AFTER', 1)}</div></div>`; };
 const N = 8;
 const num = (i) => `<div class="a" style="right:44px;top:44px;padding:8px 20px;border-radius:30px;background:#0a0a0a;border:1.5px solid #d9b26c;color:#f0cf86;font-weight:700;font-size:22px;letter-spacing:.12em">${i}/${N}</div>`;
-const title = (y, script, big, sz = 96, w = 960) => `<div class="a" style="left:0;right:0;top:${y}px;text-align:center"><span class="gv gold" style="font-size:92px;line-height:1;filter:drop-shadow(0 3px 4px rgba(60,35,5,.35))">${script}</span></div>
+const title = (y, script, big, sz = 96, w = 960) => `<div class="a" style="left:0;right:0;top:${y}px;text-align:center"><span class="gv goldd" style="font-size:96px;line-height:1;filter:drop-shadow(0 2px 1px rgba(255,250,240,.9)) drop-shadow(0 4px 8px rgba(60,35,5,.35))">${script}</span></div>
  ${brushC((1080 - w) / 2, y + 80, w, sz * 1.6, BLK, `<div class="pf" style="font-weight:900;font-size:${sz}px;line-height:1;color:#fffaf0;text-shadow:0 4px 10px rgba(0,0,0,.45);white-space:nowrap">${big}</div>`)}`;
 const base = (txt) => `${greenBase(1190, 160)}<div class="a" style="left:0;right:0;top:1262px;text-align:center;font-weight:600;font-size:26px;letter-spacing:.26em;color:#f0cf86">${txt}</div>`;
-const slideBg = (marble = true) => `${backdrop(1080, 1350, marble ? 1060 : 1400)}${sparkles(30, 1080, 1000)}`;
+const slideBg = (marble = true) => `${backdropLux(1080, 1350, marble ? 1060 : 1350)}`;
 const point = (n, h, t, y, x = 70, w = 940) => `<div class="a" style="left:${x}px;top:${y}px;width:${w}px;display:flex;gap:24px;align-items:flex-start">
  <div style="flex:0 0 74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff6d8,#e2b866 45%,#a8722c 90%);box-shadow:0 10px 20px -8px rgba(60,35,5,.6);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display';font-weight:900;font-size:36px;color:#1f1406">${n}</div>
  <div><div class="pf" style="font-weight:900;font-size:38px;color:#141210;line-height:1.1">${h}</div><div style="font-weight:500;font-size:28px;line-height:1.35;color:#3d342b;margin-top:6px">${t}</div></div></div>`;
@@ -124,9 +127,9 @@ const skinSVG = (() => { let r = 9, sp = '', dots = ''; const rnd = () => (r = (
 
 const S = [];
 // 1 okładka
-S.push(`${backdrop(1080, 1350, 900)}${sparkles(40, 1080, 900)}
+S.push(`${backdropLux(1080, 1350, 900)}
  <img class="a" src="kokarda_czarna.png" style="left:-75px;top:-85px;width:390px;rotate:-12deg;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))">${header(30, .9)}
- <div class="a" style="left:0;right:0;top:140px;text-align:center"><span class="gv gold" style="font-size:96px;line-height:1;filter:drop-shadow(0 3px 4px rgba(60,35,5,.35))">The science of glow</span></div>
+ <div class="a" style="left:0;right:0;top:140px;text-align:center"><span class="gv goldd" style="font-size:96px;line-height:1;filter:drop-shadow(0 2px 1px rgba(255,250,240,.9)) drop-shadow(0 4px 8px rgba(60,35,5,.35))">The science of glow</span></div>
  ${brushC(60, 240, 960, 190, BLK, `<div class="pf" style="font-weight:900;font-size:112px;line-height:1;color:#fffaf0;text-shadow:0 4px 10px rgba(0,0,0,.45)">EXOSOMES</div>`)}
  <div class="a" style="left:0;right:0;top:428px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:40px;letter-spacing:.2em;color:#141210">+ SEA-SPONGE BIO-NEEDLES</span></div>
  ${BA2(130, 505, 820, 545, 'exo_twarz_przed.jpg', 'exo_twarz_po.jpg', false, 'center top')}
@@ -173,9 +176,9 @@ S.push(`${slideBg()}${num(7)}${title(90, 'What to', 'EXPECT', 100, 760)}
  ${glass(70, 930, 940, 110, `<div style="height:100%;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:600;font-size:28px;color:#141210">${clock(40).replace('#2a1a08', '#8a5d24')} No downtime · back to your day straight away</div>`)}
  ${base('SAVE THIS FOR LATER 🔖'.replace(' 🔖', ''))}`);
 // 8 oferta
-S.push(`${backdrop(1080, 1350, 820)}${sparkles(40, 1080, 800)}
+S.push(`${backdropLux(1080, 1350, 820)}
  <img class="a" src="kokarda_czarna.png" style="left:-75px;top:-85px;width:390px;rotate:-12deg;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))">${header(30, .9)}${num(8)}
- <div class="a" style="left:0;right:0;top:128px;text-align:center"><span class="gv gold" style="font-size:104px;line-height:1;filter:drop-shadow(0 3px 4px rgba(60,35,5,.35))">Advent Door 16</span></div>
+ <div class="a" style="left:0;right:0;top:128px;text-align:center"><span class="gv goldd" style="font-size:104px;line-height:1;filter:drop-shadow(0 2px 1px rgba(255,250,240,.9)) drop-shadow(0 4px 8px rgba(60,35,5,.35))">Advent Door 16</span></div>
  ${brushC(80, 215, 920, 190, BLK, `<div class="pf" style="font-weight:900;font-size:100px;line-height:1;color:#fffaf0;text-shadow:0 4px 10px rgba(0,0,0,.45)">TODAY ONLY</div>`)}
  ${priceCard(270, 430, 540, .95)}
  ${medal(820, 760, 190, `${clock(40)}<div class="pf" style="font-style:italic;font-weight:900;font-size:32px;line-height:.95;color:#2a1a08;margin-top:4px">UNTIL<br>MIDNIGHT</div>`)}

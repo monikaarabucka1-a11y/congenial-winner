@@ -2,7 +2,7 @@
 const {chromium} = require('playwright');
 const fs = require('fs'), path = require('path');
 const E = require('./build_e3.js');
-const OUT = path.join(__dirname, '..', 'dzien_16-12', 'karuzela_exosensial');
+const OUT = path.join(__dirname, '..', 'dzien_16-12', process.env.THEME ? 'karuzela_' + process.env.THEME : 'karuzela_exosensial');
 let uid = 0;
 const HEAD = (w, h) => `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Great+Vibes&family=Cinzel:wght@600;700&family=Montserrat:wght@500;600;700&display=block" rel="stylesheet">
@@ -126,6 +126,22 @@ const skinSVG = (() => { let r = 9, sp = '', dots = ''; const rnd = () => (r = (
    <text x="930" y="420" text-anchor="end" font-family="Montserrat" font-weight="700" font-size="20" letter-spacing="2" fill="#8a5d24" opacity=".8">DERMIS · COLLAGEN</text></svg>`; })();
 
 const S = [];
+const THEMES = {
+  czarny:   {bg: 'satyna_czarna.jpg',   ink: '#f6ead4', body: '#d9ccb6', brush: [[0, '#b8843c', 0], [.06, '#d9b46f'], [.45, '#f6e1ad'], [.7, '#e0bd7a'], [.94, '#c99f5c'], [1, '#c99f5c', 0]], brushInk: '#141210', base: ['#2a2622', '#050505'], logo: false},
+  blush:    {bg: 'satyna_blush.jpg',    ink: '#4a1f28', body: '#6b3a42', brush: [[0, '#4a1f28', 0], [.05, '#4a1f28'], [.45, '#6e3340'], [.6, '#55242f'], [.95, '#3d1820'], [1, '#3d1820', 0]], brushInk: '#fff3ef', base: ['#5a2a33', '#2e0f16'], logo: true},
+  bordo:    {bg: 'satyna_bordo.jpg',    ink: '#fbeee0', body: '#ead2c4', brush: [[0, '#b8843c', 0], [.06, '#d9b46f'], [.45, '#f6e1ad'], [.7, '#e0bd7a'], [.94, '#c99f5c'], [1, '#c99f5c', 0]], brushInk: '#3a0a16', base: ['#3a0a16', '#12030a'], logo: false},
+  espresso: {bg: 'satyna_espresso.jpg', ink: '#f7ecdd', body: '#e2d2bd', brush: [[0, '#f3e6d3', 0], [.05, '#efe0c8'], [.45, '#fff7ea'], [.7, '#ecdcc2'], [.95, '#e2cfb2'], [1, '#e2cfb2', 0]], brushInk: '#2b1d15', base: ['#3b2a20', '#140c08'], logo: false},
+};
+const T = THEMES[process.env.THEME];
+const themed = (h) => { if (!T) return h;
+  const B = BLK.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('');
+  h = h.split(B).join(T.brush.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join(''));
+  h = h.replace(/background:url\(bg_lux_\d+\.jpg\) center\/cover/g, `background:url(${T.bg}) center/cover`)
+   .replace(/color:#141210/g, 'color:' + T.ink).replace(/color:#3d342b/g, 'color:' + T.body)
+   .replace(/color:#fffaf0;text-shadow/g, `color:${T.brushInk};text-shadow`)
+   .replace(/stop-color="#1e1c1a"/g, `stop-color="${T.base[0]}"`).replace(/stop-color="#080808"/g, `stop-color="${T.base[1]}"`);
+  if (!T.logo) h = h.replace(/filter:brightness\(\.55\) sepia\(1\) saturate\(2\.2\) hue-rotate\(-8deg\) drop-shadow\(0 1px 0 rgba\(255,255,255,\.6\)\)/g, 'filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))');
+  return h; };
 // 1 okładka
 S.push(`${backdropLux(1080, 1350, 900)}
  <img class="a" src="kokarda_czarna.png" style="left:-75px;top:-85px;width:390px;rotate:-12deg;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))">${header(30, .9)}
@@ -173,7 +189,7 @@ S.push(`${slideBg()}${num(7)}${title(90, 'What to', 'EXPECT', 100, 760)}
  ${point('✦', 'Next 1–3 days', 'mild pinkness &amp; a “sandpaper” feel, normal and temporary', 510)}
  ${point('✦', 'Days 3–5', 'light flaking as fresh new skin comes through', 650)}
  ${point('✦', 'Weeks 2–4', 'results keep building as collagen renews', 790)}
- ${glass(70, 930, 940, 110, `<div style="height:100%;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:600;font-size:28px;color:#141210">${clock(40).replace('#2a1a08', '#8a5d24')} No downtime · back to your day straight away</div>`)}
+ ${glass(70, 930, 940, 110, `<div style="height:100%;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:600;font-size:28px;color:#141211">${clock(40).replace('#2a1a08', '#8a5d24')} No downtime · back to your day straight away</div>`)}
  ${base('SAVE THIS FOR LATER 🔖'.replace(' 🔖', ''))}`);
 // 8 oferta
 S.push(`${backdropLux(1080, 1350, 820)}
@@ -187,9 +203,9 @@ S.push(`${backdropLux(1080, 1350, 820)}
 
 (async () => {
   const b = await chromium.launch(); fs.mkdirSync(OUT, {recursive: true});
-  for (let i = 0; i < S.length; i++) {
+  for (let i = 0; i < S.length; i++) { if (process.env.ONLY && !process.env.ONLY.split(',').includes(String(i + 1))) continue;
     const p = await b.newPage({viewport: {width: 1080, height: 1350}});
-    const tmp = path.join(__dirname, '_tmp_k16.html'); fs.writeFileSync(tmp, HEAD(1080, 1350) + `<div class="pg">${S[i]}</div></body></html>`);
+    const tmp = path.join(__dirname, '_tmp_k16.html'); fs.writeFileSync(tmp, HEAD(1080, 1350) + `<div class="pg">${themed(S[i])}</div></body></html>`);
     await p.goto('file://' + tmp, {waitUntil: 'networkidle'}); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(400);
     await p.screenshot({path: path.join(OUT, `slajd_${i + 1}.png`)}); fs.unlinkSync(tmp); await p.close(); console.log('ok', i + 1);
   }

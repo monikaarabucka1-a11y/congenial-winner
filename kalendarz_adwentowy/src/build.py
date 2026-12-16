@@ -292,7 +292,7 @@ OFFERS = {
  13: ('RF Microneedling<br>Course of 3', 'Your new skin for 2027', '£390', '£540', 'strike', 'Save £150'),
  14: ('Eye Radiance', 'Bright eyes after the party season', '£55', '£75', 'strike', None),
  15: ('OxiVelour +<br>VivaLumix Glow', 'Oxygen infusion &amp; light for luminous skin', '£110', '£140', 'strike', None),
- 16: ('Clarity &amp; Youth<br>Protocol', 'For acne, pigmentation and dull skin', '£105', '£130', 'strike', None),
+ 16: ('EXOsensial<br>Exosome Therapy', 'Exosomes &amp; bio-microneedles for skin renewal', '£100', '£140', 'strike', None),
  17: ('Vampire Lift', 'Face &amp; neck for the price of face', '£200', '£250', 'strike', None),
  18: ('Riviena + RF Lift', 'Luminous oxygen meets radio-frequency lift', '£125', '£155', 'strike', None),
  19: ('The Glow Duo', 'Hydrogen Pure Glow + PorCerAmid', '£115', '£160', 'strike', None),
@@ -570,4 +570,6 @@ if __name__ == '__main__':
                    'Save £150 · your new skin for 2027', ['Send me “ADVENT 13”', 'Book your first session', 'Finish the course by 30 April'], 'BOOK TODAY · COURSE COMPLETED BY 30 APR 2027')
     reminder_offer(15, 'OXIVELOUR + VIVALUMIX GLOW', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£140</span>', '£110',
                    'Oxygen infusion &amp; LED light · zero downtime', ['Send me “ADVENT 15”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
+    reminder_offer(16, 'EXOSENSIAL EXOSOME THERAPY', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£140</span>', '£100',
+                   'Exosomes &amp; bio-microneedles · by Theo Marvee', ['Send me “ADVENT 16”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     print('ok')

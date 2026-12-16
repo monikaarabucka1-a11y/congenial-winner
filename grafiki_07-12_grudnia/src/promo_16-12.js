@@ -47,11 +47,10 @@ const icon = (k, d) => `<div style="width:${d}px;height:${d}px;border-radius:50%
  <svg width="${d * .5}" height="${d * .5}" viewBox="0 0 64 64" fill="none" stroke="#f0cf86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">${ICONS[k]}</svg></div>`;
 const sparkles = (n, W, H, y0 = 0) => { let s = '', r = 11; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
   for (let i = 0; i < n; i++) { const x = rnd() * W, y = y0 + rnd() * H, z = 2 + rnd() * 5; s += `<div class="a" style="left:${x}px;top:${y}px;width:${z}px;height:${z}px;border-radius:50%;background:#fff3cf;box-shadow:0 0 ${z * 3}px ${z}px rgba(255,220,150,.55);opacity:${.4 + rnd() * .6}"></div>`; } return s; };
-const BA = (x, y, w, h) => { const hw = (w - 14) / 2;
+const BA = (x, y, w, h, rows = false) => { const lab = (t, i) => `<span style="display:inline-block;padding:8px 24px;border-radius:30px;font-weight:700;font-size:22px;letter-spacing:.3em;${i ? 'background:linear-gradient(90deg,#f6e1ad,#d4a352);color:#1f1406' : 'background:#0a0a0a;color:#f0cf86;border:1.5px solid #d9b26c'}">${t}</span>`;
+  const cell = (src, t, i) => `<div style="flex:1;position:relative;background:url(${src}) center ${rows ? "30%" : "top"}/cover">${rows ? `<div style="position:absolute;left:14px;top:14px">${lab(t, i)}</div>` : `<div style="position:absolute;bottom:16px;left:0;right:0;text-align:center">${lab(t, i)}</div>`}</div>`;
   return `<div class="a" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;padding:10px;border-radius:22px;background:linear-gradient(135deg,#f7e3b0,#c08a3e 40%,#f3d58e 60%,#a8742f);box-shadow:0 30px 50px -18px rgba(30,20,5,.6)">
-  <div style="position:relative;width:100%;height:100%;border-radius:14px;overflow:hidden;display:flex;gap:4px;background:#141210">
-   <div style="flex:1;background:url(exo_twarz_przed.jpg) center 20%/cover"></div><div style="flex:1;background:url(exo_twarz_po.jpg) center 20%/cover"></div>
-   ${['BEFORE', 'AFTER'].map((t, i) => `<div style="position:absolute;bottom:16px;left:${i ? hw + 14 : 0}px;width:${hw}px;text-align:center"><span style="display:inline-block;padding:8px 26px;border-radius:30px;font-weight:700;font-size:${w > 800 ? 26 : 22}px;letter-spacing:.3em;${i ? 'background:linear-gradient(90deg,#f6e1ad,#d4a352);color:#1f1406' : 'background:#0a0a0a;color:#f0cf86;border:1.5px solid #d9b26c'}">${t}</span></div>`).join('')}</div></div>`; };
+  <div style="width:100%;height:100%;border-radius:14px;overflow:hidden;display:flex;flex-direction:${rows ? 'column' : 'row'};gap:4px;background:#0a0a0a">${cell('exo_twarz_przed.jpg', 'BEFORE', 0)}${cell('exo_twarz_po.jpg', 'AFTER', 1)}</div></div>`; };
 const priceCard = (x, y, w, sc = 1) => `<div class="a" style="left:${x}px;top:${y}px;width:${w}px;padding:${26 * sc}px ${20 * sc}px ${24 * sc}px;border-radius:${46 * sc}px;text-align:center;
  background:linear-gradient(180deg,#fffaf0,#f6ecda);box-shadow:0 0 0 ${4 * sc}px #d4a352,0 0 0 ${10 * sc}px rgba(255,250,240,.9),0 0 0 ${12 * sc}px #c08a3e,0 40px 60px -20px rgba(40,25,5,.55)">
  <div class="pf green" style="font-weight:900;font-size:${64 * sc}px;line-height:1">EXOSENSIAL</div>
@@ -71,17 +70,17 @@ const backdrop = (W, H, tableY) => `<div class="a" style="inset:-40px;background
 const header = (top, sc = 1) => `<img class="a" src="logo_light.png" style="left:${540 - 150 * sc}px;top:${top}px;width:${300 * sc}px;filter:brightness(.55) sepia(1) saturate(2.2) hue-rotate(-8deg) drop-shadow(0 1px 0 rgba(255,255,255,.6))">`;
 
 const POST = `${backdrop(1080, 1350, 820)}${sparkles(40, 1080, 800)}
- ${bow(-70, -60, .95)}${header(30, .9)}
+ <img class="a" src="kokarda_czarna.png" style="left:-75px;top:-85px;width:390px;rotate:-12deg;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))">${header(30, .9)}
  <div class="a" style="left:0;right:0;top:128px;text-align:center"><span class="gv gold" style="font-size:104px;line-height:1;filter:drop-shadow(0 3px 4px rgba(60,35,5,.35))">Advent Door 16</span></div>
  ${brushC(80, 215, 920, 190, GREEN, `<div class="pf" style="font-weight:900;font-size:112px;line-height:1;color:#fffaf0;letter-spacing:.01em;text-shadow:0 4px 10px rgba(0,0,0,.45)">EXOSOMES</div>`)}
  <div class="a" style="left:0;right:0;top:395px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:42px;letter-spacing:.32em;color:#141210;padding-left:.32em">+ BIO-NEEDLING</span></div>
- ${BA(40, 480, 560, 560)}${priceCard(620, 500, 420, .78)}
+ ${BA(40, 480, 560, 560, true)}${priceCard(620, 500, 420, .78)}
  ${medal(880, 862, 175, `${clock(40)}<div class="pf" style="font-style:italic;font-weight:900;font-size:36px;line-height:.95;color:#2a1a08;margin-top:4px">TODAY<br>ONLY</div><div style="font-size:15px;font-weight:700;letter-spacing:.1em;color:#3a2810;margin-top:6px">UNTIL MIDNIGHT</div>`)}
  ${greenBase(1030, 320)}${iconRow(1078, 104, 22)}
  ${brushC(70, 1258, 940, 88, GOLDB, `<span class="pf" style="font-style:italic;font-weight:800;font-size:30px;letter-spacing:.08em;color:#2a1a08;white-space:nowrap">SEND “ADVENT 16” · BOOK BY 31 JAN</span>`)}`;
 
 const STORY = `${backdrop(1080, 1920, 1160)}${sparkles(55, 1080, 1100)}
- ${bow(-80, -40, 1.05)}${header(60, 1)}
+ <img class="a" src="kokarda_czarna.png" style="left:-80px;top:-80px;width:440px;rotate:-12deg;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))">${header(60, 1)}
  <div class="a" style="left:0;right:0;top:200px;text-align:center"><span class="gv gold" style="font-size:140px;line-height:1;filter:drop-shadow(0 3px 4px rgba(60,35,5,.35))">Advent Door 16</span></div>
  ${brushC(50, 320, 980, 230, GREEN, `<div class="pf" style="font-weight:900;font-size:140px;line-height:1;color:#fffaf0;text-shadow:0 4px 10px rgba(0,0,0,.45)">EXOSOMES</div>`)}
  <div class="a" style="left:0;right:0;top:545px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:50px;letter-spacing:.36em;color:#141210;padding-left:.36em">+ BIO-NEEDLING</span></div>

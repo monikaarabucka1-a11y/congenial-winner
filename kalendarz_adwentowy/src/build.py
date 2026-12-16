@@ -292,7 +292,7 @@ OFFERS = {
  13: ('RF Microneedling<br>Course of 3', 'Your new skin for 2027', '£390', '£540', 'strike', 'Save £150'),
  14: ('Colostrelle', 'Colostrum facial to repair &amp; nourish winter skin', '£79', '£110', 'strike', None),
  15: ('OxiVelour +<br>VivaLumix Glow', 'Oxygen infusion &amp; light for luminous skin', '£99', '£140', 'strike', None),
- 16: ('Clarity &amp; Youth<br>Protocol', 'For acne, pigmentation and dull skin', '£105', '£130', 'strike', None),
+ 16: ('Exosensial', 'Exosome facial for renewed, radiant skin', '£100', '£140', 'strike', None),
  17: ('Vampire Lift', 'Face &amp; neck for the price of face', '£200', '£250', 'strike', None),
  18: ('Riviena + RF Lift', 'Luminous oxygen meets radio-frequency lift', '£125', '£155', 'strike', None),
  19: ('The Glow Duo', 'Hydrogen Pure Glow + PorCerAmid', '£115', '£160', 'strike', None),
@@ -662,5 +662,7 @@ if __name__ == '__main__':
     door_story(14, post=True)
     door_story(15)
     door_story(15, post=True)
+    door_story(16)
+    door_story(16, post=True)
     colostrelle_info()
     print('ok')

@@ -32,7 +32,7 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | 13 | nd | Pakiet 3× Fractional RF Renewal | £540 | **£390** | £150 |
 | 14 | pon | Colostrelle (kolostrum) | £110 | **£79** | £31 |
 | 15 | wt | OxiVelour + VivaLumix Glow | £140 | **£99** | £41 |
-| 16 | śr | Clarity & Youth Protocol | £130 | **£105** | £25 |
+| 16 | śr | Exosensial (egzosomy) | £140 | **£100** | £40 |
 | 17 | czw | Vampire Lift: twarz + szyja w cenie twarzy | £250 | **£200** | £50 |
 | 18 | pt | Riviena + RF Lift | £155 | **£125** | £30 |
 | 19 | sob | Glow Duo: Hydrogen Pure Glow + PorCerAmid | £160 | **£115** | £45 |
@@ -106,9 +106,9 @@ EN: *Door 14: Colostrelle colostrum facial £79*
 OxiVelour + VivaLumix Glow **£99 zamiast £140**.
 EN: *Door 15: OxiVelour + VivaLumix Glow £99*
 
-**16.12 (śr) · Clear Skin**
-Clarity & Youth Protocol **£105 zamiast £130**. Na trądzik, przebarwienia i szarą skórę.
-EN: *Door 16: Clarity & Youth Protocol £105*
+**16.12 (śr) · Exosomes**
+Exosensial **£100 zamiast £140** (zamiast pierwotnie planowanego Clarity & Youth Protocol).
+EN: *Door 16: Exosensial £100*
 
 **17.12 (czw) · Vampire Upgrade**
 Vampire Lift **twarz + szyja w cenie twarzy: £200** (zamiast £250).

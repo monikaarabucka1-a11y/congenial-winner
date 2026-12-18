@@ -167,15 +167,15 @@ const ctaBrush = (x, y, w, h, t, fs = 30) => brushC(x, y, w, h, GOLDB, `<span cl
 const BOW = (x, y, w) => `<img class="a" src="kokarda_czarna.png" style="left:${x}px;top:${y}px;width:${w}px;rotate:-12deg;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))">`;
 ICONS.lift = '<path d="M32 54V14M20 26l12-12 12 12"/><path d="M14 54h36"/>';
 ICONS.heat = '<path d="M32 56c-10 0-16-7-16-16 0-12 10-16 10-28 8 6 6 14 6 14s4-4 4-10c6 6 12 14 12 24 0 9-6 16-16 16Z"/>';
-IC.length = 0; IC.push(...[['heat', 'RF Heat<br>Lift'], ['glow', 'Luminous<br>Glow'], ['lift', 'Firmer<br>Contours'], ['clock', 'Zero<br>Downtime']]);
+IC.length = 0; IC.push(...[['glow', 'Oxygen<br>From Within'], ['heat', 'RF<br>Lift'], ['lift', 'Firmer<br>Contours'], ['clock', 'Zero<br>Downtime']]);
 const medal18 = (x, y, d) => medal(x, y, d, `<div style="font-size:${d * .085}px;font-weight:700;letter-spacing:.14em;color:#3a2810">NO</div><div class="pf" style="font-style:italic;font-weight:900;font-size:${d * .2}px;line-height:.9;color:#2a1a08">NEEDLES</div><div style="font-size:${d * .07}px;font-weight:700;letter-spacing:.12em;color:#3a2810;margin-top:4px">ZERO DOWNTIME</div>`);
-const OFFER = (sc) => price2(sc === 1 ? 210 : 250, sc === 1 ? 760 : 510, sc === 1 ? 660 : 580, sc === 1 ? 1 : .9, 'RIVIENA + RF', 'GLOW · LIFT · FIRM', '£99', '£150');
+const OFFER = (sc) => price2(sc === 1 ? 210 : 250, sc === 1 ? 760 : 510, sc === 1 ? 660 : 580, sc === 1 ? 1 : .9, 'RIVIENA', 'OXYGEN · RF LIFT · GLOW', '£99', '£150');
 
 // ---------- POST 1080x1350 ----------
 const POST = `${bg()}${BOW(-75, -85, 390)}${header(30, .9)}
  ${scriptT(130, 'Advent Door 18')}
- ${bigBrush(70, 225, 940, 190, 'RF LIFT', 120)}
- <div class="a" style="left:0;right:0;top:420px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:38px;letter-spacing:.16em;color:#141210">+ RIVIENA LUMINOUS GLOW</span></div>
+ ${bigBrush(70, 225, 940, 190, 'RIVIENA', 120)}
+ <div class="a" style="left:0;right:0;top:420px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:38px;letter-spacing:.16em;color:#141210">OXYGEN · EXFOLIATION · RF LIFT</span></div>
  ${OFFER(.9)}
  ${medal18(850, 700, 190)}
  ${greenBase(1030, 320)}${icons2(1078, 104, 22, IC)}
@@ -185,12 +185,19 @@ const POST = `${bg()}${BOW(-75, -85, 390)}${header(30, .9)}
 const STO = {
   '1500_oferta': `${bg()}${BOW(-80, -80, 440)}${header(60, 1)}
    ${scriptT(200, 'Advent Door 18', 130)}
-   ${bigBrush(50, 320, 980, 230, 'RF LIFT', 140)}
-   <div class="a" style="left:0;right:0;top:575px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:44px;letter-spacing:.14em;color:#141210">+ RIVIENA LUMINOUS GLOW</span></div>
+   ${bigBrush(50, 320, 980, 230, 'RIVIENA', 140)}
+   <div class="a" style="left:0;right:0;top:575px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:44px;letter-spacing:.14em;color:#141210">OXYGEN · EXFOLIATION · RF LIFT</span></div>
    ${OFFER(1)}
    ${medal18(820, 1170, 230)}
    ${greenBase(1540, 380)}${icons2(1600, 116, 24, IC)}
    ${ctaBrush(60, 1800, 960, 100, 'SEND “ADVENT 18” · BOOK BY 31 JAN', 34)}`,
+  '1600_efekt': `${bg()}${header(60, 1)}
+   ${scriptT(200, 'Real result', 120)}
+   ${bigBrush(50, 310, 980, 210, 'RIVIENA · SESSION 1', 76)}
+   <div class="a" style="left:40px;top:590px;width:490px;height:880px;border-radius:24px;overflow:hidden;box-shadow:0 0 0 4px #d4a352,0 30px 50px -20px rgba(0,0,0,.7)"><img src="riv_przed.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+   <div class="a" style="left:550px;top:590px;width:490px;height:880px;border-radius:24px;overflow:hidden;box-shadow:0 0 0 4px #d4a352,0 30px 50px -20px rgba(0,0,0,.7)"><img src="riv_po.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+   ${[['BEFORE', 40], ['RIGHT AFTER', 550]].map(([t, x]) => `<div class="a" style="left:${x}px;width:490px;top:1490px;text-align:center"><span style="display:inline-block;padding:10px 26px;border-radius:40px;background:linear-gradient(90deg,#e9c77f,#fff0c8 50%,#d9b26c);font-family:'Playfair Display';font-weight:800;font-size:28px;letter-spacing:.12em;color:#2a1a08">${t}</span></div>`).join('')}
+   ${greenBase(1600, 320)}<div class="a" style="left:0;right:0;top:1690px;text-align:center"><div class="pf" style="font-style:italic;font-weight:800;font-size:38px;color:#f0cf86">Rosy glow = fresh blood flow &amp; oxygen</div><div style="margin-top:14px;font-weight:600;font-size:26px;letter-spacing:.2em;color:#fbf1df">TODAY £99 · SEND “ADVENT 18”</div></div>`,
   '1200_quiz': `${bg()}${header(60, 1)}
    ${scriptT(220, 'Quick quiz', 120)}
    ${bigBrush(50, 330, 980, 210, 'WHAT DOES RF DO?', 86)}
@@ -203,7 +210,7 @@ const STO = {
    <div class="a" style="left:0;right:0;top:570px;text-align:center;font-weight:500;font-size:34px;color:#d9ccb6">gentle heat = your skin's own collagen at work</div>
    ${pointL('1', 'Instant tightening', 'warmth contracts the collagen you already have', 680)}
    ${pointL('2', 'New collagen', 'skin keeps rebuilding for the next 6–12 weeks', 860)}
-   ${pointL('3', 'Riviena glow finish', 'skin looks fresh, dewy and luminous', 1040)}
+   ${pointL('3', 'Riviena 3-in-1', 'exfoliates, oxygenates from within &amp; infuses serum', 1040)}
    ${pointL('✦', 'No needles, no downtime', 'straight back to your day', 1220)}
    ${greenBase(1600, 320)}<div class="a" style="left:0;right:0;top:1720px;text-align:center;font-weight:600;font-size:30px;letter-spacing:.2em;color:#f0cf86">TODAY · £99 INSTEAD OF £150 · “ADVENT 18”</div>`,
 };
@@ -214,8 +221,8 @@ const P_ = (t, h) => `<div class="a" style="left:0;right:0;top:0;bottom:0;${AN(`
 const B_ = (t, h) => `<div class="a" style="left:0;right:0;top:0;bottom:0;translate:0 500px;animation:bandup .7s cubic-bezier(.2,.8,.2,1) ${t}s forwards">${h}</div>`;
 const CTA = `${bg()}${BOW(-80, -80, 440)}${header(60, 1)}
    ${W_(.1, scriptT(200, 'Advent Door 18', 130))}
-   ${P_(.5, bigBrush(50, 320, 980, 230, 'RF LIFT', 140))}
-   ${W_(1.0, `<div class="a" style="left:0;right:0;top:575px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:44px;letter-spacing:.14em;color:#141210">+ RIVIENA LUMINOUS GLOW</span></div>`)}
+   ${P_(.5, bigBrush(50, 320, 980, 230, 'RIVIENA', 140))}
+   ${W_(1.0, `<div class="a" style="left:0;right:0;top:575px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:44px;letter-spacing:.14em;color:#141210">OXYGEN · EXFOLIATION · RF LIFT</span></div>`)}
    ${P_(1.5, OFFER(1))}
    ${P_(2.3, medal18(820, 1170, 230))}
    ${B_(2.9, greenBase(1540, 380) + icons2(1600, 116, 24, IC))}

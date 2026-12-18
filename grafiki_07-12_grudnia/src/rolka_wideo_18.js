@@ -40,21 +40,30 @@ const LN = (top, inner) => `<div class="ln" style="top:${top}px">${inner}</div>`
 const SCR = (b) => `<div class="scrim" style="opacity:0;animation:fadeIn .4s ${.05}s forwards"></div>${b ? '<div class="scrimb" style="opacity:0;animation:fadeIn .5s 1s forwards"></div>' : ''}`;
 const SEG = [
   {name: '1_hook', v: 'v1.mov', ss: .2, d: 4.2, html: SCR() +
-    LN(170, N('Firmer, lifted skin', .15, 60)) + LN(250, K('no needles?', .6, 150)) + BAR(1.3, 450) +
-    LN(485, N('watch what', 1.8, 50) + K('RF', 2.15, 100) + N('does', 2.55, 50))},
-  {name: '2_cieplo', v: 'v4.mov', ss: .1, d: 3.3, html: SCR(true) +
-    LN(220, N('gentle radiofrequency heat', .2, 54)) + LN(300, K('40°C', .7, 190)) +
-    PILL('warm · relaxing · comfortable', 1.6, 1420)},
-  {name: '3_kolagen', v: 'v5.mov', ss: .5, d: 4.6, html: SCR(true) +
-    LN(210, N('tightens the', .2, 56)) + LN(285, K('collagen', .55, 170)) +
-    LN(500, N('you already have', 1.3, 52)) + LN(575, N('& builds', 2.0, 52) + K('new', 2.4, 110)) +
-    PILL('for the next 6–12 weeks', 3.1, 1420)},
-  {name: '4_kontur', v: 'v3.mov', ss: .3, d: 4.2, html: SCR(true) +
+    LN(170, N('Firmer, glowing skin', .15, 60)) + LN(250, K('no needles?', .6, 150)) + BAR(1.3, 450) +
+    LN(485, N('meet', 1.8, 50) + K('Riviena', 2.1, 100))},
+  {name: '2_peeling', v: 'v4.mov', ss: .1, d: 3.3, html: SCR(true) + TAG('STEP 1', .1, 150) +
+    LN(250, N('gentle', .3, 56)) + LN(320, K('exfoliation', .6, 150)) +
+    PILL('smoother skin instantly', 1.6, 1420)},
+  {name: '3_tlen', v: 'v5.mov', ss: .5, d: 4.4, html: SCR(true) + TAG('STEP 2', .1, 150) +
+    LN(250, N('oxygen', .3, 56)) + LN(320, K('from within', .6, 150)) +
+    LN(520, N('your skin breathes &amp; glows', 1.4, 50)) +
+    PILL('natural oxygenation', 2.4, 1420)},
+  {name: '4_rf', img: 'rf_foto.jpg', d: 3.8, html: SCR(true) + TAG('STEP 3', .1, 150) +
+    LN(250, N('radiofrequency', .3, 56)) + LN(320, K('lift', .6, 190)) +
+    LN(560, N('tightens collagen at', 1.3, 50) + K('40°C', 1.8, 90)) +
+    PILL('new collagen for 6–12 weeks', 2.4, 1420)},
+  {name: '5_kontur', v: 'v3.mov', ss: .3, d: 3.8, html: SCR(true) +
     LN(220, N('lifts &amp; defines the', .2, 56)) + LN(300, K('jawline', .65, 180)) +
-    PILL('cheeks · jaw · forehead', 1.8, 1420)},
-  {name: '5_glow', v: 'v7.mov', ss: 1.2, d: 4.6, html: SCR(true) +
-    LN(210, N('+ Riviena finish for a', .2, 54)) + LN(290, K('luminous', .6, 160)) + LN(470, K('glow', 1.1, 180)) +
-    PILL('zero downtime', 2.2, 1420)},
+    PILL('cheeks · jaw · forehead', 1.6, 1420)},
+  {name: '6_glow', v: 'v7.mov', ss: 1.2, d: 4.2, html: SCR(true) + TAG('STEP 4', .1, 150) +
+    LN(250, N('serum infusion for a', .3, 54)) + LN(330, K('luminous', .6, 160)) + LN(510, K('glow', 1.1, 180)) +
+    PILL('zero downtime', 2.0, 1420)},
+  {name: '7_efekt', img: 'riv_ba_1080.jpg', still: true, d: 4.8, html: SCR() +
+    LN(140, N('real result', .15, 52)) + LN(210, K('Session 1', .5, 150)) +
+    `<div class="ln" style="top:600px;left:16px;right:auto;width:516px"><span class="tag" style="opacity:0;animation:tagIn .5s 1.1s forwards">BEFORE</span></div>` +
+    `<div class="ln" style="top:600px;left:548px;right:auto;width:516px"><span class="tag" style="opacity:0;animation:tagIn .5s 1.5s forwards">AFTER</span></div>` +
+    PILL('rosy glow = fresh blood flow', 2.2, 1610)},
 ];
 const CTA = {name: '6_cta', d: 6, frames: path.join(VID, 'cta_frames', 'cta_%04d.jpg')};
 
@@ -87,9 +96,14 @@ const CTA = {name: '6_cta', d: 6, frames: path.join(VID, 'cta_frames', 'cta_%04d
       fl.push(`[${k}:v]scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1,eq=saturation=1.06:contrast=1.04,unsharp=5:5:0.6,zoompan=z='if(lt(on,12),1.10-0.008*on,1.004)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[b${i}]`); k++;
       inp.push(`-framerate 30 -i "${path.join(fr, s.name + '_%04d.png')}"`);
       fl.push(`[${k}:v]format=rgba[o${i}];[b${i}][o${i}]overlay=0:0:shortest=1,format=yuv420p,setsar=1[s${i}]`); k++;
+    } else if (s.img) {
+      inp.push(`-loop 1 -framerate 30 -t ${s.d} -i "${path.join(__dirname, s.img)}"`);
+      fl.push(s.still ? `[${k}:v]scale=1080:1920,setsar=1,fps=30[b${i}]` : `[${k}:v]scale=-2:2100:flags=lanczos,crop=1160:2080:(iw-1160)*0.62:0,zoompan=z='1+0.0012*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,setsar=1[b${i}]`); k++;
+      inp.push(`-framerate 30 -i "${path.join(fr, s.name + '_%04d.png')}"`);
+      fl.push(`[${k}:v]format=rgba[o${i}];[b${i}][o${i}]overlay=0:0:shortest=1,format=yuv420p,setsar=1[s${i}]`); k++;
     } else { inp.push(`-framerate 30 -i "${s.frames}"`); fl.push(`[${k}:v]format=yuv420p,setsar=1[s${i}]`); k++; }
   });
-  const TR = [['zoomin', .6], ['smoothleft', .6], ['radial', .7], ['fadewhite', .6], ['circleclose', .7]];
+  const TR = [['zoomin', .6], ['smoothleft', .6], ['radial', .7], ['slideup', .6], ['fadewhite', .6], ['circleopen', .7], ['circleclose', .7]];
   let prev = 's0', off = 0;
   for (let i = 1; i < all.length; i++) { off += all[i - 1].d - TR[i - 1][1]; const o = i === all.length - 1 ? 'out' : 'x' + i;
     fl.push(`[${prev}][s${i}]xfade=transition=${TR[i - 1][0]}:duration=${TR[i - 1][1]}:offset=${off.toFixed(2)}[${o}]`); prev = o; }

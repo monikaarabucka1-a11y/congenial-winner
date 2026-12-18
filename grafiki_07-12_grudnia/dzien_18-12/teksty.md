@@ -7,25 +7,28 @@
 | 12:00 | stories/1200_quiz.png | Quiz: „To lift & firm skin ✅” / „To melt fat” / „To relax you” |
 | 13:00 | stories/1300_odpowiedz.png | Pytanie: „Ask me anything about RF” |
 | 15:00 | stories/1500_oferta.png | Link / „ADVENT 18” |
+| 16:00 | stories/1600_efekt.png | – (przed i po) |
 | 18:00 | stories/1800_last_chance_door18.png | Odliczanie |
 | 20:00 | udostępnij rolkę | – |
 
 ## Post (feed, 11:00): post_door18_rf_lift.png
 ## Rolka 19:30: rolka_wideo/rolka_19-30_animowana_bez_dzwieku.mp4 (okładka: rolka_wideo/okladka.png)
 
-Firmer, lifted skin… without a single needle? 👀✨
+Firmer, glowing skin… without a single needle? 👀✨
 
-This is RF (radiofrequency) at work. It gently warms the deeper layers of your skin to around 40°C, and two things happen:
+Meet Riviena, my 3-in-1 facial (if you know OxyGeneo, it's the same idea):
 
-🔥 Instant tightening: the warmth contracts the collagen you already have
-✨ New collagen: your skin keeps rebuilding for the next 6–12 weeks
+1️⃣ Gentle exfoliation: smoother skin instantly
+2️⃣ Oxygen from within: your skin is triggered to draw oxygen to the surface, so it looks fresh and plump
+3️⃣ RF lift: gentle radiofrequency warmth tightens collagen and helps build new collagen for 6–12 weeks
+4️⃣ Serum infusion: active ingredients pushed deeper for a luminous glow
 
-Then I finish with Riviena for that fresh, dewy, luminous glow.
+That rosy flush right after? Fresh blood flow and oxygen. It settles within hours and leaves you glowing ✨
 
 ✦ Lifted cheeks & a sharper jawline
-✦ Firmer, smoother skin
+✦ Brighter, smoother, plumper skin
 ✦ Warm, relaxing, no needles
-✦ Zero downtime, straight back to your day (or your Christmas party 🥂)
+✦ Zero downtime, perfect before your Christmas party 🥂
 
 🎄 Door 18, today only: Riviena + RF Lift £99 (was £150). Book today, treatment any time until 31 January.
 
@@ -34,19 +37,21 @@ Then I finish with Riviena for that fresh, dewy, luminous glow.
 
 🇵🇱 ⬇️
 
-Jędrniejsza, uniesiona skóra… bez ani jednej igły? 👀✨
+Jędrniejsza, promienna skóra… bez ani jednej igły? 👀✨
 
-Tak działa RF (fale radiowe). Delikatnie ogrzewa głębsze warstwy skóry do ok. 40°C i dzieją się dwie rzeczy:
+Poznaj Riviena, mój zabieg 3 w 1 (jeśli znasz OxyGeneo, to ta sama idea):
 
-🔥 Natychmiastowe napięcie: ciepło obkurcza kolagen, który już masz
-✨ Nowy kolagen: skóra odbudowuje go przez kolejne 6–12 tygodni
+1️⃣ Delikatna eksfoliacja: gładsza skóra od razu
+2️⃣ Tlen od wewnątrz: skóra sama „przyciąga” tlen do powierzchni, więc wygląda świeżo i jędrnie
+3️⃣ RF lift: delikatne ciepło fal radiowych napina kolagen i pomaga budować nowy przez 6–12 tygodni
+4️⃣ Infuzja serum: składniki aktywne wnikają głębiej i dają promienny blask
 
-Na koniec Riviena, która daje świeży, promienny blask.
+Ten różowy rumieniec zaraz po zabiegu? To świeże krążenie i tlen. Znika w ciągu kilku godzin, a blask zostaje ✨
 
 ✦ Uniesione policzki i wyraźniejszy owal twarzy
-✦ Jędrniejsza, gładsza skóra
+✦ Jaśniejsza, gładsza i jędrniejsza skóra
 ✦ Ciepło, relaks, zero igieł
-✦ Bez rekonwalescencji: od razu wracasz do swoich spraw (albo na świąteczną imprezę 🥂)
+✦ Bez rekonwalescencji, idealnie przed świąteczną imprezą 🥂
 
 🎄 Drzwi nr 18, tylko dziś: Riviena + RF Lift £99 (zamiast £150). Rezerwujesz dziś, zabieg w dowolnym terminie do 31 stycznia.
 
@@ -56,7 +61,7 @@ Na koniec Riviena, która daje świeży, promienny blask.
 📍 Elysium Clinic, 5 Peckover St, Bradford BD1 5BE
 💬 Mówię po polsku i po angielsku 🇵🇱🇬🇧
 
-#RFSkinTightening #Radiofrequency #RFLift #NonSurgicalFacelift #CollagenBoost #GlowingSkin #BradfordBeauty #BradfordSkinClinic #BradfordAesthetics #BeautySalonBradford #FacialBradford #WestYorkshireBeauty #WestYorkshireSkin #PolishBeautician #PolishSalonUK #PolkiWUK #PolacyWUK #PolkiWAnglii #PolacyWBradford #PolskaKosmetyczka #KosmetyczkaBradford #KosmetyczkaUK #LiftingBezIgieł #FaleRadiowe #AdventCalendar
+#Riviena #OxygenFacial #RFSkinTightening #RFLift #NonSurgicalFacelift #CollagenBoost #GlowingSkin #BradfordBeauty #BradfordSkinClinic #BradfordAesthetics #BeautySalonBradford #FacialBradford #WestYorkshireBeauty #WestYorkshireSkin #PolishBeautician #PolishSalonUK #PolkiWUK #PolacyWUK #PolkiWAnglii #PolacyWBradford #PolskaKosmetyczka #KosmetyczkaBradford #KosmetyczkaUK #LiftingBezIgieł #ZabiegTlenowy #AdventCalendar
 
 Przypięty komentarz:
 > Needles or no needles? 💉 / 🙅‍♀️

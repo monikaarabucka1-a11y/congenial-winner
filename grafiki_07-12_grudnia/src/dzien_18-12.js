@@ -196,7 +196,7 @@ const STO = {
    ${bigBrush(50, 330, 980, 210, 'WHAT DOES RF DO?', 86)}
    <div class="a" style="left:90px;right:90px;top:620px;text-align:center"><span class="pf" style="font-weight:800;font-size:56px;line-height:1.25;color:#141210">Radiofrequency gently<br><span class="goldd" style="font-style:italic">warms your skin</span><br>to around 40°C. Why?</span></div>
    <div class="a" style="left:120px;right:120px;top:1000px;height:440px;border:3px dashed rgba(217,178,108,.7);border-radius:30px;display:flex;align-items:center;justify-content:center"><span style="font-size:28px;letter-spacing:.24em;color:rgba(240,207,134,.7);font-weight:700">QUIZ STICKER HERE</span></div>
-   ${greenBase(1600, 320)}<div class="a" style="left:0;right:0;top:1720px;text-align:center;font-weight:600;font-size:30px;letter-spacing:.26em;color:#f0cf86">ANSWER AT 1 PM</div>`,
+   ${greenBase(1600, 320)}`,
   '1300_odpowiedz': `${bg()}${header(60, 1)}
    ${scriptT(220, 'The answer', 120)}
    ${bigBrush(50, 330, 980, 210, 'TO LIFT &amp; FIRM', 100)}

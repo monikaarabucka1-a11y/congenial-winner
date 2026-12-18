@@ -1,4 +1,4 @@
-# Piątek 18.12 · Door 18: Riviena + RF Lift £125 (zamiast £155)
+# Piątek 18.12 · Door 18: Riviena + RF Lift £99 (zamiast £150)
 
 ## Stories
 | Godz. | Plik | Naklejka |
@@ -27,7 +27,7 @@ Then I finish with Riviena for that fresh, dewy, luminous glow.
 ✦ Warm, relaxing, no needles
 ✦ Zero downtime, straight back to your day (or your Christmas party 🥂)
 
-🎄 Door 18, today only: Riviena + RF Lift £125 (was £155). Book today, treatment any time until 31 January.
+🎄 Door 18, today only: Riviena + RF Lift £99 (was £150). Book today, treatment any time until 31 January.
 
 👉 Message me "ADVENT 18" before midnight.
 🔖 Save this, and send it to the friend who's scared of needles 😉
@@ -48,7 +48,7 @@ Na koniec Riviena, która daje świeży, promienny blask.
 ✦ Ciepło, relaks, zero igieł
 ✦ Bez rekonwalescencji: od razu wracasz do swoich spraw (albo na świąteczną imprezę 🥂)
 
-🎄 Drzwi nr 18, tylko dziś: Riviena + RF Lift £125 (zamiast £155). Rezerwujesz dziś, zabieg w dowolnym terminie do 31 stycznia.
+🎄 Drzwi nr 18, tylko dziś: Riviena + RF Lift £99 (zamiast £150). Rezerwujesz dziś, zabieg w dowolnym terminie do 31 stycznia.
 
 👉 Napisz „ADVENT 18” do północy.
 🔖 Zapisz i wyślij koleżance, która boi się igieł 😉

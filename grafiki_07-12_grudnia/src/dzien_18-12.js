@@ -169,7 +169,7 @@ ICONS.lift = '<path d="M32 54V14M20 26l12-12 12 12"/><path d="M14 54h36"/>';
 ICONS.heat = '<path d="M32 56c-10 0-16-7-16-16 0-12 10-16 10-28 8 6 6 14 6 14s4-4 4-10c6 6 12 14 12 24 0 9-6 16-16 16Z"/>';
 IC.length = 0; IC.push(...[['heat', 'RF Heat<br>Lift'], ['glow', 'Luminous<br>Glow'], ['lift', 'Firmer<br>Contours'], ['clock', 'Zero<br>Downtime']]);
 const medal18 = (x, y, d) => medal(x, y, d, `<div style="font-size:${d * .085}px;font-weight:700;letter-spacing:.14em;color:#3a2810">NO</div><div class="pf" style="font-style:italic;font-weight:900;font-size:${d * .2}px;line-height:.9;color:#2a1a08">NEEDLES</div><div style="font-size:${d * .07}px;font-weight:700;letter-spacing:.12em;color:#3a2810;margin-top:4px">ZERO DOWNTIME</div>`);
-const OFFER = (sc) => price2(sc === 1 ? 210 : 250, sc === 1 ? 760 : 510, sc === 1 ? 660 : 580, sc === 1 ? 1 : .9, 'RIVIENA + RF', 'GLOW · LIFT · FIRM', '£125', '£155');
+const OFFER = (sc) => price2(sc === 1 ? 210 : 250, sc === 1 ? 760 : 510, sc === 1 ? 660 : 580, sc === 1 ? 1 : .9, 'RIVIENA + RF', 'GLOW · LIFT · FIRM', '£99', '£150');
 
 // ---------- POST 1080x1350 ----------
 const POST = `${bg()}${BOW(-75, -85, 390)}${header(30, .9)}
@@ -205,7 +205,7 @@ const STO = {
    ${pointL('2', 'New collagen', 'skin keeps rebuilding for the next 6–12 weeks', 860)}
    ${pointL('3', 'Riviena glow finish', 'skin looks fresh, dewy and luminous', 1040)}
    ${pointL('✦', 'No needles, no downtime', 'straight back to your day', 1220)}
-   ${greenBase(1600, 320)}<div class="a" style="left:0;right:0;top:1720px;text-align:center;font-weight:600;font-size:30px;letter-spacing:.2em;color:#f0cf86">TODAY · £125 INSTEAD OF £155 · “ADVENT 18”</div>`,
+   ${greenBase(1600, 320)}<div class="a" style="left:0;right:0;top:1720px;text-align:center;font-weight:600;font-size:30px;letter-spacing:.2em;color:#f0cf86">TODAY · £99 INSTEAD OF £150 · “ADVENT 18”</div>`,
 };
 
 const AN = (a) => `opacity:0;animation:${a} forwards;`;

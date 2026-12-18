@@ -1,19 +1,19 @@
-# Pt 18.12: Door 18, Riviena + RF Lift £125 (zamiast £155)
+# Pt 18.12: Door 18, Riviena + RF Lift £99 (zamiast £150)
 
 Grafiki: `grafiki/door_18.png` (story), `grafiki/door_18_post.png` (post)
 
 ## Story rano (8:30)
-EN: Door 18 is open ✨ Riviena + RF Lift £125 instead of £155. Glow AND lift in one visit, the ultimate pre-Christmas party facial. Today only! Send "ADVENT 18" 🤍
-PL: Drzwi nr 18 otwarte ✨ Riviena + RF Lift za £125 zamiast £155. Blask I lifting podczas jednej wizyty: idealny zabieg przed świątecznymi wyjściami. Tylko dziś! Napisz „ADVENT 18" 🤍
+EN: Door 18 is open ✨ Riviena + RF Lift £99 instead of £150. Glow AND lift in one visit, the ultimate pre-Christmas party facial. Today only! Send "ADVENT 18" 🤍
+PL: Drzwi nr 18 otwarte ✨ Riviena + RF Lift za £99 zamiast £150. Blask I lifting podczas jednej wizyty: idealny zabieg przed świątecznymi wyjściami. Tylko dziś! Napisz „ADVENT 18" 🤍
 Ankieta: „Glow or lift? ✨ Glow / 💫 Lift / 🙌 BOTH please”
 
 ## Story wieczorem (18:00)
-Ta sama grafika + „Last chance ⏳ Save £30 until midnight”
+Ta sama grafika + „Last chance ⏳ Save £51 until midnight”
 
 ## Opis posta (EN)
 Door 18 is open! ✨
 
-Riviena + RF Lift: £125 (was £155)
+Riviena + RF Lift: £99 (was £150)
 
 Why choose between glow and lift? This duo gives you both in one festive visit 🤍
 
@@ -35,7 +35,7 @@ The result? Fresh, plump, lifted skin, ready for every Christmas party this week
 
 ## Opis posta (PL)
 Drzwi nr 18 otwarte! ✨
-Riviena + RF Lift za £125 zamiast £155. Blask i lifting podczas jednej wizyty 🤍
+Riviena + RF Lift za £99 zamiast £150. Blask i lifting podczas jednej wizyty 🤍
 ✦ Riviena Luminous Oxygen: zabieg 3 w 1, który złuszcza, dotlenia skórę od wewnątrz i wprowadza aktywne serum
 ✦ RF Lift: fale radiowe napinają i ujędrniają skórę i modelują owal twarzy, bez igieł i bez rekonwalescencji
 Efekt: świeża, jędrna, uniesiona skóra, gotowa na świąteczne wyjścia 🥂
@@ -46,5 +46,5 @@ Efekt: świeża, jędrna, uniesiona skóra, gotowa na świąteczne wyjścia 🥂
 #PolkiWUK #KosmetologBradford #PolskaKosmetologia #KalendarzAdwentowy #LiftingRF
 
 ## Odpowiedź na „ADVENT 18”
-EN: Hi lovely! ✨ Thank you for opening Door 18 with us 🎄 Today Riviena + RF Lift is £125 instead of £155. Which day suits you best? I'll send you the available times. Book today and come in any time until 31 January 🤍
-PL: Hej! ✨ Dziękuję, że otwierasz z nami drzwi nr 18 🎄 Dziś Riviena + RF Lift kosztuje £125 zamiast £155. Jaki dzień Ci pasuje? Podeślę wolne terminy. Rezerwacja dziś, zabieg do 31 stycznia 🤍
+EN: Hi lovely! ✨ Thank you for opening Door 18 with us 🎄 Today Riviena + RF Lift is £99 instead of £150. Which day suits you best? I'll send you the available times. Book today and come in any time until 31 January 🤍
+PL: Hej! ✨ Dziękuję, że otwierasz z nami drzwi nr 18 🎄 Dziś Riviena + RF Lift kosztuje £99 zamiast £150. Jaki dzień Ci pasuje? Podeślę wolne terminy. Rezerwacja dziś, zabieg do 31 stycznia 🤍

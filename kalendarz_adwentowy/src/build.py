@@ -294,7 +294,7 @@ OFFERS = {
  15: ('OxiVelour +<br>VivaLumix Glow', 'Oxygen infusion &amp; light for luminous skin', '£99', '£140', 'strike', None),
  16: ('Exosensial', 'Exosome facial for renewed, radiant skin', '£100', '£140', 'strike', None),
  17: ('Vampire Lift', 'Face &amp; neck for the price of face', '£200', '£250', 'strike', None),
- 18: ('Riviena + RF Lift', 'Luminous oxygen meets radio-frequency lift', '£125', '£155', 'strike', None),
+ 18: ('Riviena + RF Lift', 'Luminous oxygen meets radio-frequency lift', '£99', '£150', 'strike', None),
  19: ('The Glow Duo', 'Hydrogen Pure Glow + PorCerAmid', '£115', '£160', 'strike', None),
  20: ('Gift a Ritual', 'Eternal Radiance Ritual voucher in a gold gift box', '£130', '£160', 'strike', 'Valid for 6 months'),
  21: ('ElastiStorm<br>+ RF Contour', 'Softer lines, lifted contour', '£165', '£210', 'strike', 'Save £45'),

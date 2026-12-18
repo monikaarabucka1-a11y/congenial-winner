@@ -34,7 +34,7 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | 15 | wt | OxiVelour + VivaLumix Glow | £140 | **£99** | £41 |
 | 16 | śr | Exosensial (egzosomy) | £140 | **£100** | £40 |
 | 17 | czw | Vampire Lift: twarz + szyja w cenie twarzy | £250 | **£200** | £50 |
-| 18 | pt | Riviena + RF Lift | £155 | **£125** | £30 |
+| 18 | pt | Riviena + RF Lift | £150 | **£99** | £51 |
 | 19 | sob | Glow Duo: Hydrogen Pure Glow + PorCerAmid | £160 | **£115** | £45 |
 | 20 | nd | Bon na Eternal Radiance Ritual + pudełko prezentowe | £160 | **£130** | £30 |
 | 21 | pon | ElastiStorm + RF Contour | £210 | **£165** | £45 |
@@ -115,8 +115,8 @@ Vampire Lift **twarz + szyja w cenie twarzy: £200** (zamiast £250).
 EN: *Door 17: Vampire Lift, face & neck for £200*
 
 **18.12 (pt) · Riviena + RF**
-Riviena + RF Lift **£125 zamiast £155**.
-EN: *Door 18: Riviena + RF Lift £125*
+Riviena + RF Lift **£99 zamiast £150**.
+EN: *Door 18: Riviena + RF Lift £99*
 
 **19.12 (sob) · Glow Duo (ostatni weekend przed świętami)**
 Hydrogen Pure Glow + PorCerAmid jednego dnia: **£115 zamiast £160**. Oczyszczenie plus odbudowa bariery, idealne przed świętami.

@@ -295,7 +295,7 @@ OFFERS = {
  16: ('EXOsensial<br>Exosome Therapy', 'Exosomes &amp; bio-microneedles for skin renewal', '£100', '£140', 'strike', None),
  17: ('Vampire Lift', 'Face &amp; neck for the price of face', '£200', '£250', 'strike', None),
  18: ('Riviena + RF Lift', 'Luminous oxygen meets radio-frequency lift', '£99', '£150', 'strike', None),
- 19: ('The Glow Duo', 'Hydrogen Pure Glow + PorCerAmid', '£115', '£160', 'strike', None),
+ 19: ('The Glow Duo', 'Hydrogen Pure Glow + PorCerAmid', '£115', '£160', 'strike', 'Can be split into 2 visits on different days'),
  20: ('Gift a Ritual', 'Eternal Radiance Ritual voucher in a gold gift box', '£130', '£160', 'strike', 'Valid for 6 months'),
  21: ('ElastiStorm<br>+ RF Contour', 'Softer lines, lifted contour', '£165', '£210', 'strike', 'Save £45'),
  22: ('Express Glow', 'SonoSilk Crystal Cleanse for last-minute radiance', '£49', '£65', 'strike', None),
@@ -577,5 +577,5 @@ if __name__ == '__main__':
     reminder_offer(18, 'RIVIENA + RF LIFT', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£150</span>', '£99',
                    'Glow, lift &amp; firm · no needles', ['Send me “ADVENT 18”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     reminder_offer(19, 'THE GLOW DUO', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£160</span>', '£115',
-                   'Hydrogen Pure Glow + PorCerAmid', ['Send me “ADVENT 19”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
+                   '2 visits on different days, if you prefer', ['Send me “ADVENT 19”', 'Pick 1 date, or 2 different days', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     print('ok')

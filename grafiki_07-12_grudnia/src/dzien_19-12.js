@@ -170,6 +170,7 @@ ICONS.shield = '<path d="M32 6 52 14v16c0 14-9 23-20 28C21 53 12 44 12 30V14Z"/>
 IC.length = 0; IC.push(...[['drop', 'Hydrogen<br>Cleanse'], ['pore', 'Refined<br>Pores'], ['shield', 'Stronger<br>Barrier'], ['glow', 'Porcelain<br>Glow']]);
 const medal19 = (x, y, d) => medal(x, y, d, `<div style="font-size:${d * .085}px;font-weight:700;letter-spacing:.14em;color:#3a2810">2 IN 1</div><div class="pf" style="font-style:italic;font-weight:900;font-size:${d * .2}px;line-height:.9;color:#2a1a08">SAVE</div><div class="pf" style="font-weight:900;font-size:${d * .16}px;line-height:1;color:#2a1a08">£45</div>`);
 const OFFER = (sc) => price2(sc === 1 ? 210 : 250, sc === 1 ? 760 : 520, sc === 1 ? 660 : 580, sc === 1 ? 1 : .9, 'THE GLOW DUO', 'HYDROGEN + PORCERAMID', '£115', '£160');
+const DAYS = (y, sc = 1) => `<div class="a" style="left:0;right:0;top:${y}px;text-align:center"><div style="display:inline-flex;align-items:center;gap:${16 * sc}px;padding:${14 * sc}px ${34 * sc}px;border-radius:${60 * sc}px;background:rgba(10,8,6,.85);border:${3 * sc}px solid #d9b26c;box-shadow:0 0 ${24 * sc}px rgba(240,207,134,.35)"><div style="margin:0">${icon('clock', Math.round(56 * sc))}</div><div style="text-align:left"><div class="pf" style="font-weight:900;font-size:${46 * sc}px;line-height:1.05;color:#f0cf86">Book it as 2 visits</div><div style="font-weight:600;font-size:${25 * sc}px;letter-spacing:.12em;color:#fbf1df;margin-top:${4 * sc}px">ON TWO DIFFERENT DAYS · YOUR CHOICE</div></div></div></div>`;
 const sub = (y, t, fs = 34) => `<div class="a" style="left:0;right:0;top:${y}px;text-align:center"><span class="pf" style="font-style:italic;font-weight:800;font-size:${fs}px;letter-spacing:.14em;color:#141210">${t}</span></div>`;
 const photoTop = (src, h, pos = 'center') => `<div class="a" style="left:0;top:0;width:1080px;height:${h}px;background:url(${src}) ${pos}/cover"></div><div class="a" style="left:0;top:${h - 320}px;width:1080px;height:322px;background:linear-gradient(180deg,rgba(10,9,8,0),#0b0a09 92%)"></div>`;
 const pill = (x, w, y, t, fs = 26) => `<div class="a" style="left:${x}px;width:${w}px;top:${y}px;text-align:center"><span style="display:inline-block;padding:9px 26px;border-radius:40px;background:linear-gradient(90deg,#e9c77f,#fff0c8 50%,#d9b26c);font-family:'Playfair Display';font-weight:800;font-size:${fs}px;letter-spacing:.12em;color:#2a1a08;box-shadow:0 8px 18px -6px rgba(0,0,0,.6)">${t}</span></div>`;
@@ -213,9 +214,9 @@ const K = {
   'slajd_8': `${bg()}${BOW(-75, -85, 390)}${header(30, .9)}
    ${scriptT(130, 'Advent Door 19')}
    ${bigBrush(70, 225, 940, 190, 'THE GLOW DUO', 96)}
-   ${sub(425, 'CLEANSE + PORCELAIN FINISH', 36)}
-   ${OFFER(.9)}
-   ${medal19(850, 700, 190)}
+   ${DAYS(405, .9)}
+   ${OFFER(.9).replace('top:520px', 'top:548px')}
+   ${medal19(855, 730, 180)}
    ${greenBase(1030, 320)}${icons2(1078, 104, 22, IC)}
    ${ctaBrush(70, 1258, 940, 88, 'SEND “ADVENT 19” · BOOK BY 31 JAN')}`,
 };
@@ -234,15 +235,15 @@ const STO = {
   '1500_oferta': `${bg()}${BOW(-80, -80, 440)}${header(60, 1)}
    ${scriptT(200, 'Advent Door 19', 130)}
    ${bigBrush(50, 320, 980, 230, 'THE GLOW DUO', 112)}
-   ${sub(575, 'HYDROGEN PURE GLOW + PORCERAMID', 36)}
-   ${OFFER(1)}
+   ${sub(565, 'HYDROGEN PURE GLOW + PORCERAMID', 36)}${DAYS(640)}
+   ${OFFER(1).replace('top:760px', 'top:800px')}
    ${medal19(820, 1170, 230)}
    ${greenBase(1540, 380)}${icons2(1600, 116, 24, IC)}
    ${ctaBrush(60, 1800, 960, 100, 'SEND “ADVENT 19” · BOOK BY 31 JAN', 34)}`,
   '1600_przed_po': `${bg()}${header(60, 1)}${scriptT(200, 'Real result', 120)}
    ${bigBrush(50, 310, 980, 210, 'PORCELAIN GLOW', 96)}
    ${ph2('g19_pca_przed.jpg', 40, 590, 490, 900)}${ph2('g19_pca_po.jpg', 550, 590, 490, 900)}${pill(40, 490, 1470, 'BEFORE', 28)}${pill(550, 490, 1470, 'AFTER', 28)}
-   ${greenBase(1600, 320)}${foot(1690, 'Today £115 instead of £160<br>Send “ADVENT 19”')}`,
+   ${greenBase(1600, 320)}${foot(1665, 'Today £115 instead of £160 · Send “ADVENT 19”')}${DAYS(1740, .85)}`,
 };
 
 const AN = (a) => `opacity:0;animation:${a} forwards;`;
@@ -252,8 +253,8 @@ const B_ = (t, h) => `<div class="a" style="left:0;right:0;top:0;bottom:0;transl
 const CTA = `${bg()}${BOW(-80, -80, 440)}${header(60, 1)}
    ${W_(.1, scriptT(200, 'Advent Door 19', 130))}
    ${P_(.5, bigBrush(50, 320, 980, 230, 'THE GLOW DUO', 112))}
-   ${W_(1.0, sub(575, 'HYDROGEN PURE GLOW + PORCERAMID', 36))}
-   ${P_(1.5, OFFER(1))}
+   ${W_(1.0, sub(565, 'HYDROGEN PURE GLOW + PORCERAMID', 36))}${P_(1.3, DAYS(640))}
+   ${P_(1.7, OFFER(1).replace('top:760px', 'top:800px'))}
    ${P_(2.3, medal19(820, 1170, 230))}
    ${B_(2.9, greenBase(1540, 380) + icons2(1600, 116, 24, IC))}
    ${P_(3.6, ctaBrush(60, 1800, 960, 100, 'SEND “ADVENT 19” · BOOK BY 31 JAN', 34))}`;

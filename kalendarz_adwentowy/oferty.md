@@ -35,7 +35,7 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | 16 | śr | Exosensial (egzosomy) | £140 | **£100** | £40 |
 | 17 | czw | Vampire Lift: twarz + szyja w cenie twarzy | £250 | **£200** | £50 |
 | 18 | pt | Riviena + RF Lift | £150 | **£99** | £51 |
-| 19 | sob | Glow Duo: Hydrogen Pure Glow + PorCerAmid | £160 | **£115** | £45 |
+| 19 | sob | Glow Duo: Hydrogen Pure Glow + PorCerAmid (2 osobne wizyty) | £160 | **£115** | £45 |
 | 20 | nd | Bon na Eternal Radiance Ritual + pudełko prezentowe | £160 | **£130** | £30 |
 | 21 | pon | ElastiStorm + RF Contour | £210 | **£165** | £45 |
 | 22 | wt | SonoSilk Crystal Cleanse (ekspres przed świętami) | £65 | **£49** | £16 |

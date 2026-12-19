@@ -576,4 +576,6 @@ if __name__ == '__main__':
                    'Face &amp; neck for the price of face', ['Send me “ADVENT 17”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     reminder_offer(18, 'RIVIENA + RF LIFT', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£150</span>', '£99',
                    'Glow, lift &amp; firm · no needles', ['Send me “ADVENT 18”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
+    reminder_offer(19, 'THE GLOW DUO', '<span style="font-size:52px;color:#9e8f7c;text-decoration:line-through;text-decoration-thickness:2px;margin-right:28px;vertical-align:36px">£160</span>', '£115',
+                   'Hydrogen Pure Glow + PorCerAmid', ['Send me “ADVENT 19”', 'Pick a date that suits you', 'Book any day until 31 January'], 'BOOK TODAY · TREATMENT BY 31 JAN 2027')
     print('ok')

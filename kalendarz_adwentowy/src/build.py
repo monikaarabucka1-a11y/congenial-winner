@@ -668,5 +668,7 @@ if __name__ == '__main__':
     door_story(17, post=True)
     door_story(18)
     door_story(18, post=True)
+    door_story(19)
+    door_story(19, post=True)
     colostrelle_info()
     print('ok')

@@ -36,7 +36,7 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | 17 | czw | Vampire Lift: twarz + szyja w cenie twarzy | £250 | **£200** | £50 |
 | 18 | pt | Riviena + RF Lift | £150 | **£99** | £51 |
 | 19 | sob | Glow Duo: Hydrogen Pure Glow + PorCerAmid (2 osobne wizyty) | £160 | **£115** | £45 |
-| 20 | nd | Bon na Eternal Radiance Ritual + pudełko prezentowe | £160 | **£130** | £30 |
+| 20 | nd | Dowolny zabieg w pełnej cenie + gratis produkt do pielęgnacji domowej | – | **gratis** | produkt |
 | 21 | pon | ElastiStorm + RF Contour | £210 | **£165** | £45 |
 | 22 | wt | SonoSilk Crystal Cleanse (ekspres przed świętami) | £65 | **£49** | £16 |
 | 23 | śr | „Book January”: −20% na dowolny zabieg w styczniu | – | **−20%** | ok. £20–40 |
@@ -122,9 +122,9 @@ EN: *Door 18: Riviena + RF Lift £99*
 Hydrogen Pure Glow + PorCerAmid jednego dnia: **£115 zamiast £160**. Oczyszczenie plus odbudowa bariery, idealne przed świętami.
 EN: *Door 19: Glow Duo. Hydrogen Pure Glow + PorCerAmid £115*
 
-**20.12 (nd) · Gift a Ritual**
-Bon na Eternal Radiance Ritual **£130 zamiast £160**, w złotym pudełku prezentowym albo jako e-bon wysłany od razu. Ważny 6 miesięcy.
-EN: *Door 20: Eternal Radiance Ritual gift voucher £130, gift box included*
+**20.12 (nd) · A Gift for Your Skin**
+Do każdego zabiegu w regularnej cenie (nie dotyczy zabiegów objętych promocjami) **produkt do pielęgnacji domowej gratis**. Rezerwacja dziś, zabieg do 31.01.2027. (Zmiana: wcześniej bon na Eternal Radiance Ritual £130.)
+EN: *Door 20: free home-care product with any full-price treatment*
 
 **21.12 (pon) · ElastiStorm**
 ElastiStorm + RF Contour **£165 zamiast £210**. Mocniejsza zniżka niż zwykle, bo to najdroższy zabieg z grupy Advanced.

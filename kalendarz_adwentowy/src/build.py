@@ -296,7 +296,7 @@ OFFERS = {
  17: ('Vampire Lift', 'Face &amp; neck for the price of face', '£200', '£250', 'strike', None),
  18: ('Riviena + RF Lift', 'Luminous oxygen meets radio-frequency lift', '£99', '£150', 'strike', None),
  19: ('The Glow Duo', 'Hydrogen Pure Glow + PorCerAmid', '£115', '£160', 'strike', '2 treatments · 2 separate visits'),
- 20: ('Gift a Ritual', 'Eternal Radiance Ritual voucher in a gold gift box', '£130', '£160', 'strike', 'Valid for 6 months'),
+ 20: ('A Gift for Your Skin', 'Free home-care product with any treatment', 'FREE', None, None, 'Full-price treatments only'),
  21: ('ElastiStorm<br>+ RF Contour', 'Softer lines, lifted contour', '£165', '£210', 'strike', 'Save £45'),
  22: ('Express Glow', 'SonoSilk Crystal Cleanse for last-minute radiance', '£49', '£65', 'strike', None),
  23: ('Book January', 'Any treatment you book today for January', '−20%', None, None, None),
@@ -342,7 +342,7 @@ def leaf_svg(w, h, left=True):
             f'<circle cx="{kx}" cy="{h*.5}" r="7" fill="url(#bGold)"/>'
             f'</svg>')
 
-FINE = {4: 'TODAY ONLY · E-VOUCHER SENT INSTANTLY', 20: 'TODAY ONLY · GOLD GIFT BOX OR INSTANT E-VOUCHER',
+FINE = {4: 'TODAY ONLY · E-VOUCHER SENT INSTANTLY', 20: 'BOOK TODAY · TREATMENT BY 31 JAN 2027',
         13: 'TODAY ONLY · FIRST SESSION BY 31 JAN 2027',
         23: 'TODAY ONLY · FOR JANUARY 2027 APPOINTMENTS', 24: 'TODAY ONLY · TREATMENT IN JANUARY 2027'}
 

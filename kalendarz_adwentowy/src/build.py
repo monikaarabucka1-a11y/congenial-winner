@@ -342,7 +342,7 @@ def leaf_svg(w, h, left=True):
             f'<circle cx="{kx}" cy="{h*.5}" r="7" fill="url(#bGold)"/>'
             f'</svg>')
 
-FINE = {4: 'TODAY ONLY · E-VOUCHER SENT INSTANTLY', 20: 'TODAY ONLY · VOUCHER VALID 6 MONTHS',
+FINE = {4: 'TODAY ONLY · E-VOUCHER SENT INSTANTLY', 20: 'TODAY ONLY · GOLD GIFT BOX OR INSTANT E-VOUCHER',
         13: 'TODAY ONLY · FIRST SESSION BY 31 JAN 2027',
         23: 'TODAY ONLY · FOR JANUARY 2027 APPOINTMENTS', 24: 'TODAY ONLY · TREATMENT IN JANUARY 2027'}
 
@@ -670,5 +670,7 @@ if __name__ == '__main__':
     door_story(18, post=True)
     door_story(19)
     door_story(19, post=True)
+    door_story(20)
+    door_story(20, post=True)
     colostrelle_info()
     print('ok')

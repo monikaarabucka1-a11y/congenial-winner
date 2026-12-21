@@ -37,7 +37,7 @@ Słowo-klucz w DM: **ADVENT** (+ numer dnia, np. „ADVENT 7”).
 | 18 | pt | Riviena + RF Lift | £150 | **£99** | £51 |
 | 19 | sob | Glow Duo: Hydrogen Pure Glow + PorCerAmid (2 osobne wizyty) | £160 | **£115** | £45 |
 | 20 | nd | Dowolny zabieg w pełnej cenie + gratis produkt do pielęgnacji domowej | – | **gratis** | produkt |
-| 21 | pon | ElastiStorm + RF Contour | £210 | **£165** | £45 |
+| 21 | pon | Clarity & Youth Protocol | £130 | **£99** | £31 |
 | 22 | wt | SonoSilk Crystal Cleanse (ekspres przed świętami) | £65 | **£49** | £16 |
 | 23 | śr | „Book January”: −20% na dowolny zabieg w styczniu | – | **−20%** | ok. £20–40 |
 | 24 | czw | Finał: Eternal Radiance Ritual w styczniu + losowanie | £160 | **£120** | £40 + nagroda |
@@ -126,9 +126,9 @@ EN: *Door 19: Glow Duo. Hydrogen Pure Glow + PorCerAmid £115*
 Do każdego zabiegu w regularnej cenie (nie dotyczy zabiegów objętych promocjami) **produkt do pielęgnacji domowej gratis**. Rezerwacja dziś, zabieg do 31.01.2027. (Zmiana: wcześniej bon na Eternal Radiance Ritual £130.)
 EN: *Door 20: free home-care product with any full-price treatment*
 
-**21.12 (pon) · ElastiStorm**
-ElastiStorm + RF Contour **£165 zamiast £210**. Mocniejsza zniżka niż zwykle, bo to najdroższy zabieg z grupy Advanced.
-EN: *Door 21: ElastiStorm + RF Contour £165 (save £45)*
+**21.12 (pon) · Clear Skin**
+Clarity & Youth Protocol **£99 zamiast £130**. (Zmiana: wcześniej ElastiStorm + RF Contour.)
+EN: *Door 21: Clarity & Youth Protocol £99*
 
 **22.12 (wt) · Express Glow**
 SonoSilk Crystal Cleanse **£49 zamiast £65**. Szybki zabieg na ostatnie wolne okienka 22–24.12.

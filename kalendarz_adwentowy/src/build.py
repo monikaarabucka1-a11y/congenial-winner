@@ -297,7 +297,7 @@ OFFERS = {
  18: ('Riviena + RF Lift', 'Luminous oxygen meets radio-frequency lift', '£99', '£150', 'strike', None),
  19: ('The Glow Duo', 'Hydrogen Pure Glow + PorCerAmid', '£115', '£160', 'strike', '2 treatments · 2 separate visits'),
  20: ('A Gift for Your Skin', 'Free home-care product with any treatment', 'FREE', None, None, 'Full-price treatments only'),
- 21: ('ElastiStorm<br>+ RF Contour', 'Softer lines, lifted contour', '£165', '£210', 'strike', 'Save £45'),
+ 21: ('Clarity &amp; Youth<br>Protocol', 'For blemishes, pigmentation &amp; dull skin', '£99', '£130', 'strike', 'Save £31'),
  22: ('Express Glow', 'SonoSilk Crystal Cleanse for last-minute radiance', '£49', '£65', 'strike', None),
  23: ('Book January', 'Any treatment you book today for January', '−20%', None, None, None),
  24: ('Merry Christmas', 'Eternal Radiance Ritual in January<br>+ win a full ritual', '£120', '£160', 'strike', 'Winner announced 27 December'),

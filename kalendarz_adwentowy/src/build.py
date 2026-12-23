@@ -299,7 +299,7 @@ OFFERS = {
  20: ('A Gift for Your Skin', 'Free home-care product with any treatment', 'FREE', None, None, 'Full-price treatments only'),
  21: ('Clarity &amp; Youth<br>Protocol', 'For blemishes, pigmentation &amp; dull skin', '£99', '£130', 'strike', 'Save £31'),
  22: ('Express Glow', 'SonoSilk Crystal Cleanse for last-minute radiance', '£49', '£65', 'strike', None),
- 23: ('Book January', 'Any treatment you book today for January', '−20%', None, None, None),
+ 23: ('Book January', 'Any treatment you book today for January', '−20%', None, None, 'Not combined with other offers'),
  24: ('Merry Christmas', 'Eternal Radiance Ritual in January<br>+ win a full ritual', '£120', '£160', 'strike', 'Winner announced 27 December'),
 }
 
@@ -676,5 +676,7 @@ if __name__ == '__main__':
     door_story(21, post=True)
     door_story(22)
     door_story(22, post=True)
+    door_story(23)
+    door_story(23, post=True)
     colostrelle_info()
     print('ok')

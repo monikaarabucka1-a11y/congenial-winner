@@ -45,7 +45,11 @@ def bow(cx, cy, s=1):
             f'<path d="M0,0 C50,-80 170,-66 150,0 C136,52 58,36 0,0Z" fill="#a8323e"/>'
             f'<path d="M14,-8 C60,-62 138,-54 130,-6" fill="none" stroke="#f2a7a7" stroke-opacity=".4" stroke-width="5"/>'
             f'<path d="M0,0 C-50,-80 -170,-66 -150,0 C-136,52 -58,36 0,0Z M0,0 C50,-80 170,-66 150,0 C136,52 58,36 0,0Z" fill="none" stroke="#e7c07c" stroke-opacity=".7" stroke-width="2.5"/>'
-            f'<ellipse cx="0" cy="0" rx="26" ry="22" fill="#8e1d2b" stroke="#e7c07c" stroke-width="2.5"/></g>')
+            f'<path d="M-17,-19 C-8,-23 8,-23 17,-19 C21,-8 21,8 17,19 C8,23 -8,23 -17,19 C-21,8 -21,-8 -17,-19Z" fill="#8e1d2b"/>'
+            f'<path d="M-17,-19 C-8,-23 8,-23 17,-19 C14,-6 14,6 17,19 C8,23 -8,23 -17,19 C-14,6 -14,-6 -17,-19Z" fill="#b23a47"/>'
+            f'<path d="M-6,-20 C-8,-6 -8,6 -6,20" fill="none" stroke="#6e1420" stroke-width="3" stroke-linecap="round" opacity=".7"/>'
+            f'<path d="M6,-20 C4,-6 4,6 6,20" fill="none" stroke="#6e1420" stroke-width="2" stroke-linecap="round" opacity=".5"/>'
+            f'<path d="M-11,-14 C-12,-4 -12,4 -11,12" fill="none" stroke="#f2a7a7" stroke-width="3" stroke-linecap="round" opacity=".45"/></g>')
 
 def confetti(rng, W, H, n):
     s = ''

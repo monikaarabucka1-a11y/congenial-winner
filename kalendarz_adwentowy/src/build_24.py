@@ -36,20 +36,60 @@ def _ball(x, y, r, kind):
             f'<ellipse cx="{x-r*.35:.1f}" cy="{y-r*.4:.1f}" rx="{r*.28:.1f}" ry="{r*.16:.1f}" fill="#fff" opacity=".7" transform="rotate(-30 {x-r*.35:.1f} {y-r*.4:.1f})"/>')
 
 def bow(cx, cy, s=1):
-    sat = 'url(#bWine)'
-    return (f'<g transform="translate({cx},{cy}) scale({s})" filter="url(#shadow)">'
-            f'<path d="M0,0 C-8,40 -22,80 -44,112 L-20,118 L-15,98 C-4,64 4,34 10,6Z" fill="#7a1622"/>'
-            f'<path d="M0,0 C12,40 28,78 52,106 L70,88 L80,96 C56,66 40,34 12,-2Z" fill="#8e1d2b"/>'
-            f'<path d="M0,0 C-50,-80 -170,-66 -150,0 C-136,52 -58,36 0,0Z" fill="#a8323e"/>'
-            f'<path d="M-14,-8 C-60,-62 -138,-54 -130,-6" fill="none" stroke="#f2a7a7" stroke-opacity=".45" stroke-width="5"/>'
-            f'<path d="M0,0 C50,-80 170,-66 150,0 C136,52 58,36 0,0Z" fill="#a8323e"/>'
-            f'<path d="M14,-8 C60,-62 138,-54 130,-6" fill="none" stroke="#f2a7a7" stroke-opacity=".4" stroke-width="5"/>'
-            f'<path d="M0,0 C-50,-80 -170,-66 -150,0 C-136,52 -58,36 0,0Z M0,0 C50,-80 170,-66 150,0 C136,52 58,36 0,0Z" fill="none" stroke="#e7c07c" stroke-opacity=".7" stroke-width="2.5"/>'
-            f'<path d="M-17,-19 C-8,-23 8,-23 17,-19 C21,-8 21,8 17,19 C8,23 -8,23 -17,19 C-21,8 -21,-8 -17,-19Z" fill="#8e1d2b"/>'
-            f'<path d="M-17,-19 C-8,-23 8,-23 17,-19 C14,-6 14,6 17,19 C8,23 -8,23 -17,19 C-14,6 -14,-6 -17,-19Z" fill="#b23a47"/>'
-            f'<path d="M-6,-20 C-8,-6 -8,6 -6,20" fill="none" stroke="#6e1420" stroke-width="3" stroke-linecap="round" opacity=".7"/>'
-            f'<path d="M6,-20 C4,-6 4,6 6,20" fill="none" stroke="#6e1420" stroke-width="2" stroke-linecap="round" opacity=".5"/>'
-            f'<path d="M-11,-14 C-12,-4 -12,4 -11,12" fill="none" stroke="#f2a7a7" stroke-width="3" stroke-linecap="round" opacity=".45"/></g>')
+    """realistic satin bow: shaded loops with inner fold, pleats, twisted V-cut tails, pinched knot."""
+    D = ('<defs>'
+         '<linearGradient id="satL" x1="1" y1="0" x2="0" y2="0">'
+         '<stop offset="0" stop-color="#4a0a12"/><stop offset=".18" stop-color="#7a1622"/><stop offset=".45" stop-color="#b8323f"/>'
+         '<stop offset=".62" stop-color="#d9545f"/><stop offset=".8" stop-color="#a02634"/><stop offset="1" stop-color="#6a111c"/></linearGradient>'
+         '<linearGradient id="satR" x1="0" y1="0" x2="1" y2="0">'
+         '<stop offset="0" stop-color="#4a0a12"/><stop offset=".18" stop-color="#7a1622"/><stop offset=".45" stop-color="#b8323f"/>'
+         '<stop offset=".62" stop-color="#d9545f"/><stop offset=".8" stop-color="#a02634"/><stop offset="1" stop-color="#6a111c"/></linearGradient>'
+         '<linearGradient id="satV" x1="0" y1="0" x2="0" y2="1">'
+         '<stop offset="0" stop-color="#5a0d17"/><stop offset=".35" stop-color="#a02634"/><stop offset=".6" stop-color="#c94350"/><stop offset="1" stop-color="#6a111c"/></linearGradient>'
+         '<linearGradient id="satT" x1="0" y1="0" x2="1" y2="0">'
+         '<stop offset="0" stop-color="#6a111c"/><stop offset=".4" stop-color="#b8323f"/><stop offset=".55" stop-color="#d9545f"/><stop offset="1" stop-color="#5a0d17"/></linearGradient>'
+         '<linearGradient id="satIn" x1="0" y1="0" x2="0" y2="1">'
+         '<stop offset="0" stop-color="#2e050a"/><stop offset="1" stop-color="#5a0d17"/></linearGradient>'
+         '<filter id="bowSh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".55"/></filter>'
+         '</defs>')
+    def loop(m):  # m = -1 left, 1 right
+        f = lambda pts: ' '.join(f'{m*x:.0f},{y:.0f}' for x, y in pts)
+        g = 'satL' if m < 0 else 'satR'
+        return (
+            # back (inside) of the loop, visible behind the front face
+            f'<path d="M{f([(10,-8)])} C{f([(46,-66),(118,-84),(150,-50)])} C{f([(132,-36),(70,-22),(10,-8)])}Z" fill="url(#satIn)"/>'
+            # front face of loop
+            f'<path d="M{f([(10,-12)])} C{f([(52,-60),(128,-74),(156,-38)])} C{f([(172,-12),(160,30),(122,42)])} C{f([(80,54),(36,30),(10,12)])}Z" fill="url(#{g})"/>'
+            # top fold shadow where the loop turns over
+            f'<path d="M{f([(18,-10)])} C{f([(60,-44),(120,-52),(152,-34)])}" fill="none" stroke="#3a0710" stroke-width="5" stroke-opacity=".55" stroke-linecap="round"/>'
+            # pleats converging into the knot
+            f'<path d="M{f([(14,-2)])} C{f([(50,-14),(90,-10),(118,-2)])}" fill="none" stroke="#4a0a12" stroke-width="3.5" stroke-opacity=".5" stroke-linecap="round"/>'
+            f'<path d="M{f([(14,6)])} C{f([(44,14),(78,26),(104,30)])}" fill="none" stroke="#4a0a12" stroke-width="3" stroke-opacity=".45" stroke-linecap="round"/>'
+            # satin sheen
+            f'<path d="M{f([(30,-24)])} C{f([(70,-48),(120,-50),(146,-24)])}" fill="none" stroke="#ffd0d0" stroke-width="7" stroke-opacity=".32" stroke-linecap="round"/>'
+            f'<path d="M{f([(40,-6)])} C{f([(76,-18),(112,-14),(134,0)])}" fill="none" stroke="#ffb3b8" stroke-width="4" stroke-opacity=".28" stroke-linecap="round"/>'
+            # gold selvedge edge
+            f'<path d="M{f([(10,-12)])} C{f([(52,-60),(128,-74),(156,-38)])} C{f([(172,-12),(160,30),(122,42)])} C{f([(80,54),(36,30),(10,12)])}" fill="none" stroke="#e7c07c" stroke-width="2" stroke-opacity=".75"/>'
+        )
+    def tail(m):
+        f = lambda pts: ' '.join(f'{m*x:.0f},{y:.0f}' for x, y in pts)
+        return (
+            # upper part (front side)
+            f'<path d="M{f([(-6,10)])} C{f([(4,40),(14,62),(26,80)])} L{f([(52,70)])} C{f([(36,50),(24,30),(16,6)])}Z" fill="url(#satT)"/>'
+            # twist: back side of the ribbon (darker)
+            f'<path d="M{f([(26,80)])} C{f([(34,92),(44,100),(60,104)])} L{f([(70,86)])} C{f([(62,82),(56,78),(52,70)])}Z" fill="#5a0d17"/>'
+            # lower part with V-cut end
+            f'<path d="M{f([(60,104)])} C{f([(70,122),(78,142),(84,162)])} L{f([(98,146)])} L{f([(112,166)])} C{f([(104,138),(90,108),(70,86)])}Z" fill="url(#satT)"/>'
+            f'<path d="M{f([(66,104)])} C{f([(76,124),(84,140),(90,154)])}" fill="none" stroke="#ffc4c8" stroke-width="3" stroke-opacity=".3" stroke-linecap="round"/>'
+            f'<path d="M{f([(-6,10)])} C{f([(4,40),(14,62),(26,80)])} C{f([(34,92),(44,100),(60,104)])} C{f([(70,122),(78,142),(84,162)])} M{f([(112,166)])} C{f([(104,138),(90,108),(70,86)])} C{f([(62,82),(56,78),(52,70)])} C{f([(36,50),(24,30),(16,6)])}" fill="none" stroke="#e7c07c" stroke-width="1.8" stroke-opacity=".7"/>'
+        )
+    knot = ('<path d="M-20,-22 C-8,-27 8,-27 20,-22 C25,-8 25,10 20,24 C8,29 -8,29 -20,24 C-25,10 -25,-8 -20,-22Z" fill="url(#satV)"/>'
+            '<path d="M-20,-22 C-8,-27 8,-27 20,-22 C25,-8 25,10 20,24 C8,29 -8,29 -20,24 C-25,10 -25,-8 -20,-22Z" fill="none" stroke="#e7c07c" stroke-width="1.8" stroke-opacity=".75"/>'
+            '<path d="M-10,-24 C-13,-6 -13,8 -10,26" fill="none" stroke="#3a0710" stroke-width="3" stroke-opacity=".55" stroke-linecap="round"/>'
+            '<path d="M8,-24 C5,-6 5,8 8,26" fill="none" stroke="#3a0710" stroke-width="2.4" stroke-opacity=".45" stroke-linecap="round"/>'
+            '<path d="M-2,-22 C-4,-6 -4,8 -2,22" fill="none" stroke="#ffc4c8" stroke-width="4" stroke-opacity=".38" stroke-linecap="round"/>')
+    return (f'<g transform="translate({cx},{cy}) scale({s})">{D}<g filter="url(#bowSh)">'
+            f'{tail(-1)}{tail(1)}{loop(-1)}{loop(1)}{knot}</g></g>')
 
 def confetti(rng, W, H, n):
     s = ''
